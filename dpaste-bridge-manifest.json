@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "version": "0.1.0",
+  "assets": {
+    "windows-x64": {
+      "url": "https://gitee.com/lvshu-wangping-WP/dpaste/raw/bridge-dist/dpaste-bridge-0.1.0-windows-x64.zip",
+      "mirror_urls": [
+        "https://raw.githubusercontent.com/lvshu-is-666/DPaste/bridge-dist/dpaste-bridge-0.1.0-windows-x64.zip",
+        "https://github.com/lvshu-is-666/DPaste/releases/download/latest/dpaste-bridge-0.1.0-windows-x64.zip",
+        "https://gitee.com/lvshu-wangping-WP/dpaste/releases/download/latest/dpaste-bridge-0.1.0-windows-x64.zip"
+      ],
+      "sha256": "08a7273edbf97d8f48ff2aa1b4e56fe7de3a26813ba231bec74f29a22a6f8f5c",
+      "size": 4235024
+    }
+  },
+  "min_app_version": null
+}
