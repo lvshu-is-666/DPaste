@@ -1,0 +1,254 @@
+{
+  "app": {
+    "name": "DPaste",
+    "version": "Версия",
+    "production": "Релиз",
+    "development": "Разработка"
+  },
+  "actions": {
+    "copy": "Копировать",
+    "paste": "Вставить",
+    "delete": "Удалить",
+    "edit": "Изменить",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "confirm": "Подтвердить",
+    "close": "Закрыть",
+    "refresh": "Обновить",
+    "search": "Поиск",
+    "clear": "Очистить",
+    "reset": "Сбросить",
+    "submit": "Отправить",
+    "back": "Назад",
+    "next": "Далее",
+    "previous": "Предыдущий",
+    "pin": "Закрепить окно",
+    "rightClickToEditLabel": "Правый клик — изменить подпись"
+  },
+  "status": {
+    "loading": "Загрузка…",
+    "initializing": "Инициализация…",
+    "success": "Готово",
+    "error": "Ошибка",
+    "warning": "Предупреждение",
+    "info": "Сведения",
+    "processing": "Обработка…",
+    "completed": "Завершено",
+    "failed": "Не удалось"
+  },
+  "table": {
+    "noData": "Нет данных",
+    "total": "Всего: {{total}}",
+    "itemsPerPage": "На странице: {{size}}",
+    "goTo": "Перейти",
+    "page": "страница"
+  },
+  "form": {
+    "required": "Обязательно",
+    "optional": "Необязательно",
+    "invalid": "Неверный формат",
+    "submit": "Отправить",
+    "reset": "Сбросить"
+  },
+  "validation": {
+    "required": "Укажите {{field}}",
+    "invalid": "Неверный формат: {{field}}",
+    "minLength": "{{field}}: не меньше {{min}} символов",
+    "maxLength": "{{field}}: не больше {{max}} символов",
+    "customLabelMaxLength": "Подпись не длиннее 20 символов"
+  },
+  "time": {
+    "justNow": "Только что",
+    "minutesAgo": "{{count}} мин",
+    "hoursAgo": "{{count}} ч",
+    "daysAgo": "{{count}} дн",
+    "weeksAgo": "{{count}} нед",
+    "monthsAgo": "{{count}} мес",
+    "yearsAgo": "{{count}} лет",
+    "yesterday": "Вчера",
+    "secondsAgo": "{{count}} с",
+    "today": "Сегодня",
+    "short": {
+      "justNow": "Сейчас",
+      "secondsAgo": "{{count}} с",
+      "minutesAgo": "{{count}} мин",
+      "hoursAgo": "{{count}} ч",
+      "daysAgo": "{{count}} дн",
+      "yesterday": "Вчера",
+      "today": "Сегодня"
+    }
+  },
+  "contentType": {
+    "ideCode": {
+      "title": "Фрагмент кода",
+      "description": "Код из IDE (например, IntelliJ IDEA)"
+    },
+    "htmlCode": {
+      "title": "HTML-код",
+      "description": "HTML-код с подсветкой синтаксиса"
+    },
+    "richText": {
+      "title": "Форматированный текст",
+      "description": "Текст с форматированием"
+    },
+    "plainText": {
+      "title": "Обычный текст",
+      "description": "Неформатированный текст"
+    }
+  },
+  "categories": {
+    "all": "Все",
+    "allDescription": "Показывать всё содержимое буфера",
+    "favorite": "Избранное",
+    "favoriteDescription": "Записи из избранного"
+  },
+  "share": {
+    "title": "Карточка для отправки",
+    "copyToClipboard": "Копировать в буфер обмена",
+    "copying": "Копирование…",
+    "saveToFile": "Сохранить в файл",
+    "saving": "Сохранение…",
+    "copySuccess": "Скопировано в буфер обмена",
+    "copyFailed": "Не удалось скопировать",
+    "saveSuccess": "Сохранено",
+    "saveFailed": "Не удалось сохранить",
+    "generatingPreview": "Создание предпросмотра…",
+    "previewError": "Не удалось создать предпросмотр",
+    "hint": "💡 Формат PNG, всё оформление сохраняется"
+  },
+  "typeLabels": {
+    "text": "Текст",
+    "image": "Изображение",
+    "file": "Файл",
+    "code": "Код",
+    "richText": "Форматированный текст",
+    "json": "JSON",
+    "sql": "SQL",
+    "unknown": "Неизвестный тип"
+  },
+  "unknownApp": "Неизвестная программа",
+  "unknown": "Неизвестно",
+  "contentLength": {
+    "char": "симв.",
+    "charShort": "симв.",
+    "thousand": "тыс. симв.",
+    "tenThousand": "10 тыс. симв."
+  },
+  "contentStats": {
+    "fileCount": "файлов: {{count}}",
+    "lineCount": "строк: {{count}}",
+    "formatCount": "форматов: {{count}}",
+    "unpreviewable": "Без просмотра"
+  },
+  "errors": {
+    "saveCustomLabelFailed": "Не удалось сохранить подпись"
+  },
+  "diff": {
+    "title": "Сравнение",
+    "loadingEditor": "Загрузка редактора…",
+    "loadingData": "Загрузка данных…",
+    "loadFailed": "Не удалось загрузить",
+    "dataEmpty": "Нет данных",
+    "cannotGetData": "Не удалось получить данные для сравнения",
+    "editorLoadFailed": "Не удалось загрузить редактор: {{message}}. Проверьте подключение или повторите попытку.",
+    "missingItemId": "Не передан параметр itemId",
+    "requestTimeout": "Время запроса истекло, повторите попытку",
+    "pinWindow": "Закрепить окно",
+    "unpinWindow": "Открепить окно"
+  },
+  "about": {
+    "title": "О программе DPaste",
+    "description": "Умный менеджер буфера обмена",
+    "officialWebsite": "Официальный сайт",
+    "github": "GitHub",
+    "checkUpdate": "Проверить обновления",
+    "alreadyLatest": "У вас последняя версия",
+    "version": "Версия"
+  },
+  "preview": {
+    "title": "Просмотр",
+    "loading": "Загрузка…",
+    "noData": "Нет данных для просмотра",
+    "unsupportedType": "Этот тип нельзя посмотреть: {{type}}",
+    "renderFailed": "Не удалось отобразить: {{message}}",
+    "imageLoadFailed": "Не удалось загрузить изображение",
+    "imagePreview": "Просмотр изображения",
+    "loadingPdf": "Загрузка PDF…",
+    "pdfPathEmpty": "Не указан путь к PDF",
+    "pdfLoadFailed": "Не удалось загрузить PDF: {{message}}",
+    "page": "Страница {{current}} из {{total}}",
+    "zoomOut": "Уменьшить",
+    "zoomIn": "Увеличить",
+    "rotateLeft": "Повернуть влево",
+    "rotateRight": "Повернуть вправо",
+    "close": "Закрыть (Esc)",
+    "copy": "Копировать",
+    "previousPage": "Предыдущая страница",
+    "nextPage": "Следующая страница"
+  },
+  "dragPreview": {
+    "title": "Перетаскивание",
+    "imageTitle": "Перетаскивание изображения",
+    "pinnedCardTitle": "Закреплённая карточка"
+  },
+  "loadingNotice": {
+    "loadingFullContent": "Загрузка полного содержимого…",
+    "fullyLoaded": "Содержимое загружено",
+    "loadFailed": "Не удалось загрузить, повторите попытку"
+  },
+  "compare": {
+    "selectItem": "Щёлкните запись, чтобы начать сравнение"
+  },
+  "copyNotification": {
+    "copied": "Скопировано"
+  },
+  "subscription": {
+    "lockOverlay": {
+      "unlockAfterSubscribe": "Доступно по подписке"
+    }
+  },
+  "update": {
+    "dialog": {
+      "title": "Проверка обновлений",
+      "checking": "Проверка обновлений…",
+      "checking_message": "Проверяем последнюю версию…",
+      "idle_message": "Нажмите кнопку ниже, чтобы проверить обновления",
+      "check_update": "Проверить обновления",
+      "new_version_available": "Доступно обновление",
+      "up_to_date": "Обновлений нет",
+      "up_to_date_message": "У вас последняя версия",
+      "version": "Версия",
+      "changelog": "Список изменений",
+      "mandatory_update": "Обязательное обновление",
+      "downloading": "Загрузка",
+      "speed": "Скорость",
+      "remaining": "Осталось",
+      "download": "Скачать",
+      "download_complete": "Загрузка завершена",
+      "ready_to_install": "Готово к установке — нажмите кнопку ниже",
+      "install": "Установить",
+      "installing": "Установка…",
+      "installing_message": "Установка обновления…",
+      "error": "Ошибка обновления",
+      "unknown_error": "Произошла неизвестная ошибка, повторите позже",
+      "go_to_download": "Перейти на страницу загрузки"
+    },
+    "install_confirm": {
+      "title": "Обновление загружено",
+      "message": "Новая версия готова. Установить сейчас?",
+      "install_now": "Установить",
+      "later": "Позже",
+      "skip": "Пропустить"
+    }
+  },
+  "common": {
+    "background": "Фон",
+    "checking": "Проверка…",
+    "downloading": "Загрузка…",
+    "installing": "Установка…",
+    "retrying": "Повтор…",
+    "retry": "Повторить",
+    "close": "Закрыть",
+    "cancel": "Отмена"
+  }
+}

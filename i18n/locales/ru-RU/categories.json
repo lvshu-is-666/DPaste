@@ -6,17 +6,17 @@
   "builtin": {
     "pinned": "Важное",
     "text": "Текст",
-    "number": "Число",
-    "image": "Изображение",
-    "link": "Ссылка",
-    "file": "Файл",
+    "number": "Числа",
+    "image": "Изображения",
+    "link": "Ссылки",
+    "file": "Файлы",
     "json": "JSON",
     "email": "Почта",
     "code": "Код",
-    "color": "Цвет",
+    "color": "Цвета",
     "sql": "SQL",
     "identifier": "ID",
-    "command": "Команда"
+    "command": "Команды"
   },
   "builtinDescriptions": {
     "pinned": "Важное",

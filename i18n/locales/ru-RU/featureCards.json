@@ -1,0 +1,70 @@
+{
+  "cards": {
+    "color-feature": {
+      "name": "Распознавание цветов",
+      "description": "Распознаёт и показывает цветовые коды (HEX/RGB/HSL)",
+      "userFriendlyDescription": "Помогает увидеть и скопировать цветовой код",
+      "typeLabel": "Цвет",
+      "variants": {
+        "color-full": {
+          "name": "Подробно",
+          "description": "Показывает палитру, похожие, комплементарные и родственные цвета"
+        },
+        "color-minimal": {
+          "name": "Кратко",
+          "description": "Только образец цвета и код — для быстрого просмотра"
+        }
+      },
+      "actions": {
+        "copy-hex": {
+          "label": "Копировать HEX"
+        },
+        "copy-rgb": {
+          "label": "Копировать RGB"
+        },
+        "copy-hsl": {
+          "label": "Копировать HSL"
+        }
+      }
+    },
+    "timestamp-feature": {
+      "name": "Распознавание времени",
+      "description": "Распознаёт и форматирует метки времени (13 цифр, миллисекунды; диапазон: 10 лет назад — 2 года вперёд)",
+      "userFriendlyDescription": "Помогает быстро распознать и преобразовать метку времени",
+      "typeLabel": "Время",
+      "actions": {
+        "copy-formatted": {
+          "label": "Копировать время"
+        },
+        "copy-date": {
+          "label": "Копировать дату"
+        }
+      }
+    },
+    "url-feature": {
+      "name": "Распознавание ссылок",
+      "description": "Распознаёт и показывает ссылки",
+      "userFriendlyDescription": "Помогает быстро открыть и посмотреть ссылку",
+      "typeLabel": "Ссылка",
+      "actions": {
+        "open-url": {
+          "label": "Открыть ссылку"
+        },
+        "copy-url": {
+          "label": "Копировать"
+        }
+      }
+    },
+    "identifier-feature": {
+      "name": "Короткий текст",
+      "description": "Распознаёт короткий текст и показывает его крупно — для фраз, слов и других коротких надписей",
+      "userFriendlyDescription": "Делает короткие надписи заметными",
+      "typeLabel": "Короткий текст",
+      "actions": {
+        "copy-identifier": {
+          "label": "Копировать"
+        }
+      }
+    }
+  }
+}
