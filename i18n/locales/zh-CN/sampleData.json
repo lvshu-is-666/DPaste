@@ -1,0 +1,53 @@
+{
+  "welcome": {
+    "content": "欢迎使用 DPaste — 你的智能剪贴板伙伴 🎉\n你复制过的任何东西，都会自动留在这里，再也不怕丢。\n\n✨ 它能帮你：\n• 智能分类：文字、图片、链接、颜色自动识别归类\n• 特殊粘贴：右键一条内容，可换格式再粘贴\n• 钉在桌面：重要内容固定到桌面，随手就能用\n• 连续粘贴：填表、录数据，一条接一条超顺手\n• DPastel：图片转文字、翻译、智能摘要一句话搞定\n• 二维码：生成、识别二维码，分享更方便\n\n👉 试着点开下面的示例，看看 DPaste 都能做什么。",
+    "preview": "欢迎使用 DPaste — 你的智能剪贴板伙伴"
+  },
+  "quickGuide": {
+    "content": "三秒上手 DPaste：\n\n• 唤出剪贴板：Ctrl + Shift + V（Mac 用 ⌘ + Shift + V）\n• 关闭窗口：Ctrl + W 或 Esc\n• 上下选择：方向键\n• 粘贴选中项：双击 / Ctrl + V / 回车\n• 删除某条：Delete\n• 固定到桌面：选中后按 P 或点「钉在桌面」\n\n更多用法，随时按 F1 看帮助。",
+    "preview": "三秒上手 DPaste："
+  },
+  "todoExample": {
+    "content": "今日待办 📝\n□ 买牛奶和鸡蛋\n□ 17:00 接孩子放学\n□ 给妈妈打电话\n□ 交水电费\n□ 预约周末体检",
+    "preview": "今日待办 📝"
+  },
+  "linkExample": {
+    "content": "https://lvshu.cc.cd/",
+    "preview": "https://lvshu.cc.cd/ ｜ DPaste 官网"
+  },
+  "addressExample": {
+    "content": "收货地址：\n张小明\n电话 138-0000-0000\n北京市朝阳区幸福路 88 号阳光小区 3 栋 502 室\n邮编 100020",
+    "preview": "收货地址：张小明 北京市朝阳区…"
+  },
+  "shoppingExample": {
+    "content": "连续粘贴超好用 🛒\n需要填写一长串商品编号？\n把每条编号分别复制，DPaste 会一条条排好，\n点「连续粘贴」，自动依次填入输入框，录数据快 10 倍。",
+    "preview": "连续粘贴超好用 🛒"
+  },
+  "colorExample": {
+    "content": "#3b82f6",
+    "preview": "#3b82f6 ｜ 清爽蓝"
+  },
+  "aiExample": {
+    "content": "AI 帮你省时间 🤖\n• 截图里的文字太多？右键选「识别文字(OCR)」一键提取\n• 看不懂外语？右键选「翻译」马上看懂\n• 长文章太绕？右键选「智能摘要」秒读重点\n\n这些功能都在右键菜单里，复制内容后试试看。",
+    "preview": "AI 帮你省时间 🤖"
+  },
+  "pluginsExample": {
+    "content": "常用插件，按需开启 🧩\n\n在「设置 → 插件」里，可以打开这些内置好用的功能：\n\n• 截图工具箱：一键截图、流程标注、打码遮挡\n• DPastel：翻译、摘要、写作，数据本地优先更安心\n• 高级文件预览：直接预览文档、图片视频、压缩包\n• 特殊粘贴：右键一键转换 / 格式化内容，还能写脚本自定义\n• 屏幕批注：悬浮球随手标注，截图圈点更方便\n\n插件都免费内置，打开即用，不需要额外安装。",
+    "preview": "常用插件，按需开启 🧩"
+  },
+  "codeExample": {
+    "content": "function greetUser(name: string) {\n  console.log(`Hello, ${name}!`);\n  return `Welcome to DPaste!`;\n}\n\n// 开发者专属：代码也会自动着色、可一键复制为纯文本\n// 试试右键菜单，还能格式化 / 压缩\n// 右键菜单还支持：压缩 / 格式化 / 复制到文件\n// 右键菜单还支持 json 相关操作\n// 右键菜单还支持 sql 相关操作\n// 右键菜单还支持 command 相关操作\ngreetUser(\"开发者\");",
+    "preview": "function greetUser(name: string) {"
+  },
+  "jsonExample": {
+    "content": "{\n  \"name\": \"DPaste\",\n  \"version\": \"2.0\",\n  \"description\": \"智能剪贴板工具\",\n  \"features\": [\n    \"智能分类\",\n    \"特殊粘贴\",\n    \"钉在桌面\"\n  ]\n}",
+    "preview": "{ \"name\": \"DPaste\", ... }"
+  },
+  "commandExample": {
+    "content": "npm run dev",
+    "preview": "npm run dev"
+  },
+  "appName": "DPaste",
+  "imageAppName": "截图工具箱",
+  "imageCaption": "这是一张示例截图：试试右键它，可以「识别二维码」「提取文字」「转存图片」。DPaste 会自动管理你所有的截图。"
+}

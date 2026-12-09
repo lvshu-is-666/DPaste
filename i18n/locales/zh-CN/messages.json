@@ -1,0 +1,25 @@
+{
+  "success": {
+    "saved": "保存成功",
+    "deleted": "删除成功",
+    "updated": "更新成功",
+    "copied": "已复制到剪贴板",
+    "pasted": "粘贴成功"
+  },
+  "info": {
+    "loading": "加载中...",
+    "processing": "处理中...",
+    "noData": "暂无数据",
+    "noResults": "未找到匹配结果"
+  },
+  "warning": {
+    "unsavedChanges": "您有未保存的更改",
+    "confirmAction": "请确认此操作"
+  },
+  "category": {
+    "manageInSettings": "请使用设置页面管理分类（分类管理选项卡）"
+  },
+  "notification": {
+    "startup": "DPaste 已启动 - 按 {{shortcut}} 唤起剪贴板窗口"
+  }
+}

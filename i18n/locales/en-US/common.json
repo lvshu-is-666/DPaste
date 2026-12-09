@@ -1,0 +1,254 @@
+{
+  "app": {
+    "name": "DPaste",
+    "version": "Version",
+    "production": "Production",
+    "development": "Development"
+  },
+  "actions": {
+    "copy": "Copy",
+    "paste": "Paste",
+    "delete": "Delete",
+    "edit": "Edit",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "refresh": "Refresh",
+    "search": "Search",
+    "clear": "Clear",
+    "reset": "Reset",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "pin": "Pin Window",
+    "rightClickToEditLabel": "Right-click to edit label"
+  },
+  "status": {
+    "loading": "Loading...",
+    "initializing": "Initializing...",
+    "success": "Success",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Info",
+    "processing": "Processing...",
+    "completed": "Completed",
+    "failed": "Failed"
+  },
+  "table": {
+    "noData": "No Data",
+    "total": "Total {{total}} items",
+    "itemsPerPage": "{{size}} items per page",
+    "goTo": "Go to",
+    "page": "page"
+  },
+  "form": {
+    "required": "Required",
+    "optional": "Optional",
+    "invalid": "Invalid format",
+    "submit": "Submit",
+    "reset": "Reset"
+  },
+  "validation": {
+    "required": "Please enter {{field}}",
+    "invalid": "{{field}} format is incorrect",
+    "minLength": "{{field}} must be at least {{min}} characters",
+    "maxLength": "{{field}} must be at most {{max}} characters",
+    "customLabelMaxLength": "Custom label length cannot exceed 20 characters"
+  },
+  "time": {
+    "justNow": "Just now",
+    "minutesAgo": "{{count}} minutes",
+    "hoursAgo": "{{count}} hours",
+    "daysAgo": "{{count}} days",
+    "weeksAgo": "{{count}} weeks",
+    "monthsAgo": "{{count}} months",
+    "yearsAgo": "{{count}} years",
+    "yesterday": "Yesterday",
+    "secondsAgo": "{{count}} seconds",
+    "today": "Today",
+    "short": {
+      "justNow": "Now",
+      "secondsAgo": "{{count}}s",
+      "minutesAgo": "{{count}}m",
+      "hoursAgo": "{{count}}h",
+      "daysAgo": "{{count}}d",
+      "yesterday": "Yesterday",
+      "today": "Today"
+    }
+  },
+  "contentType": {
+    "ideCode": {
+      "title": "Code Snippet",
+      "description": "Code from IDE (e.g., IntelliJ IDEA)"
+    },
+    "htmlCode": {
+      "title": "HTML Code",
+      "description": "HTML code with syntax highlighting"
+    },
+    "richText": {
+      "title": "Rich Text",
+      "description": "Formatted text content"
+    },
+    "plainText": {
+      "title": "Plain Text",
+      "description": "Unformatted plain text"
+    }
+  },
+  "categories": {
+    "all": "All",
+    "allDescription": "Show all clipboard content",
+    "favorite": "Favorites",
+    "favoriteDescription": "Favorited clipboard content"
+  },
+  "share": {
+    "title": "Share Card",
+    "copyToClipboard": "Copy to Clipboard",
+    "copying": "Copying...",
+    "saveToFile": "Save to File",
+    "saving": "Saving...",
+    "copySuccess": "Copied to clipboard",
+    "copyFailed": "Copy failed",
+    "saveSuccess": "Saved successfully",
+    "saveFailed": "Save failed",
+    "generatingPreview": "Generating preview...",
+    "previewError": "Unable to generate preview",
+    "hint": "💡 PNG format, preserves full styling"
+  },
+  "typeLabels": {
+    "text": "Text",
+    "image": "Image",
+    "file": "File",
+    "code": "Code",
+    "richText": "Rich Text",
+    "json": "JSON",
+    "sql": "SQL",
+    "unknown": "Unknown Type"
+  },
+  "unknownApp": "Unknown App",
+  "unknown": "Unknown",
+  "contentLength": {
+    "char": "chars",
+    "charShort": "chars",
+    "thousand": "K chars",
+    "tenThousand": "10K chars"
+  },
+  "contentStats": {
+    "fileCount": "{{count}} files",
+    "lineCount": "{{count}} ln",
+    "formatCount": "{{count}} formats",
+    "unpreviewable": "Unpreviewable"
+  },
+  "errors": {
+    "saveCustomLabelFailed": "Failed to save custom label"
+  },
+  "diff": {
+    "title": "Compare Differences",
+    "loadingEditor": "Loading editor...",
+    "loadingData": "Loading data...",
+    "loadFailed": "Load Failed",
+    "dataEmpty": "Data Empty",
+    "cannotGetData": "Unable to get comparison data",
+    "editorLoadFailed": "Editor load failed: {{message}}. Please check your network connection or try again.",
+    "missingItemId": "Missing itemId parameter",
+    "requestTimeout": "Request timeout, please try again",
+    "pinWindow": "Pin Window",
+    "unpinWindow": "Unpin Window"
+  },
+  "about": {
+    "title": "About DPaste",
+    "description": "Smart Clipboard Management Tool",
+    "officialWebsite": "Official Website",
+    "github": "GitHub",
+    "checkUpdate": "Check for Updates",
+    "alreadyLatest": "You are using the latest version",
+    "version": "Version"
+  },
+  "preview": {
+    "title": "Preview",
+    "loading": "Loading...",
+    "noData": "No preview data",
+    "unsupportedType": "Unsupported preview type: {{type}}",
+    "renderFailed": "Render failed: {{message}}",
+    "imageLoadFailed": "Image load failed",
+    "imagePreview": "Image Preview",
+    "loadingPdf": "Loading PDF...",
+    "pdfPathEmpty": "PDF file path is empty",
+    "pdfLoadFailed": "PDF load failed: {{message}}",
+    "page": "Page {{current}} / {{total}}",
+    "zoomOut": "Zoom Out",
+    "zoomIn": "Zoom In",
+    "rotateLeft": "Rotate Left",
+    "rotateRight": "Rotate Right",
+    "close": "Close (ESC)",
+    "copy": "Copy",
+    "previousPage": "Previous Page",
+    "nextPage": "Next Page"
+  },
+  "dragPreview": {
+    "title": "Drag Preview",
+    "imageTitle": "Image Drag Preview",
+    "pinnedCardTitle": "Pinned Card"
+  },
+  "loadingNotice": {
+    "loadingFullContent": "Loading full content...",
+    "fullyLoaded": "Full content loaded",
+    "loadFailed": "Load failed, please retry"
+  },
+  "compare": {
+    "selectItem": "Click any item to start compare"
+  },
+  "copyNotification": {
+    "copied": "Copied"
+  },
+  "subscription": {
+    "lockOverlay": {
+      "unlockAfterSubscribe": "Unlock after subscription"
+    }
+  },
+  "update": {
+    "dialog": {
+      "title": "Check for Updates",
+      "checking": "Checking for updates...",
+      "checking_message": "Checking for the latest version...",
+      "idle_message": "Click the button below to check for new versions",
+      "check_update": "Check Update",
+      "new_version_available": "New Version Available",
+      "up_to_date": "Up to Date",
+      "up_to_date_message": "You are using the latest version",
+      "version": "Version",
+      "changelog": "Changelog",
+      "mandatory_update": "Mandatory Update",
+      "downloading": "Downloading",
+      "speed": "Speed",
+      "remaining": "Remaining",
+      "download": "Download",
+      "download_complete": "Download Complete",
+      "ready_to_install": "Ready to install, click the button below to install",
+      "install": "Install",
+      "installing": "Installing...",
+      "installing_message": "Installing update...",
+      "error": "Update Error",
+      "unknown_error": "An unknown error occurred, please try again later",
+      "go_to_download": "Go to Download Page"
+    },
+    "install_confirm": {
+      "title": "Update Downloaded",
+      "message": "A new version is ready. Install now?",
+      "install_now": "Install Now",
+      "later": "Later",
+      "skip": "Skip"
+    }
+  },
+  "common": {
+    "background": "Background",
+    "checking": "Checking...",
+    "downloading": "Downloading...",
+    "installing": "Installing...",
+    "retrying": "Retrying...",
+    "retry": "Retry",
+    "close": "Close",
+    "cancel": "Cancel"
+  }
+}

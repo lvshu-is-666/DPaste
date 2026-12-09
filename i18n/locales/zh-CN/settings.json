@@ -1,0 +1,1770 @@
+{
+  "title": "设置",
+  "loading": "加载中...",
+  "tabs": {
+    "general": "通用",
+    "shortcuts": "快捷键",
+    "plugins": "插件",
+    "categories": "分类管理",
+    "featureCards": "功能卡片",
+    "feature-cards": "功能卡片",
+    "privacy": "隐私",
+    "specialPaste": "智能粘贴",
+    "special-paste": "智能粘贴",
+    "update-check": "检查更新",
+    "data-management": "数据管理",
+    "sync": "多端同步",
+    "subscription": "订阅",
+    "about": "关于",
+    "dev": "开发"
+  },
+  "search": {
+    "placeholder": "搜索设置...",
+    "noResults": "未找到相关设置",
+    "moreResultsHint": "仅显示前 {{count}} 条结果，请输入更多关键词缩小范围",
+    "locateFailed": "未能定位到该项（可能因相关开关关闭而被隐藏）"
+  },
+  "badges": {
+    "beta": "实验"
+  },
+  "dataManagement": {
+    "tabs": {
+      "storage": "存储概览",
+      "safety": "数据安全",
+      "importExport": "导入与导出",
+      "cleanup": "清理与保留"
+    },
+    "sections": {
+      "retention": "保留设置"
+    }
+  },
+  "general": {
+    "sections": {
+      "launch": "启动与运行",
+      "appearance": "外观与语言",
+      "paste": "粘贴行为",
+      "panel": "面板与滚动",
+      "contextMenu": "右键菜单",
+      "notifications": "通知与反馈",
+      "tray": "托盘图标"
+    },
+    "tray": {
+      "hideIcon": {
+        "label": "隐藏托盘图标",
+        "description": "隐藏前请先绑定「呼出面板」快捷键，否则将失去入口"
+      },
+      "leftClick": {
+        "label": "左键单击",
+        "description": "单击托盘图标时执行的动作（右键始终弹出菜单）",
+        "options": {
+          "toggleWindow": "呼出 / 隐藏面板",
+          "menu": "弹出菜单",
+          "settings": "打开设置",
+          "toggleMonitor": "暂停 / 继续监听",
+          "none": "无操作"
+        }
+      }
+    },
+    "notificationFeedback": {
+      "duration": {
+        "label": "通知停留时长",
+        "description": "通知条的基础显示时长；长文案会在此基础上适度延长"
+      }
+    },
+    "tabs": {
+      "startupAppearance": "启动与外观",
+      "startup": "启动",
+      "appearance": "外观",
+      "interaction": "交互与粘贴",
+      "contextMenu": "右键菜单",
+      "notification": "通知"
+    },
+    "contextMenu": {
+      "dragHint": "拖动左侧手柄调整顺序；鼠标移到两行之间可插入或移除分隔线。",
+      "dragHandle": "拖动以调整顺序",
+      "separator": "分隔线",
+      "addSeparator": "在此处插入分隔线",
+      "removeSeparator": "移除此分隔线",
+      "showItem": "显示该项",
+      "hideItem": "隐藏该项",
+      "showAll": "全部显示",
+      "followPlugin": "跟随插件",
+      "pluginDisabled": "对应插件已关闭，该项当前不会出现在右键菜单中",
+      "itemsCount": "{{n}} 项",
+      "hiddenCount": "{{n}} 项已隐藏",
+      "loading": "加载中...",
+      "footerHint": "「AI」「粘贴为」「复制为」的显示由对应插件的启用状态决定。",
+      "reset": "恢复默认",
+      "resetDone": "已恢复默认右键菜单布局",
+      "saveFailed": "保存右键菜单布局失败",
+      "loadFailed": "加载右键菜单配置失败"
+    },
+    "title": "通用",
+    "autoStart": {
+      "label": "登录时打开",
+      "labelWindows": "开机自动启动",
+      "description": "开机时自动运行",
+      "descriptionWindows": "开机时自动运行"
+    },
+    "monitorClipboard": {
+      "label": "剪贴板监听",
+      "description": "后台监听并保存剪贴板内容"
+    },
+    "autoLowMemoryEnabled": {
+      "label": "自动低内存模式",
+      "description": "内存超过阈值时自动清理",
+      "descriptionFull": "内存占用超过阈值时，自动释放图片解码缓存、列表内存、数据库缓存、图标缓存与 HTTP 连接池；若清理后仍高于阈值，会关闭后台隐藏的设置/详情窗口以回收 WebView 内存。"
+    },
+    "autoLowMemoryThreshold": {
+      "label": "内存阈值",
+      "description": "超过该值时触发清理（建议 80 MB）",
+      "descriptionFull": "允许范围 32–8192 MB。按任务管理器「内存」口径（工作集）判定：仅剪贴板面板时约 10 MB，打开设置等 WebView 窗口约 80 MB。清理效果另以私有提交量复测，避免仅换出页面造成“已清理”的假象。"
+    },
+    "fileCacheThreshold": {
+      "label": "文件预览缓存阈值",
+      "description": "小于该大小的文件保存预览副本",
+      "descriptionFull": "复制单个文件时，小于该阈值的文件会保存副本用于高级预览回退；设为 0 可禁用缓存。"
+    },
+    "autoCleanup": {
+      "enabled": {
+        "label": "自动清理",
+        "description": "每天清理旧日志、安装包与缓存",
+        "descriptionFull": "启动后检查，24 小时内只执行一次；清理超过保留天数的日志、更新安装包与闲置缓存。"
+      },
+      "logs": {
+        "label": "清理旧日志",
+        "description": "删除超期的历史日志"
+      },
+      "installers": {
+        "label": "清理旧更新安装包",
+        "description": "删除超期的安装包与下载残留"
+      },
+      "cache": {
+        "label": "清理过期缓存",
+        "description": "删除长期未访问的缓存"
+      },
+      "retentionDays": {
+        "label": "日志 / 安装包保留天数",
+        "description": "超过该天数的日志与安装包将被删除"
+      },
+      "cacheDays": {
+        "label": "缓存闲置天数",
+        "description": "超过该天数未访问的缓存将被删除"
+      },
+      "runNow": {
+        "label": "立即执行一次",
+        "button": "立即清理"
+      }
+    },
+    "showInMenuBar": {
+      "label": "显示在菜单栏上",
+      "description": "在系统菜单栏显示图标"
+    },
+    "soundEffects": {
+      "label": "音效",
+      "description": "启用操作音效"
+    },
+    "copyNotification": {
+      "label": "复制提醒",
+      "description": "复制成功时提醒",
+      "descriptionFull": "复制失败时始终提示，不受此开关影响。"
+    },
+    "notificationPosition": {
+      "label": "通知位置",
+      "description": "所有通知的显示位置",
+      "options": {
+        "center": "屏幕中央",
+        "bottom": "底部居中",
+        "top": "顶部",
+        "top_right": "右上角",
+        "bottom_right": "右下角"
+      }
+    },
+    "pasteNotification": {
+      "label": "粘贴提醒",
+      "description": "粘贴失败或序号越界时提醒"
+    },
+    "deleteNotification": {
+      "label": "删除与恢复提醒",
+      "description": "删除或恢复内容时提醒"
+    },
+    "errorNotification": {
+      "label": "错误提醒",
+      "description": "复制、置顶等操作失败时提醒"
+    },
+    "singleClickPaste": {
+      "label": "单击粘贴",
+      "description": "单击即可粘贴（关闭后改为双击粘贴）"
+    },
+    "maxContentSize": {
+      "label": "最大内容大小",
+      "description": "超过该大小的内容不保存",
+      "unit": "MB",
+      "descriptionFull": "可设置范围为 1–100 MB。"
+    },
+    "defaultWindowType": {
+      "label": "默认窗口类型",
+      "description": "选择默认显示的窗口类型",
+      "options": {
+        "card": "卡片视图",
+        "list": "列表视图"
+      }
+    },
+    "dataRetention": {
+      "label": "数据保留时间",
+      "description": "设置剪贴板历史记录的保留时间",
+      "permanent": "永久保留",
+      "days": "{{days}} 天",
+      "dayUnit": "天",
+      "confirmTitle": "确认修改数据保留时间",
+      "confirmMessage": "缩短数据保留时间将删除超过新时间限制的历史记录，此操作不可恢复。确定继续吗？",
+      "updated": "数据保留时间已更新",
+      "updatedPermanent": "数据保留时间已更新为永久"
+    },
+    "language": {
+      "label": "界面语言",
+      "description": "选择应用界面显示语言",
+      "options": {
+        "zh-CN": "简体中文",
+        "en-US": "English",
+        "ru-RU": "Русский"
+      }
+    },
+    "theme": {
+      "label": "主题",
+      "description": "选择应用界面主题",
+      "options": {
+        "auto": "跟随系统",
+        "light": "浅色",
+        "dark": "深色"
+      }
+    },
+    "pasteFormat": {
+      "label": "粘贴格式",
+      "description": "选择默认粘贴格式",
+      "keepFormat": "保留格式",
+      "plainText": "纯文本"
+    },
+    "pasteTarget": {
+      "label": "粘贴到",
+      "description": "选择粘贴操作的目标",
+      "options": {
+        "active_app": "活动应用",
+        "clipboard": "剪贴板"
+      }
+    },
+    "checkUpdate": {
+      "label": "检查更新",
+      "button": "检查更新"
+    },
+    "pinnedWindowViewMode": {
+      "label": "钉住窗口的显示模式",
+      "description": "钉住窗口的显示样式",
+      "options": {
+        "full": "完整视图",
+        "compact": "精简视图",
+        "compact_image_only": "标准视图"
+      },
+      "descriptionFull": "精简视图下，图片类型将无边框显示。"
+    },
+    "performanceMode": {
+      "label": "性能模式",
+      "description": "选择应用的性能配置方案",
+      "options": {
+        "balanced": "平衡模式",
+        "performance": "高性能模式",
+        "power_saving": "省电模式"
+      }
+    },
+    "edgeAutoHideEnabled": {
+      "label": "边缘自动隐藏",
+      "description": "贴边自动隐藏，悬停滑出"
+    },
+    "preserveCategoryItems": {
+      "label": "保留分组内容",
+      "description": "分组内容删除后可从「最近删除」恢复",
+      "descriptionFull": "清空历史或按类型清理数据时，自定义分组中的内容同样会保留。"
+    },
+    "pastePreserveOrder": {
+      "label": "粘贴后保持顺序",
+      "description": "粘贴后条目不再跳到顶部"
+    },
+    "analyticsEnabled": {
+      "label": "统计数据上报",
+      "description": "已停用，不收集任何数据",
+      "descriptionFull": "上报服务端已下线：不记录本地使用统计，也不发起上报请求；上报内容从不包含剪贴板内容。"
+    },
+    "reduceMotionEnabled": {
+      "label": "减少动效",
+      "description": "关闭面板动效与平滑滚动",
+      "descriptionFull": "关闭面板内的淡入淡出与悬停光晕，滚动改为即时定位。适合对动效敏感或有前庭不适的用户。"
+    },
+    "cardScrollSnap": {
+      "label": "滚动吸附",
+      "description": "滚动停下后自动对齐条目边界",
+      "descriptionFull": "卡片左右对齐、列表与侧面板上下对齐，避免条目被截在面板边缘。"
+    },
+    "restoreLastScrollPosition": {
+      "label": "记住上次浏览位置",
+      "description": "呼出面板时回到上次浏览的位置",
+      "descriptionFull": "关闭时每次呼出面板都从顶部开始（并选中第一条），开启后则恢复到离开面板时的位置与选中项。"
+    },
+    "panelShowPosition": {
+      "label": "呼出位置",
+      "description": "面板出现在鼠标光标或输入光标旁",
+      "descriptionFull": "仅对浮动列表与紧凑模式生效。选择「输入光标」时，面板会出现在正在编辑的文本框光标旁边；若目标应用不提供光标位置或未授予辅助功能权限，会自动回退为跟随鼠标。",
+      "mouse": "跟随鼠标光标",
+      "caret": "跟随输入光标"
+    },
+    "scrollWheelStep": {
+      "label": "滚轮步长",
+      "description": "每格滚轮移动的距离",
+      "descriptionFull": "选择「一页」时每格滚轮翻过一整屏（并自动对齐到条目边缘），适合快速浏览大量历史；其余档位按固定像素滚动，适合逐条细看。",
+      "page": "一页",
+      "slow": "很慢",
+      "soft": "较慢",
+      "normal": "标准",
+      "fast": "较快",
+      "instant": "极快"
+    },
+    "scrollIndicatorEnabled": {
+      "label": "滚动位置指示器",
+      "description": "在面板边缘显示滚动条",
+      "descriptionFull": "可直接拖拽或点击跳转到指定位置。"
+    },
+    "hoverPreviewEnabled": {
+      "label": "悬停即预览",
+      "description": "鼠标在条目上停留约 0.4 秒后弹出内容预览",
+      "descriptionFull": "仅列表与紧凑视图生效，卡片视图不弹出。移开鼠标自动关闭；按空格手动打开的预览不受影响。默认关闭。"
+    },
+    "statusBorderPinned": {
+      "label": "置顶条目显示边框线",
+      "description": "给置顶的条目加一圈主题色细边框",
+      "descriptionFull": "仅列表与紧凑视图生效；卡片视图不显示。关闭后外观与旧版本完全一致。"
+    },
+    "statusBorderPasted": {
+      "label": "已粘贴条目显示边框线",
+      "description": "给粘贴过的条目加一圈灰色细边框",
+      "descriptionFull": "按粘贴次数判断（粘贴过 1 次及以上即算已粘贴）。置顶边框优先于本项。"
+    },
+    "statusBorderWidth": {
+      "label": "状态边框线宽度",
+      "description": "两种状态线共用的粗细",
+      "thin": "细",
+      "normal": "标准",
+      "medium": "较粗",
+      "thick": "粗"
+    },
+    "acrylicEffectEnabled": {
+      "label": "半透明背景效果",
+      "description": "为面板窗口启用半透明模糊"
+    },
+    "acrylicEffectClipboardPanel": {
+      "label": "剪贴板面板",
+      "description": "为剪贴板面板启用半透明"
+    },
+    "acrylicEffectPinnedWindow": {
+      "label": "钉住窗口",
+      "description": "为钉住窗口启用半透明"
+    },
+    "acrylicEffectGlassmorphism": {
+      "label": "玻璃质感",
+      "description": "叠加玻璃质感与光晕"
+    },
+    "acrylicBackdropAvailable": {
+      "label": "亚克力背板可用性",
+      "description": "当前系统是否允许面板采样桌面背板（内部只读项）"
+    },
+    "acrylicBackdropWarning": {
+      "title": "系统未启用透明效果，半透明背景暂不可用",
+      "reason": {
+        "transparency": "Windows 设置中的「透明效果」已关闭，面板无法采样桌面背板，半透明只会显示为灰黑底。开启后无需重启 DPaste，会自动恢复。",
+        "high_contrast": "系统已启用高对比度主题，Windows 不会绘制任何玻璃背板。关闭高对比度后会自动恢复。",
+        "composition": "当前会话的桌面合成（DWM）不可用（常见于远程桌面或关闭了视觉效果），半透明背景暂不可用。"
+      },
+      "action": "打开系统设置",
+      "openFailed": "无法打开系统设置，请手动前往「设置 → 个性化 → 颜色 → 透明效果」。"
+    },
+    "enableHardwareAcceleration": {
+      "label": "硬件加速渲染",
+      "description": "默认开启，可显著降低 CPU 占用；下次启动生效",
+      "descriptionFull": "使用 D3D12 硬件渲染。关闭后改用 WARP 软件适配器（纯 CPU 光栅化，亚克力/玻璃拟态下占用明显更高）。个别显卡首次使用可能崩溃，崩溃后会自动进入渲染安全模式并在下次启动回退，不影响剪贴板数据。"
+    },
+    "renderSafeMode": {
+      "label": "渲染安全模式",
+      "levelPrefix": "等级",
+      "description": "渲染异常时自动降级",
+      "reasonPrefix": "降级原因",
+      "sincePrefix": "降级时间",
+      "reset": "恢复默认渲染并重启",
+      "resetDone": "已恢复默认渲染，请重启 DPaste 生效",
+      "resetFailed": "恢复默认渲染失败，请查看日志",
+      "descriptionFull": "仅在原生崩溃、panic 或首帧渲染未完成时自动降级（关闭玻璃特效、改用软件渲染）。正常关机或结束进程不会触发。"
+    },
+    "edgeAutoHideThreshold": {
+      "label": "触发距离",
+      "description": "距离屏幕边缘多少像素时触发"
+    },
+    "dragBehavior": {
+      "label": "拖拽行为",
+      "description": "从面板拖出条目时的行为",
+      "options": {
+        "pinned_window": "创建钉住小窗口",
+        "system_paste": "拖拽粘贴到目标应用"
+      }
+    },
+    "resetPreset": {
+      "label": "重置为预设配置",
+      "description": "按场景重置分类与智能粘贴配置",
+      "button": "选择预设",
+      "confirmTitle": "确认重置预设配置",
+      "confirmMessage": "重置后将根据所选角色调整分类和智能粘贴设置，此操作不可恢复。确定继续吗？",
+      "success": "预设配置已应用",
+      "failed": "应用预设配置失败",
+      "roles": {
+        "developer": "开发者",
+        "designer": "设计师",
+        "general": "普通用户"
+      }
+    },
+    "clearAllData": {
+      "label": "清理所有数据",
+      "description": "删除全部剪贴板历史，不可恢复",
+      "button": "清理数据"
+    }
+  },
+  "privacy": {
+    "ignoreApps": {
+      "title": "忽略应用",
+      "description": "这些应用复制的内容不会被保存",
+      "listTitle": "忽略的应用",
+      "add": "添加应用…",
+      "remove": "移除",
+      "empty": "当前没有忽略的应用",
+      "emptyDescription": "被忽略的应用在复制内容时不会被记录到剪贴板历史",
+      "selectTitle": "选择要忽略的应用（.app）",
+      "noBundleId": "无 Bundle ID",
+      "filterApps": "应用程序",
+      "modeFilterMonitoring": "仅过滤监听",
+      "modeCompletelyDisabled": "完全禁用",
+      "selectTitleWindows": "选择要忽略的应用（.exe）",
+      "filterAppsWindows": "可执行程序（.exe）"
+    },
+    "urlTitleFetch": {
+      "title": "网页标题",
+      "label": "联网抓取网页标题",
+      "description": "复制链接时读取网页标题",
+      "descriptionFull": "开启后，复制链接会请求目标网页读取标题，用于列表与卡片显示；关闭则不发起任何网络请求，只显示原始链接。"
+    },
+    "sensitiveFilter": {
+      "title": "敏感内容过滤",
+      "enabled": {
+        "label": "启用敏感内容过滤",
+        "description": "命中规则的内容直接丢弃",
+        "descriptionFull": "命中规则的内容不会写入历史、不保存图片与文件，也不触发后续处理。默认只启用「系统标记」。"
+      },
+      "systemMarkers": {
+        "label": "使用系统敏感标记",
+        "description": "读取浏览器写入的隐私标记",
+        "descriptionFull": "读取浏览器 / 密码管理器写入的剪贴板标记（如 Chrome 复制密码时的标记），零误判，对任意内容类型生效。"
+      },
+      "heuristics": {
+        "label": "内容识别",
+        "description": "识别私钥、令牌与高熵字符串",
+        "descriptionFull": "识别私钥块、JWT、常见密钥前缀（sk- / ghp_ / AKIA 等）、口令赋值与高熵字符串，可能存在误判。"
+      },
+      "rules": {
+        "title": "自定义规则",
+        "description": "一行一条，re: 前缀按正则匹配",
+        "placeholder": "机密\nre:^AKIA[0-9A-Z]{16}$",
+        "save": "保存规则",
+        "saved": "规则已保存"
+      },
+      "note": "过滤完全在本机完成；日志只记录命中类别与来源应用，不记录内容本身。命中时若已开启「复制提醒通知」，会显示一条「已跳过隐私内容」提示。"
+    }
+  },
+  "shortcuts": {
+    "title": "快捷键",
+    "description": "配置全局快捷键",
+    "loading": "加载快捷键配置失败，请刷新页面重试",
+    "platform": "平台",
+    "shortcut": "快捷键",
+    "action": "操作",
+    "status": "状态",
+    "edit": "编辑",
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "删除",
+    "reset": "恢复默认",
+    "resetConfirm": "确定要恢复所有快捷键为默认设置吗？",
+    "resetSuccess": "快捷键已恢复为默认设置",
+    "resetFailed": "恢复默认设置失败",
+    "active": "已启用",
+    "inactive": "已禁用",
+    "global": "全局快捷键",
+    "window": "窗口内快捷键",
+    "panel": "面板内快捷键",
+    "tabs": {
+      "mouse": "鼠标",
+      "keys": "快捷键",
+      "health": "检查"
+    },
+    "middleClick": {
+      "title": "鼠标中键",
+      "click": {
+        "label": "中键单击",
+        "description": "单击鼠标中键时执行的动作（默认：切换多选）"
+      },
+      "double": {
+        "label": "中键双击",
+        "description": "在 250ms 内连续两次单击中键时执行的动作（不设置时单击立即生效）"
+      },
+      "hold": {
+        "label": "中键长按",
+        "description": "按住中键超过阈值时执行的动作；按住后移动鼠标即取消"
+      },
+      "holdMs": {
+        "label": "长按阈值",
+        "description": "超过该时长判定为长按；越长越不易误触",
+        "disabledReason": "先在「中键长按」绑定动作，阈值才会生效"
+      },
+      "holdModifier": {
+        "label": "长按需按住",
+        "description": "只有当该修饰键同时按下时才触发长按动作",
+        "disabledReason": "先在「中键长按」绑定动作，修饰键才会生效"
+      },
+      "actions": {
+        "none": "无操作",
+        "paste": "粘贴",
+        "pastePlain": "粘贴为纯文本",
+        "copy": "复制到剪贴板",
+        "selectToggle": "切换多选",
+        "pin": "置顶 / 取消置顶",
+        "favorite": "收藏 / 取消收藏",
+        "splitWords": "拆词",
+        "pinToScreen": "贴到屏幕",
+        "editNote": "编辑备注",
+        "delete": "删除",
+        "toggleFavorites": "切换历史 / 收藏",
+        "toggleView": "切换视图模式",
+        "toggleWindow": "呼出 / 隐藏面板"
+      },
+      "modifiers": {
+        "none": "不需要",
+        "any": "任意修饰键"
+      }
+    },
+    "panelInteraction": {
+      "title": "鼠标交互",
+      "description": "配置面板内的鼠标操作",
+      "singleClickPaste": {
+        "label": "单击粘贴",
+        "description": "单击粘贴（关闭后改为双击粘贴）"
+      },
+      "ctrlClickPastePlainText": {
+        "labelSingle": "Ctrl+单击粘贴纯文本",
+        "labelDouble": "Ctrl+双击粘贴纯文本",
+        "description": "Ctrl+点击粘贴为纯文本",
+        "descriptionFull": "图片与文件会输出 base64。"
+      },
+      "dragBehavior": {
+        "label": "拖拽行为",
+        "description": "配置拖拽剪贴板项时的行为",
+        "ctrlDragPin": "Ctrl+拖拽钉住，直接拖动粘贴",
+        "ctrlDragPaste": "Ctrl+拖拽粘贴，直接拖动钉住"
+      },
+      "shiftMultiSelect": {
+        "label": "Shift 多选模式",
+        "description": "Shift+点击多选条目"
+      },
+      "altDragReorder": {
+        "label": "Alt+拖拽排序",
+        "description": "按住 Alt 拖动条目，实时调整顺序"
+      }
+    },
+    "healthCheck": {
+      "title": "冲突检查"
+    },
+    "items": {
+      "toggleWindow": {
+        "name": "打开/隐藏剪贴板窗口",
+        "description": "再按一次逐条下移选中项",
+        "descriptionFull": "面板打开时再按主快捷键可逐条下移选中项；此时用 Esc 关闭面板。"
+      },
+      "togglePinnedWindows": {
+        "name": "显示/隐藏全部钉住窗口",
+        "description": "切换所有钉住窗口的显示状态"
+      },
+      "closeAllPinnedWindows": {
+        "name": "关闭全部钉住窗口",
+        "description": "关闭所有已钉住的窗口"
+      },
+      "pinFirstItem": {
+        "name": "钉住第一项",
+        "description": "将剪贴板第一项钉住到桌面"
+      },
+      "pasteFirstPlainText": {
+        "name": "粘贴第一项为纯文本",
+        "description": "以纯文本粘贴第一项"
+      },
+      "screenshotOcr": {
+        "name": "截图工具",
+        "description": "截图、标注、OCR 与保存"
+      },
+      "settingsWindow": {
+        "name": "打开设置窗口",
+        "description": "打开应用设置窗口"
+      },
+      "closeWindow": {
+        "name": "关闭窗口",
+        "description": "关闭当前剪贴板窗口"
+      },
+      "navigateToTop": {
+        "name": "回到头部",
+        "description": "快速跳转到列表/卡片头部"
+      },
+      "paste": {
+        "name": "粘贴当前项",
+        "description": "粘贴当前选中的剪贴板项"
+      },
+      "pastePlain": {
+        "name": "粘贴为纯文本",
+        "description": "粘贴为纯文本"
+      },
+      "delete": {
+        "name": "删除选中项",
+        "description": "删除当前选中的剪贴板项"
+      },
+      "togglePin": {
+        "name": "切换钉住状态",
+        "description": "切换窗口钉住状态",
+        "descriptionFull": "钉住后窗口不会自动隐藏。"
+      },
+      "toggleCardPosition": {
+        "name": "切换卡片窗口位置",
+        "description": "切换卡片位置（顶部/底部）"
+      }
+    },
+    "quickPaste": {
+      "globalPasteTitle": "全局粘贴快捷键",
+      "globalPasteDescMac": "启用后，可使用 ⌘1-9 粘贴当前列表第 N 条",
+      "globalPasteDescWin": "启用后，可使用 Ctrl+1-9 粘贴当前列表第 N 条",
+      "globalPlainTextTitle": "全局纯文本粘贴快捷键",
+      "globalPlainTextDescMac": "启用后，可使用 ⌘⇧1-9 以纯文本粘贴当前列表第 N 条",
+      "globalPlainTextDescWin": "启用后，可使用 Ctrl+Shift+1-9 以纯文本粘贴当前列表第 N 条"
+    },
+    "toggleSteps": {
+      "label": "再按主快捷键下移选中项",
+      "description": "再按主快捷键逐条下移选中项",
+      "descriptionFull": "面板已打开时，再按一次主快捷键不再关闭面板，而是把选中项下移一格，便于单手连按逐条浏览（回车粘贴、Esc 关闭）。"
+    },
+    "modifierDoubleTap": {
+      "presets": {
+        "ctrl": "连按 Ctrl",
+        "shift": "连按 Shift",
+        "winV": "Win + V",
+        "ctrlTooltip": "在 {{ms}}ms 内连续按两次 Ctrl，唤起/隐藏剪贴板窗口。建议只启用一种唤起方式。",
+        "shiftTooltip": "在 {{ms}}ms 内连续按两次 Shift，唤起/隐藏剪贴板窗口。建议只启用一种唤起方式。",
+        "winVTooltip": "接管系统 Win+V：按 Win+V 直接唤起 DPaste（可能影响系统剪贴板面板）。建议只启用一种唤起方式。"
+      },
+      "intervalTitle": "双击间隔",
+      "intervalDesc": "两次按下的间隔，建议 300-500ms",
+      "warnNotApplied": "设置未生效，请重新点击一次",
+      "warnHookNotInstalled": "键盘监听安装失败，请重启应用后重试",
+      "winVAdminHint": "管理员权限的窗口中 Win+V 不可用；如需在这些窗口使用，请从托盘菜单选择「以管理员身份重启」。"
+    },
+    "editing": {
+      "placeholder": "按下快捷键组合...",
+      "hint": "松开按键确认",
+      "placeholderRecording": "按下快捷键组合…（Esc 取消）",
+      "placeholderIdle": "点击录制快捷键",
+      "ariaLabel": "快捷键输入框"
+    },
+    "or": " 或 ",
+    "conflicts": {
+      "title": "检测到 {{count}} 个快捷键冲突",
+      "fix": "去修改",
+      "types": {
+        "system_reserved": "系统保留",
+        "external_app": "外部占用",
+        "internal": "内部重复",
+        "menu_bar_risk": "菜单栏冲突",
+        "none": "无冲突"
+      }
+    },
+    "validation": {
+      "empty": "请按下快捷键",
+      "incomplete": "请按下完整的快捷键组合（修饰键 + 主键）或单独使用 F1-F12",
+      "noModifier": "全局快捷键必须包含修饰键（Cmd、Ctrl、Alt 或 Shift）",
+      "noMainKey": "请添加一个主键（字母、数字、功能键或方向键）",
+      "suggestModifier": "全局快捷键建议包含 Cmd/Ctrl 或 Alt 键，避免与普通操作冲突",
+      "dangerousKey": "{{key}} 不建议作为全局快捷键的主键",
+      "altMenuBarRisk": "「Alt+单键」会被多数应用的菜单栏当作助记符：按下瞬间即激活菜单栏并抢占焦点，可能导致粘贴失败。建议改用含 Ctrl 的组合（如 Ctrl+Alt+V）",
+      "invalidFormat": "快捷键格式不正确：不支持特殊字符（如 √）。请使用标准按键（字母、数字、方向键等）。",
+      "invalidFormatGeneric": "快捷键格式不正确：系统无法识别该按键。请使用标准按键组合。",
+      "parseError": "快捷键格式不正确：请使用格式如 \"Cmd+Shift+V\" 或 \"Ctrl+Alt+K\"。",
+      "conflict": "快捷键已被占用：该快捷键已被系统或其他应用使用，请选择其他组合。",
+      "registerFailed": "快捷键注册失败：可能是快捷键格式不正确或已被占用。",
+      "saveFailed": "快捷键已保存，但注册失败：请检查快捷键格式是否正确。"
+    },
+    "saveSuccess": "快捷键设置成功",
+    "saveFailed": "快捷键设置失败，请重试。"
+  },
+  "categories": {
+    "title": "分类",
+    "description": "管理剪贴板内容分类",
+    "add": "新建分类",
+    "addManual": "手动分类",
+    "edit": "编辑",
+    "delete": "删除",
+    "reset": "重置到默认",
+    "resetSingle": "重置",
+    "resetSingleTitle": "重置到默认状态",
+    "name": "分类名称",
+    "descriptionLabel": "描述（可选）",
+    "color": "颜色",
+    "icon": "图标（可选）",
+    "enabled": "启用",
+    "disabled": "禁用",
+    "loading": "加载中...",
+    "empty": "暂无分类",
+    "emptyHint": "点击\"新建分类\"开始创建",
+    "editTitle": "编辑分类",
+    "addTitle": "新建分类",
+    "namePlaceholder": "输入分类名称",
+    "descriptionPlaceholder": "输入分类描述",
+    "iconPlaceholder": "输入 emoji 或图标",
+    "saving": "保存中...",
+    "save": "保存",
+    "confirmDelete": "确定要删除分类“{{name}}”吗？此操作不可恢复。",
+    "confirmDeleteBuiltin": "确定要删除分类“{{name}}”吗？删除后可以通过新建分类再次导入。",
+    "confirmReset": "这将删除所有自定义分类并恢复到默认状态，此操作不可恢复。确定继续吗？",
+    "resetSuccess": "已重置到默认状态",
+    "saveFailed": "保存失败",
+    "deleteFailed": "删除失败",
+    "resetFailed": "重置失败",
+    "operationFailed": "操作失败",
+    "nameRequired": "请输入分类名称",
+    "idExists": "分类 ID \"{{id}}\" 已存在，请使用不同的名称",
+    "colors": {
+      "blue": "蓝色",
+      "green": "绿色",
+      "orange": "橙色",
+      "red": "红色",
+      "purple": "紫色",
+      "cyan": "青色",
+      "gray": "灰色"
+    }
+  },
+  "featureCards": {
+    "title": "功能卡片",
+    "description": "配置功能卡片显示规则",
+    "loading": "加载中...",
+    "empty": "暂无功能卡片",
+    "reset": "重置到默认",
+    "resetting": "重置中...",
+    "resetConfirm": "确定要重置所有功能卡片到默认配置吗？此操作不可恢复。",
+    "resetSuccess": "已重置到默认配置",
+    "resetFailed": "重置失败",
+    "operationFailed": "操作失败",
+    "details": "详情",
+    "detailsName": "名称",
+    "detailsDescription": "描述",
+    "detailsPriority": "优先级",
+    "detailsStatus": "状态",
+    "statusEnabled": "已启用",
+    "statusDisabled": "已禁用",
+    "examplePreview": "示例预览"
+  },
+  "specialPaste": {
+    "title": "智能粘贴",
+    "description": "配置智能粘贴格式",
+    "loading": "正在加载",
+    "loadingMessage": "正在加载智能粘贴配置，请稍候...",
+    "loadFailed": "加载失败",
+    "loadFailedMessage": "加载智能粘贴配置失败，请稍后重试",
+    "enableAll": "全部启用",
+    "disableAll": "全部禁用",
+    "reset": "重置为默认",
+    "resetConfirm": "确定要重置为默认配置吗？",
+    "resetSuccess": "已重置为默认配置",
+    "resetFailed": "重置配置失败，请稍后重试",
+    "updateFailed": "更新智能粘贴格式失败，请稍后重试",
+    "groupUpdateFailed": "更新分组状态失败，请稍后重试",
+    "enableAllFailed": "全部启用失败，请稍后重试",
+    "disableAllFailed": "全部禁用失败，请稍后重试",
+    "partialEnabled": "部分启用",
+    "allEnabled": "已全部启用",
+    "allCleared": "已全部清空",
+    "summary": {
+      "title": "智能粘贴格式",
+      "description": "管理可用的转换与粘贴格式",
+      "count": "{{enabled}}/{{total}} 已启用"
+    },
+    "splitWords": {
+      "title": "拆词",
+      "mode": {
+        "label": "拆分粒度",
+        "description": "按词拆分适合整理标签，按字拆分适合逐字处理",
+        "options": {
+          "word": "按词",
+          "char": "按字"
+        }
+      },
+      "joinMode": {
+        "label": "默认拼接方式",
+        "description": "拆词浮层打开时预选的拼接方式",
+        "options": {
+          "space": "空格",
+          "none": "无分隔",
+          "newline": "换行",
+          "comma": "逗号",
+          "custom": "自定义"
+        }
+      },
+      "protect": {
+        "label": "保护整体单位",
+        "description": "链接、邮箱、路径、日期、版本号等作为整体保留，不被拆开"
+      }
+    },
+    "groups": {
+      "basic": "基础转换",
+      "naming": "命名格式",
+      "operation": "文本操作",
+      "list": "列表操作",
+      "json": "JSON操作",
+      "image": "图片操作"
+    },
+    "formats": {
+      "upper-case": {
+        "label": "全部大写",
+        "description": "将文本转换为大写"
+      },
+      "lower-case": {
+        "label": "全部小写",
+        "description": "将文本转换为小写"
+      },
+      "camel-case": {
+        "label": "驼峰命名 (camelCase)",
+        "description": "转换为 camelCase 格式"
+      },
+      "pascal-case": {
+        "label": "帕斯卡命名 (PascalCase)",
+        "description": "转换为 PascalCase 格式"
+      },
+      "snake-case": {
+        "label": "蛇形命名 (snake_case)",
+        "description": "转换为 snake_case 格式"
+      },
+      "kebab-case": {
+        "label": "短横线命名 (kebab-case)",
+        "description": "转换为 kebab-case 格式"
+      },
+      "constant-case": {
+        "label": "常量命名 (CONSTANT_CASE)",
+        "description": "转换为 CONSTANT_CASE 格式"
+      },
+      "remove-duplicates": {
+        "label": "删除重复行",
+        "description": "去除重复的文本行"
+      },
+      "sort-lines": {
+        "label": "排序行",
+        "description": "按字母顺序排序文本行"
+      },
+      "trim-lines": {
+        "label": "修剪行空白",
+        "description": "移除每行首尾空白字符"
+      },
+      "remove-blank-lines": {
+        "label": "删除空白行",
+        "description": "移除空白或仅含空格的行"
+      },
+      "strip-whitespace": {
+        "label": "移除全部空白",
+        "description": "移除所有空白字符",
+        "descriptionFull": "包括空格、制表符、换行与全角空格，输出单行纯文本。"
+      },
+      "to-txt-file": {
+        "label": "转换为 TXT 文件",
+        "description": "保存为 TXT 并复制文件路径"
+      },
+      "comma-separated": {
+        "label": "以逗号连接每行文本",
+        "description": "以逗号连接每行文本"
+      },
+      "space-separated": {
+        "label": "以空格连接每行文本",
+        "description": "以空格连接每行文本"
+      },
+      "wrap-double-quotes": {
+        "label": "使用双引号包裹每行文本",
+        "description": "使用双引号包裹每行文本"
+      },
+      "to-json-array": {
+        "label": "转换为 JSON 数组",
+        "description": "转为 JSON 数组"
+      },
+      "to-quoted-json-array": {
+        "label": "转换为带双引号的 JSON 数组",
+        "description": "转为带引号的 JSON 数组"
+      },
+      "format-json": {
+        "label": "JSON 格式化",
+        "description": "格式化 JSON，便于阅读"
+      },
+      "minify-json": {
+        "label": "JSON 压缩",
+        "description": "压缩 JSON，移除空白"
+      },
+      "minify-json-escape": {
+        "label": "JSON 压缩并转义",
+        "description": "压缩并转义为字符串"
+      },
+      "unescape-json": {
+        "label": "JSON 去转义",
+        "description": "去除 JSON 转义字符"
+      },
+      "image-to-qrcode": {
+        "label": "图片转二维码内容",
+        "description": "识别图片中的二维码",
+        "descriptionFull": "支持多个二维码，可提取链接或文本。"
+      },
+      "text-to-qrcode": {
+        "label": "文本转二维码",
+        "description": "将文本/链接转为二维码图片"
+      }
+    }
+  },
+  "store": {
+    "loadFailed": "加载设置失败，请重试"
+  },
+  "plugins": {
+    "title": "插件",
+    "description": "管理插件配置",
+    "intro": "以下插件为可选增强功能，可按需启用或关闭。点击插件进入详细设置。",
+    "thirdPartyIntro": "以下插件由社区作者开发并维护，可按需启用或关闭。点击插件进入详细设置。",
+    "author": "作者：{{name}}",
+    "toggleFailed": "插件开关切换失败",
+    "statusLoadFailed": "读取插件状态失败，请稍后重试",
+    "openFailed": "打开插件失败",
+    "tabs": {
+      "official": "官方插件",
+      "thirdParty": "第三方插件"
+    },
+    "market": {
+      "title": "更多第三方插件",
+      "description": "从 GitHub / Gitee 安装社区插件",
+      "installed": "已安装",
+      "notInstalled": "未安装",
+      "install": "安装",
+      "installing": "安装中...",
+      "open": "打开",
+      "update": "更新",
+      "updateAvailable": "有更新",
+      "uninstall": "卸载",
+      "enable": "启用",
+      "disable": "禁用",
+      "autoUpdate": "自动更新",
+      "version": "版本：{{version}}",
+      "empty": "暂无可用的第三方插件",
+      "loadFailed": "获取插件市场失败：{{error}}",
+      "actionFailed": "操作失败：{{error}}",
+      "uninstallConfirm": "确定要卸载插件「{{name}}」吗？",
+      "webNotSupported": "该插件类型（Web）暂不支持，请等待后续版本",
+      "checking": "检查更新中...",
+      "noUpdate": "所有已启用自动更新的插件均为最新版本",
+      "updated": "插件已更新到 v{{version}}",
+      "settings": "设置",
+      "pages": "页面",
+      "openPage": "打开「{{name}}」页面",
+      "localInstall": "本地安装（开发者）",
+      "localInstallPrompt": "输入插件目录或 zip 文件的完整路径（开发调试用，无需先发布）：",
+      "localInstalled": "已从本地安装插件「{{name}}」，重新安装同 id 插件即完成更新",
+      "unverified": "未经校验",
+      "archiveHint": "该插件通过源码归档分发（免打包发布），无法进行 SHA256 校验，仅依赖 HTTPS 传输保护",
+      "openFailed": "打开插件失败：{{error}}",
+      "permissions": {
+        "intro": "插件「{{name}}」申请以下能力，启用后将授予：",
+        "notify": "发送应用内通知",
+        "open": "使用系统浏览器打开外部链接"
+      },
+      "business": {
+        "title": "你是开发者？欢迎接入 DPaste",
+        "description": "欢迎提交你的插件到应用市场",
+        "contact": "合作微信：",
+        "contactQQ": "合作QQ："
+      },
+      "descriptionFull": "插件包将从 GitHub / Gitee 仓库安全获取。"
+    },
+    "items": {
+      "sync": {
+        "label": "多端同步",
+        "description": "手机与电脑剪贴板实时互通",
+        "statusPaired": "已配对",
+        "statusPairedOnline": "已配对 · {{count}} 台设备在线",
+        "statusUnpaired": "未配对",
+        "features": {
+          "lanDirect": "局域网直连",
+          "multiDevice": "多设备同步",
+          "pairing": "数字配对码"
+        }
+      },
+      "specialPaste": {
+        "label": "智能粘贴",
+        "description": "50+ 文本转换与自定义脚本",
+        "statusEnabled": "已启用 · {{enabled}}/{{total}} 个格式",
+        "statusDisabled": "未启用",
+        "features": {
+          "transformation": "50+ 文本转换",
+          "formatting": "JSON/CSV/HTML 格式化",
+          "scriptable": "Rhai 脚本扩展"
+        }
+      },
+      "game": {
+        "label": "休闲一刻",
+        "description": "2048、俄罗斯方块、贪吃蛇等 7 款小游戏，随手一局放松一下",
+        "statusEnabled": "已启用 · 点击启动",
+        "statusDisabled": "未启用",
+        "features": {
+          "games": "7 款小游戏",
+          "autosave": "进度自动存档",
+          "lightweight": "关窗即释放"
+        }
+      },
+      "search": {
+        "label": "聚合搜索",
+        "description": "一个热键搜遍剪贴板、应用、设置、网页与本地文件，原生渲染、毫秒级响应",
+        "statusEnabled": "已启用 · {{shortcut}}",
+        "statusNoShortcut": "已启用 · 未绑定热键",
+        "statusDisabled": "未启用",
+        "features": {
+          "native": "Slint 原生渲染",
+          "keyboard": "全键盘操作",
+          "files": "内置文件搜索",
+          "clipboard": "剪贴板历史（含图片与文件）",
+          "apps": "本地已安装应用",
+          "settings": "DPaste 设置项",
+          "web": "网页搜索与网址直达",
+          "emoji": "Emoji 与符号",
+          "calc": "算式与单位换算"
+        },
+        "enabled": "启用聚合搜索",
+        "enabledDesc": "关闭后不注册热键、不建应用与文件索引，等同于未安装",
+        "shortcutLabel": "聚合搜索热键",
+        "shortcutTitle": "唤起热键",
+        "shortcutDesc": "格式如 Alt+Space、Ctrl+Shift+P；留空表示不注册热键",
+        "shortcutSaveBtn": "保存",
+        "shortcutSaved": "热键已保存",
+        "shortcutRestartNote": "热键被其他程序占用时会自动回退到 Ctrl+Alt+Space，并在通知中心提示",
+        "testTitle": "试用",
+        "testButton": "打开搜索面板",
+        "testDesc": "唤起剪贴板面板并把焦点放进搜索框",
+        "launched": "已唤起搜索面板",
+        "launchFailed": "唤起失败：{{error}}",
+        "prefixesTitle": "检索前缀",
+        "prefixesHint": "先输入前缀再输入关键词，即可只在该范围内检索",
+        "prefixes": {
+          "apps": "本地应用",
+          "settings": "设置项",
+          "files": "本地文件",
+          "system": "系统设置项",
+          "emoji": "Emoji 与符号",
+          "calc": "计算与单位换算",
+          "web": "网页搜索"
+        },
+        "featuresTitle": "能力覆盖",
+        "tipsTitle": "使用提示",
+        "tips": {
+          "open": "任意界面按下热键即可唤起，输入即搜",
+          "enter": "Enter 直接执行，Ctrl+Enter 复制结果文本",
+          "prefix": "输入「@」「>」「f 」等前缀切换检索范围",
+          "url": "直接输入网址回车即可在浏览器打开",
+          "order": "结果按匹配度排序，剪贴板内容始终排在最前"
+        }
+      },
+      "advancedFilePreview": {
+        "label": "高级文件预览",
+        "description": "PDF / Office / 音视频直接预览",
+        "features": {
+          "document": "PDF/Word/Excel/PPT",
+          "media": "视频/音频播放",
+          "archive": "压缩包/邮件"
+        },
+        "enabled": "启用高级文件预览",
+        "enabledDesc": "启用后，支持的文件格式将进行内容预览，而非仅显示缩略图",
+        "statusEnabled": "已启用 · {{count}} 个格式",
+        "statusDisabled": "未启用",
+        "formats": {
+          "title": "支持的文件格式",
+          "count": "已启用 {{count}} 个",
+          "groupCount": "{{enabled}}/{{total}}",
+          "groupEmpty": "本组未启用任何格式",
+          "groups": {
+            "document": "文档",
+            "video": "视频",
+            "audio": "音频",
+            "archive": "压缩包",
+            "other": "其他"
+          },
+          "pdf": "PDF 文档",
+          "word": "Word 文档",
+          "excel": "Excel 表格",
+          "ppt": "PowerPoint 演示",
+          "mp4": "MP4 视频",
+          "webm": "WebM 视频",
+          "avi": "AVI 视频",
+          "mov": "QuickTime 视频",
+          "mp3": "MP3 音频",
+          "wav": "WAV 音频",
+          "flac": "FLAC 音频",
+          "ogg": "OGG 音频",
+          "video": "视频文件",
+          "audio": "音频文件",
+          "archive": "压缩包",
+          "zip": "ZIP 压缩包",
+          "7z": "7z 压缩包",
+          "rar": "RAR 压缩包",
+          "tar": "TAR 压缩包",
+          "email": "电子邮件"
+        },
+        "loadFailed": "加载配置失败",
+        "saveFailed": "保存配置失败",
+        "saveSuccess": "配置已保存"
+      },
+      "screenshot": {
+        "label": "截图工具",
+        "description": "截图、标注、马赛克与 OCR",
+        "statusEnabled": "已启用 · {{shortcut}}",
+        "statusDisabled": "未启用",
+        "shortcutLabel": "快捷键",
+        "title": "截图工具",
+        "subtitle": "配置截图快捷键和行为",
+        "shortcutTitle": "截图快捷键",
+        "shortcutDesc": "点击下方按钮重新录入快捷键",
+        "residentTitle": "后台常驻",
+        "residentEnabled": "启用后台常驻",
+        "residentDesc": "关闭截图后保留后台运行，再次启动时秒开。空闲超过 5 分钟自动清理，会占用少量内存（约 30-50 MB）。",
+        "delayTitle": "延迟截图",
+        "delayEnabled": "延迟截图",
+        "delayDesc": "触发后先在光标旁显示倒计时，结束后再捕获屏幕，便于准备画面（展开菜单、悬停提示等）。",
+        "delayOff": "关闭",
+        "delaySeconds": "{{count}} 秒",
+        "shortcutDefault": "Ctrl+Alt+A",
+        "shortcutDefaultMac": "Cmd+Shift+A",
+        "featuresTitle": "功能特性",
+        "features": {
+          "region": "区域选择 + 自动识别窗口",
+          "drawing": "画笔/形状/文本/橡皮擦",
+          "mosaic": "马赛克/模糊（涂抹 + 框选模式）",
+          "ocr": "OCR 文字识别（一键复制）",
+          "qrcode": "二维码扫描（自动识别 + 一键跳转）",
+          "magnifier": "拖拽选区放大镜（3x）",
+          "rounded": "圆角截图输出"
+        },
+        "tipsTitle": "使用提示",
+        "tips": {
+          "shortcut": "按下快捷键启动截图",
+          "drag": "拖拽选择截图区域，或单击自动识别窗口",
+          "annotate": "在选区内使用工具栏进行注释",
+          "save": "点击保存按钮写入剪贴板并归档到历史",
+          "ocr": "点击 OCR 按钮识别选区文字"
+        },
+        "testTitle": "测试",
+        "testButton": "立即启动截图",
+        "testDesc": "点击按钮测试截图功能（不影响快捷键设置）",
+        "launched": "截图已启动",
+        "launchFailed": "启动失败: {{error}}",
+        "enabled": "启用截图工具箱",
+        "enabledDesc": "启用后，可通过快捷键快速启动截图功能",
+        "shortcutSaveBtn": "保存",
+        "shortcutSaved": "快捷键已保存",
+        "shortcutRestartNote": "修改后立即生效",
+        "scrollTitle": "滚动长截图",
+        "scrollModeTitle": "默认滚动方式",
+        "scrollModeDesc": "自动：程序注入滚轮并自动拼接；手动：由你滚动页面，程序跟随捕获。捕获过程中可在控制条随时切换。",
+        "scrollModeAuto": "自动滚动",
+        "scrollModeManual": "手动滚动",
+        "scrollStepTitle": "每次滚动幅度",
+        "scrollStepDesc": "自动模式下每次注入的滚轮格数（运行中会按实际滚动距离自适应调整）。",
+        "scrollStepValue": "{{count}} 格",
+        "scrollMaxHeightTitle": "最大拼接高度",
+        "scrollMaxHeightDesc": "超过该高度自动停止拼接并生成结果，避免内存占用过高（物理像素）。",
+        "scrollMaxHeightValue": "{{count}} px",
+        "scrollPreviewTitle": "显示实时预览",
+        "scrollPreviewDesc": "在滚动控制条上显示已拼接内容的缩略预览。",
+        "scrollAutoCopyTitle": "完成后自动复制",
+        "scrollAutoCopyDesc": "滚动截图结束后自动复制到剪贴板并归档到 DPaste 历史记录。"
+      },
+      "annotation": {
+        "label": "屏幕批注",
+        "description": "在任意画面上批注讲解",
+        "statusEnabled": "已启用 · {{shortcut}}",
+        "statusDisabled": "未启用",
+        "title": "屏幕批注工具",
+        "subtitle": "在任意界面上随时绘图标注，无需离开当前应用",
+        "enabled": "启用屏幕批注",
+        "enabledDesc": "启用后，悬浮球常驻屏幕左下角，一键即可进入绘图模式，随时圈点重点内容",
+        "shortcutTitle": "批注快捷键",
+        "shortcutDesc": "一键启动或退出屏幕批注模式",
+        "shortcutSaveBtn": "保存",
+        "shortcutSaved": "快捷键已保存",
+        "shortcutRestartNote": "修改后立即生效",
+        "autostartTitle": "开机自启",
+        "autostartEnabled": "开机自动显示悬浮球",
+        "autostartDesc": "随系统启动自动显示悬浮球，开盖即用无需手动开启；关闭后也可通过快捷键或本页随时唤起。",
+        "featuresTitle": "功能特性",
+        "features": {
+          "floatingBall": "常驻屏幕左下角的半透明悬浮球，随时待命",
+          "penetration": "穿透模式 — 批注层不挡操作，点击直达下层应用",
+          "toolbar": "可展开工具栏：画笔 / 形状 / 文本 / 橡皮擦",
+          "touchFriendly": "完美适配触摸屏，无键盘也能流畅批注",
+          "multiMonitor": "多显示器支持，自动跟随光标所在屏幕"
+        },
+        "tipsTitle": "使用提示",
+        "tips": {
+          "shortcut": "按下快捷键即可随时唤起屏幕批注",
+          "ballClick": "单击悬浮球进入绘图模式开始标注",
+          "ballDrag": "长按悬浮球可拖到任意位置，不挡视线",
+          "penetration": "在工具栏启用穿透模式，点击可直达下层应用",
+          "touch": "触摸屏下长按等同右键，全部操作均支持触摸"
+        },
+        "testTitle": "测试",
+        "testButton": "立即启动屏幕批注",
+        "testDesc": "点击下方按钮体验屏幕批注功能（不影响快捷键设置）",
+        "launched": "屏幕批注已启动",
+        "launchFailed": "启动失败: {{error}}",
+        "stopButton": "关闭屏幕批注",
+        "stopDesc": "关闭所有批注窗口并退出（悬浮球也会随之消失）"
+      },
+      "ai": {
+        "label": "DPastel · 贴灵",
+        "description": "摘要、翻译、代码解释与写作",
+        "statusEnabled": "已启用 · {{provider}}",
+        "statusDisabled": "未启用",
+        "statusNotConfigured": "已启用 · 待配置",
+        "features": {
+          "localFirst": "本地优先",
+          "multiProvider": "多服务",
+          "privacy": "隐私保护"
+        },
+        "tabs": {
+          "config": "配置",
+          "features": "功能",
+          "skills": "技能",
+          "logs": "日志与统计"
+        },
+        "enableTitle": "启用 DPastel",
+        "enableDesc": "启用后可在剪贴板条目上使用 DPastel（需先配置 AI 服务）",
+        "disabledHint": "请先启用 DPastel 插件，启用后即可配置 AI 服务、技能等深度集成能力。",
+        "skillTitle": "格式转换技能",
+        "disclaimer": {
+          "needsReaccept": "需重新同意",
+          "reviewTitle": "查阅完整免责声明",
+          "reviewDesc": "点击下方按钮查阅完整声明并同意",
+          "reviewBtn": "查阅并同意",
+          "cancelMsg": "未同意免责声明，已取消切换 AI 服务"
+        },
+        "smartTrigger": {
+          "title": "智能场景自动触发",
+          "enableTitle": "启用智能触发",
+          "enableDesc": "检测到验证码、代码片段、长文本等场景时自动 Toast 提示，用户可一键处理（不会自动删除内容）。",
+          "scenesTitle": "触发的场景类型",
+          "scenesDesc": "勾选你希望被检测并提示的场景类型：",
+          "scenes": {
+            "one_time_content": "一次性内容（验证码/订单号/Token）",
+            "code_snippet": "代码片段",
+            "long_article": "长文本（>500 字符）",
+            "duplicate": "重复内容"
+          }
+        },
+        "providerTitle": "AI 服务提供方",
+        "providers": {
+          "ollama": "本地 Ollama",
+          "ollamaDesc": "数据不出本机，推荐隐私敏感用户使用，需先安装 Ollama",
+          "openai_compat": "OpenAI 兼容服务",
+          "openai_compatDesc": "支持 DeepSeek / 智谱 / Moonshot 等多种 AI 服务",
+          "aliyun": "阿里云通义千问",
+          "aliyunDesc": "阿里云 DashScope，OpenAI 兼容格式，国内访问稳定",
+          "custom_http": "自建 AI 服务",
+          "custom_httpDesc": "连接您自己搭建的 AI 服务",
+          "silicon_flow": "硅基流动 SiliconFlow",
+          "silicon_flowDesc": "部分模型免费（有额度限制），支持 Qwen / GLM / DeepSeek 等开源模型",
+          "deep_seek": "DeepSeek 官方",
+          "deep_seekDesc": "deepseek-flash 价格最低（输入 1 元/百万字），原生多模态，需充值使用",
+          "zhipu": "智谱 GLM",
+          "zhipuDesc": "GLM-4.7-Flash 免费（有额度限制）、支持超长文本，无需充值"
+        },
+        "localBadge": "本地",
+        "freeBadge": "部分免费",
+        "paidBadge": "需充值",
+        "ollamaGuideTitle": "Ollama 安装与配置",
+        "ollamaInstall": "一键安装 Ollama",
+        "ollamaInstallDesc": "点击“立即安装”按钮，会自动弹出窗口下载并安装 Ollama，请耐心等待整个过程完成。",
+        "ollamaInstallBtn": "立即安装",
+        "ollamaInstalling": "启动中...",
+        "ollamaInstallSuccess": "安装已启动，请在弹出的窗口中等待下载和安装完成",
+        "ollamaInstallFailed": "启动安装失败",
+        "copyCmd": "复制命令",
+        "openWebsite": "访问官网",
+        "ollamaPull": "拉取推荐模型",
+        "downloadBtn": "前往下载",
+        "connectionTitle": "连接配置",
+        "baseUrlLabel": "服务地址",
+        "baseUrlHint": "官方默认：",
+        "baseUrlRestore": "恢复默认",
+        "baseUrlRestoreTitle": "恢复为官方默认地址：{{url}}",
+        "baseUrlNormalized": "已自动规范化服务地址（自动去除尾部 / 或补全 /v1）",
+        "baseUrlEndpoint": "请求端点：",
+        "modelLabel": "模型名",
+        "thinkingMode": {
+          "title": "深度思考",
+          "desc": "回答前深度思考，更慢但更深入",
+          "auto": "自动",
+          "on": "开启",
+          "off": "关闭",
+          "hint": {
+            "default": "默认\"开启\"：主动启用深度思考。\"自动\"则尊重模型默认行为。",
+            "deepseek": "DeepSeek V4 默认即开思考。Off 主动关闭可加速简单任务；On 保留默认思考行为。",
+            "zhipu": "智谱 GLM-4.5+ 默认动态思考（模型自动判断）。Off 主动关闭；On 保留默认思考行为。",
+            "siliconflow": "SiliconFlow 混合思考模型（如 deepseek-v3.2）支持 On/Off 切换；纯思考模型（如 R1）不受影响。",
+            "ollama": "Ollama 的 Qwen3 等模型支持深度思考开关。\"自动\"尊重模型默认行为；部分模型可能不支持。"
+          },
+          "unsupported": {
+            "default": "该服务暂不支持深度思考开关",
+            "aliyun": "阿里云 Qwen 暂不支持深度思考开关",
+            "openai_compat": "该服务不支持深度思考开关",
+            "custom_http": "深度思考是否可用取决于您的服务实现"
+          }
+        },
+        "apiKeyLabel": "API Key",
+        "apiKeyPlaceholder": "输入 API Key（将安全保存到系统）",
+        "apiKeyStored": "已存储",
+        "toggleVisibility": "显示/隐藏",
+        "saveBtn": "保存",
+        "clearBtn": "清除",
+        "apiKeySaved": "API Key 已安全保存",
+        "apiKeyCleared": "API Key 已清除",
+        "translateLangLabel": "默认翻译目标语言",
+        "privacyTitle": "隐私与数据安全",
+        "consentTitle": "我已了解并同意数据传输",
+        "consentDesc": "使用云端 AI 服务时，剪贴板内容将发送到对应服务商处理。请确认您同意此数据流向。本地 Ollama 无需此确认。",
+        "testTitle": "连接测试",
+        "testBtn": "测试连接",
+        "testDesc": "验证 AI 服务是否可正常连接",
+        "featuresTitle": "功能开关",
+        "featureList": {
+          "summarize": "智能摘要",
+          "summarizeDesc": "长文本压缩为简洁摘要",
+          "translate": "智能翻译",
+          "translateDesc": "多语言互译",
+          "explain_code": "代码解释",
+          "explain_codeDesc": "解释代码功能与潜在问题",
+          "rewrite": "写作",
+          "rewriteDesc": "润色 / 改写 / 续写 / 纠错",
+          "extract_data": "数据提取",
+          "extract_dataDesc": "从文本中提取关键信息",
+          "classify": "智能分类",
+          "classifyDesc": "建议分类标签",
+          "explain": "内容解释",
+          "explainDesc": "解释名词、概念、术语"
+        },
+        "banner": {
+          "title": "DPastel 已启用，但尚未配置完成",
+          "desc": "选免费云 AI 或本地 Ollama 快速配置",
+          "useFreeCloud": "使用免费云 AI",
+          "useLocal": "使用本地 Ollama"
+        },
+        "ollamaStatus": {
+          "ready": "Ollama 运行正常",
+          "readyDesc": "已检测到 {{count}} 个本地模型，可直接使用",
+          "notInstalled": "Ollama 未安装",
+          "notInstalledDesc": "请先下载并安装 Ollama，安装后重启本应用",
+          "notRunning": "Ollama 未运行",
+          "notRunningDesc": "请启动 Ollama 服务（通常安装后会自动启动）",
+          "noModels": "Ollama 已运行，但无本地模型",
+          "noModelsDesc": "请点击上方“拉取推荐模型”按钮下载一个模型"
+        },
+        "balance": {
+          "check": "查询余额",
+          "checking": "查询中...",
+          "current": "当前余额：{{amount}} {{currency}}",
+          "low": "余额不足，请及时充值",
+          "recharge": "前往充值"
+        },
+        "guide": {
+          "title": "新手引导（共 {{count}} 步）",
+          "siliconflow": {
+            "step1Title": "注册硅基流动账号",
+            "step1Desc": "访问硅基流动官网，点击右上角「注册/登录」，支持手机号或 GitHub 登录。新用户送 14 元额度。",
+            "step1Btn": "前往注册",
+            "step2Title": "了解 API Key",
+            "step2Desc": "API Key 是一串以 sk- 开头的密钥，用于让本应用调用硅基流动的 AI 模型。请妥善保管，不要泄露给他人。",
+            "step2Tip": "API Key 只需创建一次，可重复使用。小参数模型（如 Qwen/Qwen3-8B）有免费额度（非无限）。",
+            "step3Title": "选择免费模型",
+            "step3Desc": "默认模型 Qwen/Qwen3-8B-Instruct 已自动填入，无需修改。该模型有免费额度，适合中文摘要、翻译等场景。",
+            "step4Title": "创建 API Key",
+            "step4Desc": "进入「API 密钥」页面，点击「新建 API 密钥」，复制生成的密钥（以 sk- 开头）。",
+            "step4Btn": "前往 API 密钥页",
+            "step5Title": "粘贴 API Key 到上方",
+            "step5Desc": "将复制的 API Key 粘贴到上方「API Key」输入框，点击「保存」按钮，然后点击「测试连接」验证是否成功。",
+            "footnote": "硅基流动部分模型提供免费额度（非无限）。本应用仅在您主动调用 AI 时发送剪贴板内容。"
+          },
+          "deepseek": {
+            "step1Title": "注册 DeepSeek 账号",
+            "step1Desc": "访问 DeepSeek 开放平台，点击「注册」，使用手机号登录。",
+            "step1Btn": "前往注册",
+            "step2Title": "充值使用金额",
+            "step2Desc": "DeepSeek 无免费额度，需充值后使用。推荐充值 10 元（约 1.5 美元）。",
+            "step2Tip": "DeepSeek v4.1 flash 是目前最便宜的强能力模型，原生支持多模态（图片输入），10 元足够个人使用数月。",
+            "step3Title": "创建 API Key",
+            "step3Desc": "进入「API Keys」页面，点击「创建 API Key」，复制生成的密钥（以 sk- 开头）。",
+            "step3Btn": "前往 API Keys 页",
+            "step4Title": "粘贴 API Key 并测试",
+            "step4Desc": "将 API Key 粘贴到上方输入框并保存，点击「测试连接」验证。若返回余额不足错误，请前往充值。",
+            "step4Btn": "前往充值",
+            "step4Tip": "余额不足时会自动提示您充值。可随时点击上方“查询余额”查看剩余金额。",
+            "step5Title": "选择模型版本",
+            "step5Desc": "默认使用 deepseek-flash（原生多模态，最便宜、速度最快）。",
+            "footnote": "DeepSeek 支持超长文本（约 100 万字），高峰时段（9-12点、14-18点）价格翻倍，建议错峰使用。"
+          },
+          "zhipu": {
+            "step1Title": "注册智谱开放平台账号",
+            "step1Desc": "通过下方邀请链接注册，可获得专属赠送额度。点击右上角「注册/登录」，支持手机号或 GitHub 登录。",
+            "step1Btn": "通过邀请链接注册",
+            "step2Title": "了解 GLM-4.7-Flash 免费政策",
+            "step2Desc": "GLM-4.7-Flash 为免费模型（有额度限制），支持超长文本，无需充值。",
+            "step3Title": "创建 API Key",
+            "step3Desc": "登录后进入「API Keys」管理页面，点击「创建 API Key」，复制生成的密钥。",
+            "step3Btn": "前往 API Keys 页",
+            "step4Title": "粘贴 API Key 并测试",
+            "step4Desc": "将 API Key 粘贴到上方输入框并保存，默认模型 glm-4.7-flash 无需修改。点击「测试连接」验证是否配置成功。",
+            "footnote": "GLM-4.7-Flash 免费（有额度限制）。智谱平台还提供 GLM-4.6V-Flash（视觉推理）等免费模型，可在智谱官网查看。"
+          }
+        },
+        "callLog": {
+          "title": "调用日志与 Token 统计",
+          "titleDesc": "查看每一次 AI 调用的详情与 Token 消耗",
+          "titleSubDesc": "所有 AI 操作都会被记录，方便您查看使用情况和费用。",
+          "totalCalls": "总调用",
+          "totalTokens": "总 Token",
+          "todayTokens": "今日 Token",
+          "successRate": "成功率",
+          "byType": "按类型分布",
+          "byFeature": "按功能分布（Top 5）",
+          "refresh": "刷新",
+          "clear": "清空日志",
+          "clearConfirm": "确定要清空所有 AI 调用日志吗？此操作不可撤销。",
+          "empty": "暂无调用记录",
+          "failed": "失败",
+          "inputPreview": "输入预览",
+          "outputPreview": "输出预览",
+          "errorDetail": "错误详情",
+          "metadata": "附加信息",
+          "countShown": "共 {{count}} 条记录",
+          "session": "历史会话",
+          "hasSession": "该记录关联一个 Agent 历史会话，可打开查看",
+          "openSession": "打开对话",
+          "filter": {
+            "all": "全部",
+            "feature": "功能调用",
+            "protocol": "直接调用",
+            "transform": "格式转换",
+            "knowledge": "知识归纳",
+            "failedOnly": "仅看失败"
+          }
+        }
+      }
+    }
+  },
+  "subscription": {
+    "title": "订阅",
+    "subtitle": "管理您的订阅状态和 App Store 订阅",
+    "loading": "加载订阅状态中...",
+    "freeMode": {
+      "title": "应用已完全免费",
+      "description": "所有功能已免费开放",
+      "existingSubscriptionNotice": "如果您有活跃的订阅，它将在当前计费周期结束后不再续费。您可以在 App Store 设置中管理订阅。",
+      "thankYou": "感谢您的支持！",
+      "rateApp": {
+        "title": "喜欢 DPaste 吗？",
+        "description": "在 App Store 为我们评分",
+        "button": "⭐ 去评价"
+      },
+      "featuresAvailable": "所有功能现已免费使用",
+      "featuresList": [
+        "50+ 种粘贴能力（OCR识别、JSON处理、文本加工转化、命名风格转换等）",
+        "钉到屏幕 - 让文字、图片、重要信息常驻屏幕，随时可见",
+        "记住来源网页 - 一键回源，快速返回原始页面",
+        "高级搜索 - 图片OCR搜索、应用来源、时间、内容大小等多维度筛选",
+        "以及更多高级功能"
+      ]
+    },
+    "noSubscriptions": "暂无订阅",
+    "noSubscriptionsDesc": "您当前没有激活的订阅。",
+    "currentVersion": {
+      "free": "免费版",
+      "trial": "试用版",
+      "pro": "PRO版",
+      "license": "PRO版（永久许可证）",
+      "title": "您正在使用 DPaste 的{{version}}",
+      "description": {
+        "free": "拥有核心剪贴板功能",
+        "trial": "拥有完整 PRO 版功能",
+        "pro": "拥有专业级完整功能套件"
+      },
+      "licenseDescription": "永久许可证，激活于 {{date}}"
+    },
+    "features": {
+      "title": "PRO版功能",
+      "list": [
+        "50+种粘贴能力（OCR识别、JSON处理、文本加工转化、命名风格转换等）",
+        "钉到屏幕 - 让文字、图片、重要信息常驻屏幕，随时可见",
+        "记住来源网页 - 一键回源，快速返回原始页面",
+        "高级搜索 - 图片OCR搜索、应用来源、时间、内容大小等多维度筛选",
+        {
+          "text": "以及更多高级功能",
+          "link": {
+            "text": "查看帮助文档",
+            "url": "https://lvshu.cc.cd/docs"
+          }
+        }
+      ]
+    },
+    "products": {
+      "title": "选择订阅计划",
+      "loading": "加载产品中...",
+      "loadFailed": "加载产品失败",
+      "monthly": "月付",
+      "yearly": "年付",
+      "subscribe": "订阅",
+      "subscribing": "订阅中...",
+      "currentPlan": "当前计划",
+      "premiumAnnual": "高级版 (全年)"
+    },
+    "status": {
+      "label": "状态",
+      "active": "已激活",
+      "inactive": "未激活",
+      "trial": "试用中",
+      "expiring": "即将过期",
+      "expiresOn": "将于 {{date}} 过期"
+    },
+    "expiresDate": "过期时间",
+    "autoRenew": "自动续订",
+    "trial": "试用期",
+    "trialActive": "试用中",
+    "trialRemainingDays": "剩余{{days}}天",
+    "yes": "是",
+    "no": "否",
+    "license": {
+      "title": "永久许可证",
+      "status": {
+        "active": "已激活（永久有效）"
+      },
+      "activationCode": "激活码",
+      "activatedAt": "激活时间"
+    },
+    "mixedLicenseNotice": "您同时拥有永久许可证和 App Store 订阅。永久许可证已生效，App Store 订阅信息如下：",
+    "actions": {
+      "redeem": "兑换",
+      "restore": "恢复购买",
+      "restoring": "恢复中...",
+      "refresh": "刷新",
+      "refreshing": "刷新中...",
+      "subscribe": "订阅",
+      "subscribing": "订阅中...",
+      "manage": "管理"
+    },
+    "loadingPrice": "加载中...",
+    "messages": {
+      "storekitUnavailable": "订阅服务不可用",
+      "storekitUnavailableDesc": "当前系统不支持订阅功能。",
+      "loadFailed": "加载订阅状态失败",
+      "restoreFailed": "恢复购买失败",
+      "restoreTimeout": "恢复购买超时，请稍后重试",
+      "restoreNoTransactions": "没有找到可恢复的购买",
+      "openAppStoreFailed": "打开 App Store 失败",
+      "purchaseFailed": "购买失败",
+      "purchaseCancelled": "购买已取消",
+      "purchaseSuccess": "订阅成功！",
+      "noProductsAvailable": "暂无可用的订阅产品，请稍后重试。",
+      "openLinkFailed": "打开链接失败"
+    },
+    "legal": {
+      "termsOfUse": "使用条款",
+      "privacyPolicy": "隐私政策",
+      "agreementText": "订阅即表示同意",
+      "and": "和"
+    },
+    "restoreDialog": {
+      "title": "请选择恢复购买的方式",
+      "restoreFromAppStore": "从 App Store 恢复",
+      "restoreWithLicenseKey": "使用激活码恢复",
+      "licenseInputLabel": "请输入激活码",
+      "licenseInputPlaceholder": "请输入激活码",
+      "licenseInputRequired": "请输入激活码",
+      "licenseInputInvalid": "激活码格式不正确，应为 XXXX-XXXX-XXXX-XXXX",
+      "cancel": "取消",
+      "activating": "激活中...",
+      "activateSuccess": "激活成功",
+      "activateFailed": "激活失败",
+      "errors": {
+        "codeNotFound": "激活码不存在，请检查激活码是否正确",
+        "codeAlreadyUsed": "激活码已被其他设备使用",
+        "codeRevoked": "激活码已被撤销",
+        "deviceAlreadyBound": "该设备已被其他激活码绑定",
+        "networkError": "网络请求失败，请检查网络连接后重试",
+        "unknownError": "激活失败，请稍后重试"
+      }
+    }
+  },
+  "about": {
+    "title": "关于",
+    "version": "版本",
+    "description": "智能剪贴板管理工具",
+    "subtitle": "应用信息、版本更新和技术支持",
+    "viewChangelog": "查看更新日志",
+    "devPassword": {
+      "placeholder": "请输入密码",
+      "wrong": "密码错误"
+    },
+    "website": {
+      "title": "官网",
+      "hint": "点击访问"
+    },
+    "feedback": {
+      "title": "问题反馈",
+      "description": "遇到问题？欢迎联系我们",
+      "wechat": "微信",
+      "wechatCopyHint": "点击复制微信号",
+      "wechatCopied": "已复制",
+      "qqGroup": "QQ群",
+      "qqGroupJoinHint": "点击加入官方QQ群"
+    },
+    "repositories": {
+      "title": "GitHub & Gitee 仓库",
+      "description": "欢迎 Star 或提交 Issue"
+    }
+  },
+  "dev": {
+    "title": "开发工具",
+    "trial": {
+      "title": "试用期管理",
+      "loading": "加载中...",
+      "status": "当前状态",
+      "isActive": "是否有效",
+      "remainingDays": "剩余天数",
+      "startTime": "开始时间",
+      "error": "错误信息",
+      "yes": "是",
+      "no": "否",
+      "days": "天",
+      "actions": {
+        "end": "结束试用",
+        "reset": "重新开始试用"
+      },
+      "refresh": "刷新状态",
+      "operating": "操作中...",
+      "confirmEnd": "确定要结束试用期吗？此操作将删除试用期数据。",
+      "confirmReset": "确定要重置试用期吗？此操作将删除现有试用期数据并重新开始。",
+      "endSuccess": "试用期已结束",
+      "endFailed": "结束试用期失败",
+      "resetSuccess": "试用期已重置",
+      "resetFailed": "重置试用期失败",
+      "loadFailed": "加载试用期状态失败"
+    },
+    "subscription": {
+      "title": "订阅模拟管理",
+      "loading": "加载中...",
+      "status": "当前订阅状态",
+      "noSubscriptions": "暂无订阅",
+      "productId": "产品ID",
+      "isActive": "是否激活",
+      "expiresDate": "过期时间",
+      "isInTrial": "是否在试用期",
+      "willAutoRenew": "是否自动续订",
+      "yes": "是",
+      "no": "否",
+      "actions": {
+        "purchase": "模拟购买订阅",
+        "cancel": "取消订阅",
+        "expire": "模拟过期",
+        "clearAll": "清除所有订阅"
+      },
+      "refresh": "刷新状态",
+      "operating": "操作中...",
+      "purchaseDurationPrompt": "请输入订阅时长（月数，默认12个月）：",
+      "invalidDuration": "无效的订阅时长",
+      "confirmCancel": "确定要取消此订阅吗？",
+      "confirmExpire": "确定要让此订阅过期吗？",
+      "confirmClearAll": "确定要清除所有模拟订阅吗？此操作不可恢复。",
+      "purchaseSuccess": "模拟购买订阅成功",
+      "purchaseFailed": "模拟购买订阅失败",
+      "cancelSuccess": "订阅已取消",
+      "cancelFailed": "取消订阅失败",
+      "expireSuccess": "订阅已设置为过期",
+      "expireFailed": "设置订阅过期失败",
+      "clearAllSuccess": "已清除所有模拟订阅",
+      "clearAllFailed": "清除所有订阅失败",
+      "loadFailed": "加载订阅状态失败"
+    },
+    "license": {
+      "title": "许可证管理",
+      "loading": "加载中...",
+      "status": "当前许可证状态",
+      "noLicense": "暂无许可证",
+      "activationCode": "激活码",
+      "activatedAt": "激活时间",
+      "hardwareFingerprint": "硬件指纹",
+      "localVerification": "本地验证",
+      "verificationStatus": "验证状态",
+      "actions": {
+        "clear": "清理许可证"
+      },
+      "refresh": "刷新状态",
+      "operating": "操作中...",
+      "confirmClear": "确定要清理许可证吗？此操作将删除当前激活的许可证，此操作不可恢复。",
+      "clearSuccess": "许可证已清理",
+      "clearFailed": "清理许可证失败",
+      "loadFailed": "加载许可证信息失败"
+    },
+    "config": {
+      "title": "开发配置",
+      "useRealSubscriptions": "使用真实订阅",
+      "useRealSubscriptionsDesc": "启用后将使用真实的 StoreKit API 获取订阅信息，而不是模拟数据。切换后需要刷新订阅状态才能看到效果。",
+      "enabled": "已启用",
+      "disabled": "已禁用"
+    },
+    "database": {
+      "title": "数据库查询"
+    }
+  },
+  "updateCheck": {
+    "title": "检查更新",
+    "currentVersion": "当前版本",
+    "checkButton": "检查更新",
+    "checking": "检查中...",
+    "upToDate": "已是最新版本",
+    "updateAvailable": "发现新版本 v{{version}}",
+    "updateButton": "立即更新",
+    "updating": "更新中...",
+    "downloading": "正在下载更新",
+    "downloadingShort": "下载中",
+    "error": "检查失败，请稍后重试",
+    "retryButton": "重试",
+    "lastCheckTime": "最后检查时间",
+    "installerDownloaded": "已下载",
+    "installNowButton": "立即安装",
+    "redownloadButton": "重新下载安装",
+    "checksumError": "文件校验失败，文件可能损坏",
+    "installAnywayButton": "仍要安装",
+    "goToDownloadPage": "前往官网下载",
+    "changelogTitle": "v{{version}} 更新日志",
+    "loadingChangelog": "加载更新日志...",
+    "noChangelog": "暂无更新日志",
+    "changelogLoadError": "获取更新日志失败，请检查网络连接",
+    "viewMoreChangelog": "查看更多",
+    "collapseChangelog": "收起"
+  }
+}

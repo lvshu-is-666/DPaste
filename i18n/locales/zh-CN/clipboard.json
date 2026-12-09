@@ -1,0 +1,113 @@
+{
+  "emptyState": {
+    "noResults": "未找到匹配项目",
+    "empty": "剪贴板为空",
+    "noResultsHint": "尝试不同的关键词",
+    "emptyHint": "复制内容后会自动出现在这里",
+    "tips": {
+      "title": "💡 小贴士：",
+      "filter": "使用分类筛选快速查找",
+      "paste": "双击项目可快速粘贴",
+      "menu": "右键查看更多操作"
+    }
+  },
+  "search": {
+    "placeholder": "搜索剪贴板内容...",
+    "expand": "展开搜索",
+    "clear": "清除"
+  },
+  "limitReached": {
+    "list": "使用搜索或筛选来查找更多内容",
+    "card": "使用搜索或筛选查找更多"
+  },
+  "menu": {
+    "favorite": "添加收藏",
+    "unfavorite": "取消收藏",
+    "share": "分享"
+  },
+  "share": {
+    "title": "分享剪贴板内容",
+    "copyImage": "复制图片",
+    "copied": "已复制",
+    "downloadImage": "下载图片",
+    "shareText": "分享文本",
+    "errorNoContent": "没有可分享的内容",
+    "errorGenerateImage": "生成分享图片失败",
+    "errorCopyImage": "复制图片失败",
+    "errorNoText": "没有可分享的文本",
+    "errorShareText": "分享文本失败"
+  },
+  "login": {
+    "required": "请先登录才能使用剪贴板粘贴功能",
+    "hint": "点击工具栏左侧头像即可登录",
+    "title": "需要登录",
+    "loginNow": "立即登录"
+  },
+  "toolbar": {
+    "advancedFilter": "高级筛选",
+    "moreActions": "更多操作",
+    "dragWindow": "拖动窗口",
+    "pinWindow": "钉住窗口（点击后窗口不会自动隐藏）",
+    "unpinWindow": "取消钉住（点击后窗口将自动隐藏）",
+    "switchToListWindow": "切换到列表窗口",
+    "switchToCardWindow": "切换到卡片窗口（横屏）",
+    "clearFilters": "清除筛选",
+    "clearFiltersTooltip": "清除所有筛选条件（ESC）"
+  },
+  "filePreview": {
+    "noFiles": "📁 无文件内容",
+    "singleFileTitle": "📄 文件信息",
+    "multipleFilesTitle": "📁 文件列表 (共 {{count}} 个文件)",
+    "totalSize": "总大小: {{size}}",
+    "folder": "📁 文件夹",
+    "fileItem": "文件 {{index}}",
+    "moreFiles": "... 还有 {{count}} 个文件未显示",
+    "moreItems": "还有 {{count}} 个项目...",
+    "moreFilesShort": "还有 {{count}} 个文件..."
+  },
+  "timestamp": {
+    "weekdayPrefix": "星期",
+    "milliseconds": "毫秒",
+    "seconds": "秒",
+    "weekdays": ["一", "二", "三", "四", "五", "六", "日"]
+  },
+  "color": {
+    "loadFailed": "颜色数据加载失败",
+    "palette": {
+      "similar": "相近",
+      "complementary": "互补",
+      "analogous": "类比",
+      "primary": "原色"
+    },
+    "copyHint": "点击复制",
+    "formats": {
+      "hex": "HEX",
+      "rgb": "RGB",
+      "hsl": "HSL"
+    }
+  },
+  "url": {
+    "openInBrowser": "在浏览器打开",
+    "faviconFallback": "网站图标"
+  },
+  "image": {
+    "sourceFileMissing": "源文件不存在",
+    "showingThumbnail": "正在显示缩略图，源文件不存在"
+  },
+  "unknownFormat": {
+    "defaultDescription": "特殊格式内容",
+    "defaultMessage": "此内容暂不支持预览",
+    "powerpoint": "Microsoft PowerPoint 内容（不可预览）",
+    "word": "Microsoft Word 内容（不可预览）",
+    "excel": "Microsoft Excel 内容（不可预览）",
+    "keynote": "Keynote 内容（不可预览）",
+    "pages": "Pages 内容（不可预览）",
+    "numbers": "Numbers 内容（不可预览）",
+    "generic": "特殊格式内容（不可预览，{{count}} 种格式）"
+  },
+  "autoPinNotification": {
+    "title": "连续粘贴模式",
+    "toggleWindowSuffix": "唤起剪贴板",
+    "dontAskAgain": "下次不再提醒"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "welcome": {
+    "content": "Welcome to DPaste — your smart clipboard assistant 🎉\nEverything you copy stays here automatically, so you never lose it again.\n\n✨ What it can do for you:\n• Smart Classification: text, images, links and colors are sorted automatically\n• Special Paste: right-click any item to paste it in a different format\n• Pin to Desktop: keep important items on your desktop, ready to use\n• Continuous Paste: fill forms or enter data one item after another\n• AI Helper: turn images into text, translate, or summarize in a click\n• QR Codes: generate and scan QR codes to share more easily\n\n👉 Try opening the samples below to see what DPaste can do.",
+    "preview": "Welcome to DPaste — your smart clipboard assistant"
+  },
+  "quickGuide": {
+    "content": "Get started with DPaste in 3 seconds:\n\n• Open clipboard: Ctrl + Shift + V (⌘ + Shift + V on Mac)\n• Close window: Ctrl + W or Esc\n• Move selection: Arrow keys\n• Paste selected item: Double-click / Ctrl + V / Enter\n• Delete an item: Delete\n• Pin to desktop: select an item and press P, or click \"Pin\"\n\nFor more, press F1 anytime to open help.",
+    "preview": "Get started with DPaste in 3 seconds:"
+  },
+  "todoExample": {
+    "content": "Today's To-Do 📝\n□ Buy milk and eggs\n□ Pick up the kids at 5:00 PM\n□ Call Mom\n□ Pay the utility bill\n□ Book a weekend check-up",
+    "preview": "Today's To-Do 📝"
+  },
+  "linkExample": {
+    "content": "https://lvshu.cc.cd/",
+    "preview": "https://lvshu.cc.cd/ ｜ DPaste official site"
+  },
+  "addressExample": {
+    "content": "Shipping Address:\nJohn Smith\nPhone: +1 415-000-0000\n88 Sunshine Rd, Apt 502, Happy District, Springfield\nZip: 12345",
+    "preview": "Shipping Address: John Smith, Springfield…"
+  },
+  "shoppingExample": {
+    "content": "Continuous Paste is super handy 🛒\nNeed to enter a long list of product IDs?\nCopy each ID separately — DPaste lines them up,\nthen click \"Continuous Paste\" to fill the boxes one by one. 10x faster data entry.",
+    "preview": "Continuous Paste is super handy 🛒"
+  },
+  "colorExample": {
+    "content": "#3b82f6",
+    "preview": "#3b82f6 ｜ Fresh Blue"
+  },
+  "aiExample": {
+    "content": "Let AI save you time 🤖\n• Too much text in a screenshot? Right-click \"Extract Text (OCR)\" to grab it instantly\n• Foreign language? Right-click \"Translate\" to understand it right away\n• Long article too dense? Right-click \"Summarize\" to get the key points\n\nAll in the right-click menu — copy something and give it a try.",
+    "preview": "Let AI save you time 🤖"
+  },
+  "pluginsExample": {
+    "content": "Handy built-in plugins 🧩\n\nOpen \"Settings → Plugins\" to enable these useful built-ins:\n\n• Screenshot Toolbox: capture in a snap, auto-extract text (OCR), and blur sensitive parts\n• AI Assistant: translate, summarize and rewrite — local-first for your privacy\n• Advanced File Preview: preview documents, images, videos and archives directly\n• Special Paste: right-click to convert / format content, or script your own\n• Screen Annotation: a floating ball to mark up and circle anything on screen\n\nAll plugins are free and built-in — ready to use, no extra install needed.",
+    "preview": "Handy built-in plugins 🧩"
+  },
+  "codeExample": {
+    "content": "function greetUser(name: string) {\n  console.log(`Hello, ${name}!`);\n  return `Welcome to DPaste!`;\n}\n\n// Developers: code is auto-highlighted and can be copied as plain text\n// Try the right-click menu: format / minify / copy to file\n// Right-click also supports: JSON, SQL and command operations\ngreetUser(\"Developer\");",
+    "preview": "function greetUser(name: string) {"
+  },
+  "jsonExample": {
+    "content": "{\n  \"name\": \"DPaste\",\n  \"version\": \"2.0\",\n  \"description\": \"Intelligent clipboard tool\",\n  \"features\": [\n    \"Smart Classification\",\n    \"Special Paste\",\n    \"Pin to Desktop\"\n  ]\n}",
+    "preview": "{ \"name\": \"DPaste\", ... }"
+  },
+  "commandExample": {
+    "content": "npm run dev",
+    "preview": "npm run dev"
+  },
+  "appName": "DPaste",
+  "imageAppName": "Screenshot Toolbox",
+  "imageCaption": "This is a sample screenshot: right-click it to \"Scan QR Code\", \"Extract Text\" or \"Save Image\". DPaste manages all your screenshots automatically."
+}

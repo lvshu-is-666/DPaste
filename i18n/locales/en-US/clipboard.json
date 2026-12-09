@@ -1,0 +1,114 @@
+{
+  "emptyState": {
+    "noResults": "No matching items found",
+    "empty": "Clipboard is empty",
+    "noResultsHint": "Try different keywords",
+    "emptyHint": "Copied content will appear here automatically",
+    "tips": {
+      "title": "💡 Tips:",
+      "search": "Press Ctrl+F to search",
+      "filter": "Use category filters to find quickly",
+      "paste": "Double-click to paste quickly",
+      "menu": "Right-click for more actions"
+    }
+  },
+  "search": {
+    "placeholder": "Search clipboard content...",
+    "expand": "Expand search",
+    "clear": "Clear"
+  },
+  "limitReached": {
+    "list": "Use search or filters to find more content",
+    "card": "Use search or filters to find more"
+  },
+  "menu": {
+    "favorite": "Add to Favorites",
+    "unfavorite": "Remove from Favorites",
+    "share": "Share"
+  },
+  "share": {
+    "title": "Share Clipboard Content",
+    "copyImage": "Copy Image",
+    "copied": "Copied",
+    "downloadImage": "Download Image",
+    "shareText": "Share Text",
+    "errorNoContent": "No content to share",
+    "errorGenerateImage": "Failed to generate share image",
+    "errorCopyImage": "Failed to copy image",
+    "errorNoText": "No text to share",
+    "errorShareText": "Failed to share text"
+  },
+  "login": {
+    "required": "Please log in first to use clipboard paste functionality",
+    "hint": "Click the avatar on the left side of the toolbar to log in",
+    "title": "Login Required",
+    "loginNow": "Log In Now"
+  },
+  "toolbar": {
+    "advancedFilter": "Advanced Filter",
+    "moreActions": "More Actions",
+    "dragWindow": "Drag Window",
+    "pinWindow": "Pin Window (window will not auto-hide after clicking)",
+    "unpinWindow": "Unpin Window (window will auto-hide after clicking)",
+    "switchToListWindow": "Switch to List Window",
+    "switchToCardWindow": "Switch to Card Window (landscape)",
+    "clearFilters": "Clear Filters",
+    "clearFiltersTooltip": "Clear All Filters (ESC)"
+  },
+  "filePreview": {
+    "noFiles": "📁 No file content",
+    "singleFileTitle": "📄 File Information",
+    "multipleFilesTitle": "📁 File List ({{count}} files)",
+    "totalSize": "Total Size: {{size}}",
+    "folder": "📁 Folder",
+    "fileItem": "File {{index}}",
+    "moreFiles": "... {{count}} more files not shown",
+    "moreItems": "{{count}} more items...",
+    "moreFilesShort": "{{count}} more files..."
+  },
+  "timestamp": {
+    "weekdayPrefix": "Week",
+    "milliseconds": "ms",
+    "seconds": "sec",
+    "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+  },
+  "color": {
+    "loadFailed": "Color data loading failed",
+    "palette": {
+      "similar": "Sim",
+      "complementary": "Comp",
+      "analogous": "Ana",
+      "primary": "Prim"
+    },
+    "copyHint": "Click to copy",
+    "formats": {
+      "hex": "HEX",
+      "rgb": "RGB",
+      "hsl": "HSL"
+    }
+  },
+  "url": {
+    "openInBrowser": "Open in Browser",
+    "faviconFallback": "Website Icon"
+  },
+  "image": {
+    "sourceFileMissing": "Source file missing",
+    "showingThumbnail": "Showing thumbnail, source file missing"
+  },
+  "unknownFormat": {
+    "defaultDescription": "Special format content",
+    "defaultMessage": "This content is not previewable",
+    "powerpoint": "Microsoft PowerPoint content (not previewable)",
+    "word": "Microsoft Word content (not previewable)",
+    "excel": "Microsoft Excel content (not previewable)",
+    "keynote": "Keynote content (not previewable)",
+    "pages": "Pages content (not previewable)",
+    "numbers": "Numbers content (not previewable)",
+    "generic": "Special format content (not previewable, {{count}} formats)"
+  },
+  "autoPinNotification": {
+    "title": "Continuous Paste Mode",
+    "toggleWindowSuffix": "Toggle clipboard",
+    "dontAskAgain": "Don't show again"
+  }
+}

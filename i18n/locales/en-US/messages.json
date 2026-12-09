@@ -1,0 +1,25 @@
+{
+  "success": {
+    "saved": "Saved successfully",
+    "deleted": "Deleted successfully",
+    "updated": "Updated successfully",
+    "copied": "Copied to clipboard",
+    "pasted": "Pasted successfully"
+  },
+  "info": {
+    "loading": "Loading...",
+    "processing": "Processing...",
+    "noData": "No data available",
+    "noResults": "No matching results found"
+  },
+  "warning": {
+    "unsavedChanges": "You have unsaved changes",
+    "confirmAction": "Please confirm this action"
+  },
+  "category": {
+    "manageInSettings": "Please use Settings page to manage categories (Category Management tab)"
+  },
+  "notification": {
+    "startup": "DPaste started - Press {{shortcut}} to open clipboard window"
+  }
+}

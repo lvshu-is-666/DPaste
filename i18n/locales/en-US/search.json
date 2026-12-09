@@ -1,0 +1,148 @@
+{
+  "mode": {
+    "all": "All",
+    "clipboard": "Clipboard",
+    "settings": "Settings",
+    "apps": "Apps",
+    "web": "Web",
+    "files": "Files",
+    "system": "System settings",
+    "emoji": "Symbols",
+    "calc": "Calculator",
+    "other": "Other results"
+  },
+  "hint": {
+    "loading": "Searching…",
+    "indexing": "Building index — results refresh automatically…",
+    "apps": "{n} apps",
+    "settings": "{n} settings",
+    "web": "{n} web",
+    "files": "{n} files",
+    "system": "{n} system settings",
+    "emoji": "{n} symbols",
+    "calc": "{n} results",
+    "summary": "{parts}"
+  },
+  "empty": {
+    "typed": "No matches",
+    "hint": "Type to search"
+  },
+  "row": {
+    "viewAll": "View all",
+    "viewAllHint": "See every matching {group} result"
+  },
+  "footer": {
+    "select": "Select",
+    "run": "Run",
+    "actions": "Actions",
+    "close": "Close",
+    "collapse": "Collapse",
+    "exit": "Exit"
+  },
+  "action": {
+    "open": "Open",
+    "openAsAdmin": "Run as administrator",
+    "openLocation": "Open file location",
+    "uninstall": "Uninstall",
+    "openSetting": "Open setting",
+    "copySettingKey": "Copy setting key",
+    "webSearch": "Search in browser",
+    "openUrl": "Open URL",
+    "copyPath": "Copy path",
+    "copyText": "Copy text",
+    "reveal": "Reveal in panel",
+    "showInFolder": "Show in folder",
+    "copyAppName": "Copy app name",
+    "copyFileName": "Copy file name",
+    "copyFile": "Copy file to clipboard",
+    "copyUrl": "Copy URL",
+    "copySearchUrl": "Copy search link",
+    "searchWith": "Search with {engine}",
+    "openSystemSetting": "Open system settings",
+    "copyEmoji": "Copy symbol",
+    "copyResult": "Copy result",
+    "paste": "Paste",
+    "enableSetting": "Turn on \"{name}\"",
+    "disableSetting": "Turn off \"{name}\""
+  },
+  "badge": {
+    "app": "Application",
+    "startMenu": "Start menu",
+    "installed": "Installed",
+    "url": "URL",
+    "system": "System",
+    "emoji": "Symbol",
+    "calc": "Calc"
+  },
+  "settings": {
+    "on": "On",
+    "off": "Off"
+  },
+  "type": {
+    "text": "Text",
+    "link": "Link",
+    "image": "Image",
+    "file": "Files",
+    "clipboard": "Clipboard",
+    "clipboardItem": "Clipboard item"
+  },
+  "web": {
+    "searchTitle": "Search {engine} for \"{query}\"",
+    "openUrlTitle": "Open \"{url}\""
+  },
+  "calc": {
+    "conversion": "{from} → {to}",
+    "currencyNote": "{from} → {to} (≈ built-in rate, not live)"
+  },
+  "tab": {
+    "general": "General",
+    "shortcuts": "Shortcuts",
+    "privacy": "Privacy",
+    "data-management": "Data",
+    "subscription": "Subscription",
+    "about": "About",
+    "plugins": "Plugins",
+    "default": "Settings"
+  },
+  "error": {
+    "appIndexNotReady": "App index is not ready",
+    "appGone": "App not found (index may be stale)",
+    "emptyPath": "Path is empty",
+    "clipboardInit": "Failed to open clipboard: {error}",
+    "clipboardWrite": "Failed to write clipboard: {error}",
+    "missingUninstall": "Missing uninstall command",
+    "uninstallUnsupported": "Uninstall is not supported on this platform",
+    "settingDeepLinkUnsupported": "Setting deep link is not supported on this platform",
+    "stateUnavailable": "App state is unavailable",
+    "dbLock": "Database lock is unavailable",
+    "clipMissing": "Clipboard item not found",
+    "clipRead": "Failed to read clipboard item: {error}",
+    "revealUnsupported": "Locating clipboard items is not supported in this build",
+    "shellExecute": "System call failed (ShellExecute returned {code})",
+    "openFailed": "Failed to open: {error}",
+    "pathGone": "File no longer exists: {path}",
+    "copyFileUnsupported": "Copying files to the clipboard is not supported on this platform",
+    "settingNotWritable": "This setting can only be changed in the settings window",
+    "settingWrite": "Failed to change setting: {error}",
+    "systemPageUnsupported": "No matching system settings page on this platform",
+    "actionFailed": "Action failed: {error}"
+  },
+  "toast": {
+    "copied": "Copied to clipboard",
+    "copiedItem": "Copied \"{item}\""
+  },
+  "time": {
+    "justNow": "just now",
+    "minutes": "{n}m ago",
+    "hours": "{n}h ago",
+    "days": "{n}d ago"
+  },
+  "files": {
+    "badge": "File",
+    "badgeFolder": "Folder",
+    "indexing": "Building file index…",
+    "indexingHint": "The first search scans all fixed drives in the background and refreshes automatically",
+    "indexingProgress": "{n} items indexed, refreshing automatically when done",
+    "everythingHint": "Everything detected — whole-disk search is instant"
+  }
+}

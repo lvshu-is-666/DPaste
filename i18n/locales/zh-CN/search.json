@@ -1,0 +1,148 @@
+{
+  "mode": {
+    "all": "全部",
+    "clipboard": "剪贴板",
+    "settings": "设置项",
+    "apps": "本地应用",
+    "web": "网页",
+    "files": "文件",
+    "system": "系统设置",
+    "emoji": "符号",
+    "calc": "计算",
+    "other": "其他结果"
+  },
+  "hint": {
+    "loading": "正在搜索…",
+    "indexing": "正在建立索引，完成后自动刷新…",
+    "apps": "{n} 个应用",
+    "settings": "{n} 项设置",
+    "web": "{n} 条网页",
+    "files": "{n} 个文件",
+    "system": "{n} 项系统设置",
+    "emoji": "{n} 个符号",
+    "calc": "{n} 项计算",
+    "summary": "{parts}"
+  },
+  "empty": {
+    "typed": "没有匹配结果",
+    "hint": "输入关键词开始搜索"
+  },
+  "row": {
+    "viewAll": "查看全部",
+    "viewAllHint": "在「{group}」中查看这一类的全部结果"
+  },
+  "footer": {
+    "select": "选择",
+    "run": "执行",
+    "actions": "动作",
+    "close": "收起",
+    "collapse": "收起",
+    "exit": "退出"
+  },
+  "action": {
+    "open": "打开",
+    "openAsAdmin": "以管理员身份运行",
+    "openLocation": "打开文件位置",
+    "uninstall": "卸载应用",
+    "openSetting": "打开设置项",
+    "copySettingKey": "复制设置标识",
+    "webSearch": "在浏览器中搜索",
+    "openUrl": "打开网址",
+    "copyPath": "复制路径",
+    "copyText": "复制文本",
+    "reveal": "定位到该条目",
+    "showInFolder": "打开所在位置",
+    "copyAppName": "复制应用名称",
+    "copyFileName": "复制文件名",
+    "copyFile": "复制文件到剪贴板",
+    "copyUrl": "复制网址",
+    "copySearchUrl": "复制搜索链接",
+    "searchWith": "用 {engine} 搜索",
+    "openSystemSetting": "打开系统设置",
+    "copyEmoji": "复制符号",
+    "copyResult": "复制结果",
+    "paste": "粘贴",
+    "enableSetting": "开启「{name}」",
+    "disableSetting": "关闭「{name}」"
+  },
+  "badge": {
+    "app": "应用",
+    "startMenu": "开始菜单",
+    "installed": "已安装",
+    "url": "网址",
+    "system": "系统",
+    "emoji": "符号",
+    "calc": "计算"
+  },
+  "settings": {
+    "on": "已开启",
+    "off": "已关闭"
+  },
+  "type": {
+    "text": "文本",
+    "link": "链接",
+    "image": "图片",
+    "file": "文件",
+    "clipboard": "剪贴板",
+    "clipboardItem": "剪贴板条目"
+  },
+  "web": {
+    "searchTitle": "用 {engine} 搜索「{query}」",
+    "openUrlTitle": "打开网址「{url}」"
+  },
+  "calc": {
+    "conversion": "{from} → {to}",
+    "currencyNote": "{from} → {to}（≈ 内置汇率，非实时）"
+  },
+  "tab": {
+    "general": "通用",
+    "shortcuts": "快捷键",
+    "privacy": "隐私与安全",
+    "data-management": "数据管理",
+    "subscription": "订阅",
+    "about": "关于",
+    "plugins": "插件",
+    "default": "设置"
+  },
+  "error": {
+    "appIndexNotReady": "应用索引未就绪",
+    "appGone": "应用不存在（索引可能已过期）",
+    "emptyPath": "路径为空",
+    "clipboardInit": "剪贴板初始化失败: {error}",
+    "clipboardWrite": "写入剪贴板失败: {error}",
+    "missingUninstall": "缺少卸载命令",
+    "uninstallUnsupported": "当前平台暂不支持应用卸载",
+    "settingDeepLinkUnsupported": "当前平台暂不支持设置深链",
+    "stateUnavailable": "应用状态不可用",
+    "dbLock": "数据库锁不可用",
+    "clipMissing": "剪贴板条目不存在",
+    "clipRead": "读取剪贴板条目失败: {error}",
+    "revealUnsupported": "当前构建不支持剪贴板面板定位",
+    "shellExecute": "系统调用失败（ShellExecute 返回 {code}）",
+    "openFailed": "打开失败: {error}",
+    "pathGone": "文件已不存在: {path}",
+    "copyFileUnsupported": "当前平台不支持复制文件到剪贴板",
+    "settingNotWritable": "该设置项只能打开设置页修改",
+    "settingWrite": "修改设置失败: {error}",
+    "systemPageUnsupported": "当前平台没有对应的系统设置页",
+    "actionFailed": "执行失败：{error}"
+  },
+  "toast": {
+    "copied": "已复制到剪贴板",
+    "copiedItem": "已复制「{item}」"
+  },
+  "time": {
+    "justNow": "刚刚",
+    "minutes": "{n} 分钟前",
+    "hours": "{n} 小时前",
+    "days": "{n} 天前"
+  },
+  "files": {
+    "badge": "文件",
+    "badgeFolder": "文件夹",
+    "indexing": "正在建立文件索引…",
+    "indexingHint": "首次搜索会在后台扫描全部固定磁盘，完成后自动刷新",
+    "indexingProgress": "已收录 {n} 项，完成后自动刷新",
+    "everythingHint": "检测到 Everything，可秒级检索全盘"
+  }
+}

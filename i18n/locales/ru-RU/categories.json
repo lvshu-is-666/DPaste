@@ -1,0 +1,52 @@
+{
+  "system": {
+    "all": "Все",
+    "favorite": "Избранное"
+  },
+  "builtin": {
+    "pinned": "Важное",
+    "text": "Текст",
+    "number": "Число",
+    "image": "Изображение",
+    "link": "Ссылка",
+    "file": "Файл",
+    "json": "JSON",
+    "email": "Почта",
+    "code": "Код",
+    "color": "Цвет",
+    "sql": "SQL",
+    "identifier": "ID",
+    "command": "Команда"
+  },
+  "builtinDescriptions": {
+    "pinned": "Важное",
+    "text": "Обычный текст",
+    "number": "Числовое содержимое",
+    "image": "Изображения и скриншоты",
+    "link": "URL-ссылки и веб-адреса",
+    "file": "Файлы и папки",
+    "json": "Данные JSON",
+    "email": "Адреса электронной почты",
+    "code": "Фрагменты кода",
+    "color": "Цветовые коды (HEX/RGB/RGBA/HSL/HSLA/градиенты CSS)",
+    "sql": "Запросы SQL",
+    "identifier": "Идентификаторы и ID",
+    "command": "Команды разработчика (npm, mvn, git, docker и др.)"
+  },
+  "menu": {
+    "rename": "Переименовать",
+    "createCategory": "Создать группу",
+    "delete": "Удалить…",
+    "colors": {
+      "red": "Красный",
+      "orange": "Оранжевый",
+      "yellow": "Жёлтый",
+      "green": "Зелёный",
+      "blue": "Синий",
+      "purple": "Фиолетовый",
+      "pink": "Розовый",
+      "gray": "Серый"
+    }
+  },
+  "unnamed": "Без названия"
+}

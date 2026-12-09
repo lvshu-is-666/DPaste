@@ -1,0 +1,70 @@
+{
+  "cards": {
+    "color-feature": {
+      "name": "Color Recognition",
+      "description": "Recognize and render color codes (HEX/RGB/HSL)",
+      "userFriendlyDescription": "Help you visually view and copy color codes",
+      "typeLabel": "Color",
+      "variants": {
+        "color-full": {
+          "name": "Full",
+          "description": "Display color palette, similar colors, complementary colors, and analogous colors"
+        },
+        "color-minimal": {
+          "name": "Minimal",
+          "description": "Only display color block and color code, suitable for quick viewing"
+        }
+      },
+      "actions": {
+        "copy-hex": {
+          "label": "Copy HEX"
+        },
+        "copy-rgb": {
+          "label": "Copy RGB"
+        },
+        "copy-hsl": {
+          "label": "Copy HSL"
+        }
+      }
+    },
+    "timestamp-feature": {
+      "name": "Timestamp Recognition",
+      "description": "Recognize and format timestamps (13-digit milliseconds only, time range: 10 years ago to 2 years in the future)",
+      "userFriendlyDescription": "Help you quickly identify and convert timestamps",
+      "typeLabel": "Timestamp",
+      "actions": {
+        "copy-formatted": {
+          "label": "Copy Formatted Time"
+        },
+        "copy-date": {
+          "label": "Copy Date"
+        }
+      }
+    },
+    "url-feature": {
+      "name": "URL Recognition",
+      "description": "Recognize and render URL links",
+      "userFriendlyDescription": "Help you quickly access and preview URLs",
+      "typeLabel": "Link",
+      "actions": {
+        "open-url": {
+          "label": "Open Link"
+        },
+        "copy-url": {
+          "label": "Copy"
+        }
+      }
+    },
+    "identifier-feature": {
+      "name": "Short Text",
+      "description": "Recognize and center display short text content, used to highlight phrases, words and other short text",
+      "userFriendlyDescription": "Make identifiers clearly visible",
+      "typeLabel": "Short Text",
+      "actions": {
+        "copy-identifier": {
+          "label": "Copy"
+        }
+      }
+    }
+  }
+}

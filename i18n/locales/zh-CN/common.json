@@ -1,0 +1,255 @@
+{
+  "app": {
+    "name": "DPaste",
+    "version": "版本",
+    "production": "生产",
+    "development": "开发"
+  },
+  "actions": {
+    "copy": "复制",
+    "paste": "粘贴",
+    "delete": "删除",
+    "edit": "编辑",
+    "save": "保存",
+    "cancel": "取消",
+    "confirm": "确认",
+    "close": "关闭",
+    "refresh": "刷新",
+    "search": "搜索",
+    "clear": "清空",
+    "reset": "重置",
+    "submit": "提交",
+    "back": "返回",
+    "next": "下一步",
+    "previous": "上一步",
+    "finish": "完成",
+    "pin": "钉住窗口",
+    "rightClickToEditLabel": "右键点击编辑标签"
+  },
+  "status": {
+    "loading": "加载中...",
+    "initializing": "正在初始化...",
+    "success": "成功",
+    "error": "错误",
+    "warning": "警告",
+    "info": "信息",
+    "processing": "处理中...",
+    "completed": "已完成",
+    "failed": "失败"
+  },
+  "table": {
+    "noData": "暂无数据",
+    "total": "共 {{total}} 条",
+    "itemsPerPage": "每页 {{size}} 条",
+    "goTo": "跳至",
+    "page": "页"
+  },
+  "form": {
+    "required": "必填",
+    "optional": "可选",
+    "invalid": "格式不正确",
+    "submit": "提交",
+    "reset": "重置"
+  },
+  "validation": {
+    "required": "请输入{{field}}",
+    "invalid": "{{field}}格式不正确",
+    "minLength": "{{field}}至少需要{{min}}个字符",
+    "maxLength": "{{field}}最多{{max}}个字符",
+    "customLabelMaxLength": "自定义标签长度不能超过20个字符"
+  },
+  "time": {
+    "justNow": "刚刚",
+    "minutesAgo": "{{count}}分钟前",
+    "hoursAgo": "{{count}}小时前",
+    "daysAgo": "{{count}}天前",
+    "weeksAgo": "{{count}}周前",
+    "monthsAgo": "{{count}}个月前",
+    "yearsAgo": "{{count}}年前",
+    "yesterday": "昨天",
+    "secondsAgo": "{{count}}秒前",
+    "today": "今天",
+    "short": {
+      "justNow": "刚刚",
+      "secondsAgo": "{{count}}秒",
+      "minutesAgo": "{{count}}分",
+      "hoursAgo": "{{count}}时",
+      "daysAgo": "{{count}}天",
+      "yesterday": "昨天",
+      "today": "今天"
+    }
+  },
+  "contentType": {
+    "ideCode": {
+      "title": "代码片段",
+      "description": "来自 IDE（如 IntelliJ IDEA）的代码"
+    },
+    "htmlCode": {
+      "title": "HTML 代码",
+      "description": "带语法高亮的 HTML 代码"
+    },
+    "richText": {
+      "title": "富文本",
+      "description": "带格式的文本内容"
+    },
+    "plainText": {
+      "title": "纯文本",
+      "description": "无格式的纯文本"
+    }
+  },
+  "categories": {
+    "all": "全部",
+    "allDescription": "显示所有剪贴板内容",
+    "favorite": "收藏",
+    "favoriteDescription": "收藏的剪贴板内容"
+  },
+  "share": {
+    "title": "分享卡片",
+    "copyToClipboard": "复制到剪贴板",
+    "copying": "复制中...",
+    "saveToFile": "保存为文件",
+    "saving": "保存中...",
+    "copySuccess": "已复制到剪贴板",
+    "copyFailed": "复制失败",
+    "saveSuccess": "保存成功",
+    "saveFailed": "保存失败",
+    "generatingPreview": "正在生成预览...",
+    "previewError": "无法生成预览",
+    "hint": "💡 PNG 格式，保留完整样式"
+  },
+  "typeLabels": {
+    "text": "文本",
+    "image": "图片",
+    "file": "文件",
+    "code": "代码",
+    "richText": "富文本",
+    "json": "JSON",
+    "sql": "SQL",
+    "unknown": "未知类型"
+  },
+  "unknownApp": "未知应用",
+  "unknown": "未知",
+  "contentLength": {
+    "char": "字",
+    "charShort": "字",
+    "thousand": "K字",
+    "tenThousand": "W字"
+  },
+  "contentStats": {
+    "fileCount": "{{count}} 个文件",
+    "lineCount": "{{count}} 行",
+    "formatCount": "{{count}} 种格式",
+    "unpreviewable": "不可预览"
+  },
+  "errors": {
+    "saveCustomLabelFailed": "保存自定义标签失败"
+  },
+  "diff": {
+    "title": "对比差异",
+    "loadingEditor": "正在加载编辑器...",
+    "loadingData": "正在加载数据...",
+    "loadFailed": "加载失败",
+    "dataEmpty": "数据为空",
+    "cannotGetData": "无法获取对比数据",
+    "editorLoadFailed": "编辑器加载失败: {{message}}。请检查网络连接或重试。",
+    "missingItemId": "缺少itemId参数",
+    "requestTimeout": "请求超时，请重试",
+    "pinWindow": "钉住窗口",
+    "unpinWindow": "取消钉住"
+  },
+  "about": {
+    "title": "关于 DPaste",
+    "description": "智能剪贴板管理工具",
+    "officialWebsite": "官方网站",
+    "github": "GitHub",
+    "checkUpdate": "检查更新",
+    "alreadyLatest": "当前已是最新版本",
+    "version": "版本"
+  },
+  "preview": {
+    "title": "预览",
+    "loading": "加载中...",
+    "noData": "无预览数据",
+    "unsupportedType": "不支持的预览类型: {{type}}",
+    "renderFailed": "渲染失败: {{message}}",
+    "imageLoadFailed": "图片加载失败",
+    "imagePreview": "图片预览",
+    "loadingPdf": "正在加载 PDF...",
+    "pdfPathEmpty": "PDF 文件路径为空",
+    "pdfLoadFailed": "PDF 加载失败: {{message}}",
+    "page": "第 {{current}} / {{total}} 页",
+    "zoomOut": "缩小",
+    "zoomIn": "放大",
+    "rotateLeft": "逆时针旋转",
+    "rotateRight": "顺时针旋转",
+    "close": "关闭 (ESC)",
+    "copy": "复制",
+    "previousPage": "上一页",
+    "nextPage": "下一页"
+  },
+  "dragPreview": {
+    "title": "拖拽预览",
+    "imageTitle": "图片拖拽预览",
+    "pinnedCardTitle": "钉住卡片"
+  },
+  "loadingNotice": {
+    "loadingFullContent": "加载完整内容中...",
+    "fullyLoaded": "已加载完整内容",
+    "loadFailed": "加载失败，请重试"
+  },
+  "compare": {
+    "selectItem": "点击任意项开始对比"
+  },
+  "copyNotification": {
+    "copied": "已复制"
+  },
+  "subscription": {
+    "lockOverlay": {
+      "unlockAfterSubscribe": "订阅后解锁"
+    }
+  },
+  "update": {
+    "dialog": {
+      "title": "检查更新",
+      "checking": "检查更新中...",
+      "checking_message": "正在检查最新版本...",
+      "idle_message": "点击下方按钮检查是否有新版本可用",
+      "check_update": "检查更新",
+      "new_version_available": "发现新版本",
+      "up_to_date": "已是最新版本",
+      "up_to_date_message": "您已在使用最新版本",
+      "version": "版本",
+      "changelog": "更新日志",
+      "mandatory_update": "必须更新",
+      "downloading": "下载中",
+      "speed": "速度",
+      "remaining": "剩余时间",
+      "download": "下载",
+      "download_complete": "下载完成",
+      "ready_to_install": "已准备好安装，点击下方按钮安装",
+      "install": "安装",
+      "installing": "安装中...",
+      "installing_message": "正在安装更新...",
+      "error": "更新出错",
+      "unknown_error": "发生未知错误，请稍后重试",
+      "go_to_download": "前往官网下载"
+    },
+    "install_confirm": {
+      "title": "更新已下载",
+      "message": "新版本已准备就绪，是否立即安装？",
+      "install_now": "立即安装",
+      "later": "稍后",
+      "skip": "跳过"
+    }
+  },
+  "common": {
+    "background": "后台运行",
+    "checking": "检查中...",
+    "downloading": "下载中...",
+    "installing": "安装中...",
+    "retrying": "重试中...",
+    "retry": "重试",
+    "close": "关闭",
+    "cancel": "取消"
+  }
+}

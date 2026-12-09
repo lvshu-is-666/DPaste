@@ -1,0 +1,24 @@
+{
+  "menu": {
+    "subscription": "Подписка",
+    "settings": "Настройки…",
+    "shortcuts": "Горячие клавиши",
+    "clipboard": "Буфер обмена",
+    "toggleMonitor": {
+      "enable": "Включить отслеживание",
+      "pause": "Приостановить отслеживание"
+    },
+    "togglePinnedCards": {
+      "show": "Показать все закреплённые",
+      "hide": "Скрыть все закреплённые"
+    },
+    "closeAllPinnedCards": "Закрыть все закреплённые",
+    "help": "Справка",
+    "checkUpdate": "Проверить обновления",
+    "about": "О DPaste",
+    "quit": "Выйти из DPaste",
+    "renderSafeModeRecover": "⚠️ Сбросить отображение и перезапустить",
+    "restartAsAdmin": "Перезапустить от имени администратора"
+  },
+  "tooltip": "{activation}; левый клик — открыть/скрыть, правый клик — меню"
+}

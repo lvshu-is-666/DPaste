@@ -1,0 +1,1765 @@
+{
+  "title": "Settings",
+  "loading": "Loading...",
+  "tabs": {
+    "general": "General",
+    "shortcuts": "Shortcuts",
+    "plugins": "Plugins",
+    "categories": "Categories",
+    "feature-cards": "Feature Cards",
+    "privacy": "Privacy",
+    "special-paste": "Smart Paste",
+    "update-check": "Check for Updates",
+    "data-management": "Data",
+    "sync": "Multi-Device Sync",
+    "subscription": "Subscription",
+    "about": "About",
+    "dev": "Dev"
+  },
+  "search": {
+    "placeholder": "Search settings...",
+    "noResults": "No settings found",
+    "moreResultsHint": "Showing the first {{count}} results. Refine your keywords to narrow down.",
+    "locateFailed": "Could not locate this item (it may be hidden because a related option is turned off)"
+  },
+  "badges": {
+    "beta": "beta"
+  },
+  "dataManagement": {
+    "tabs": {
+      "storage": "Storage",
+      "safety": "Security",
+      "importExport": "Import & Export",
+      "cleanup": "Cleanup"
+    },
+    "sections": {
+      "retention": "Retention"
+    }
+  },
+  "general": {
+    "title": "General",
+    "sections": {
+      "launch": "Launch & Runtime",
+      "appearance": "Appearance & Language",
+      "paste": "Paste Behavior",
+      "panel": "Panel & Scrolling",
+      "contextMenu": "Context Menu",
+      "notifications": "Notifications & Feedback",
+      "tray": "Tray icon"
+    },
+    "tray": {
+      "hideIcon": {
+        "label": "Hide tray icon",
+        "description": "Bind the show shortcut first, otherwise there will be no entry point left"
+      },
+      "leftClick": {
+        "label": "Left click",
+        "description": "Action performed on a left click (right click always opens the menu)",
+        "options": {
+          "toggleWindow": "Show / hide panel",
+          "menu": "Open menu",
+          "settings": "Open settings",
+          "toggleMonitor": "Pause / resume monitoring",
+          "none": "Nothing"
+        }
+      }
+    },
+    "notificationFeedback": {
+      "duration": {
+        "label": "Notification duration",
+        "description": "Base display time; long messages are extended slightly"
+      }
+    },
+    "tabs": {
+      "startupAppearance": "Startup & Appearance",
+      "startup": "Startup",
+      "appearance": "Appearance",
+      "interaction": "Interaction & Paste",
+      "contextMenu": "Context Menu",
+      "notification": "Notifications"
+    },
+    "contextMenu": {
+      "dragHint": "Drag the handle on the left to reorder. Hover between two rows to insert or remove a divider.",
+      "dragHandle": "Drag to reorder",
+      "separator": "Divider",
+      "addSeparator": "Insert a divider here",
+      "removeSeparator": "Remove this divider",
+      "showItem": "Show this item",
+      "hideItem": "Hide this item",
+      "showAll": "Show all",
+      "followPlugin": "Follows plugin",
+      "pluginDisabled": "Its plugin is off, so this item is currently hidden from the context menu",
+      "itemsCount": "{{n}} items",
+      "hiddenCount": "{{n}} hidden",
+      "loading": "Loading...",
+      "footerHint": "“AI”, “Paste as” and “Copy as” visibility follows the state of their plugins.",
+      "reset": "Reset to Default",
+      "resetDone": "Context menu layout reset to default",
+      "saveFailed": "Failed to save the context menu layout",
+      "loadFailed": "Failed to load the context menu customization"
+    },
+    "autoStart": {
+      "label": "Open at Login",
+      "labelWindows": "Start at Boot",
+      "description": "Run DPaste when the system starts",
+      "descriptionWindows": "Run DPaste when the system starts"
+    },
+    "monitorClipboard": {
+      "label": "Clipboard Monitoring",
+      "description": "Monitor and save clipboard changes in the background"
+    },
+    "autoLowMemoryEnabled": {
+      "label": "Auto Low Memory Mode",
+      "description": "Clean up when memory exceeds the threshold",
+      "descriptionFull": "When memory usage exceeds the threshold, DPaste releases image decode caches, list data, database caches, icon caches and HTTP connections. If memory is still above the threshold, hidden settings/detail windows are closed to reclaim WebView memory."
+    },
+    "autoLowMemoryThreshold": {
+      "label": "Memory Threshold",
+      "description": "Trigger cleanup above this value (80 MB recommended)",
+      "descriptionFull": "Allowed range: 32–8192 MB. Measured as the working set (same as Task Manager): about 10 MB with only the clipboard panel, about 80 MB with settings and other WebView windows open. Cleanup effectiveness is verified against private bytes, so trimming pages alone is not mistaken for real memory release."
+    },
+    "fileCacheThreshold": {
+      "label": "File Preview Cache Threshold",
+      "description": "Cache copies of files below this size",
+      "descriptionFull": "When copying a single file, files smaller than this threshold are cached for advanced preview fallback. Set to 0 to disable."
+    },
+    "autoCleanup": {
+      "enabled": {
+        "label": "Automatic Cleanup",
+        "description": "Clean old logs, installers and caches daily",
+        "descriptionFull": "Runs once per 24 hours after launch, removing logs and installers past their retention period plus idle caches."
+      },
+      "logs": {
+        "label": "Clean Old Logs",
+        "description": "Delete logs past the retention period"
+      },
+      "installers": {
+        "label": "Clean Old Installers",
+        "description": "Delete old installers and partial downloads"
+      },
+      "cache": {
+        "label": "Clean Expired Cache",
+        "description": "Delete caches that have gone unused"
+      },
+      "retentionDays": {
+        "label": "Log / Installer Retention",
+        "description": "Logs and installers older than this are deleted"
+      },
+      "cacheDays": {
+        "label": "Cache Idle Days",
+        "description": "Caches unused for this many days are deleted"
+      },
+      "runNow": {
+        "label": "Run Once Now",
+        "button": "Clean Now"
+      }
+    },
+    "showInMenuBar": {
+      "label": "Show in Menu Bar",
+      "description": "Display icon in system menu bar"
+    },
+    "soundEffects": {
+      "label": "Sound Effects",
+      "description": "Enable operation sound effects"
+    },
+    "copyNotification": {
+      "label": "Copy Notification",
+      "description": "Notify on successful copy",
+      "descriptionFull": "Copy failures are always reported regardless of this setting."
+    },
+    "notificationPosition": {
+      "label": "Notification Position",
+      "description": "Position of all notifications",
+      "options": {
+        "center": "Center of screen",
+        "bottom": "Bottom center",
+        "top": "Top",
+        "top_right": "Top right",
+        "bottom_right": "Bottom right"
+      }
+    },
+    "pasteNotification": {
+      "label": "Paste Notification",
+      "description": "Notify when a paste fails"
+    },
+    "deleteNotification": {
+      "label": "Delete & Restore Notification",
+      "description": "Notify on delete or restore"
+    },
+    "errorNotification": {
+      "label": "Error Notification",
+      "description": "Notify when an operation fails"
+    },
+    "singleClickPaste": {
+      "label": "Single Click Paste",
+      "description": "Paste with a single click (default: double click)"
+    },
+    "maxContentSize": {
+      "label": "Max Content Size",
+      "description": "Ignore content larger than this",
+      "unit": "MB",
+      "descriptionFull": "Allowed range: 1–100 MB."
+    },
+    "defaultWindowType": {
+      "label": "Default Window Type",
+      "description": "Choose the default window type to display",
+      "options": {
+        "card": "Card View",
+        "list": "List View"
+      }
+    },
+    "dataRetention": {
+      "label": "Data Retention",
+      "description": "Set the retention time for clipboard history",
+      "permanent": "Permanent",
+      "days": "{{days}} days",
+      "dayUnit": "days",
+      "confirmTitle": "Confirm Data Retention Change",
+      "confirmMessage": "Shortening the data retention time will delete history records exceeding the new time limit. This operation cannot be undone. Are you sure you want to continue?",
+      "updated": "Data retention time has been updated",
+      "updatedPermanent": "Data retention time has been updated to permanent"
+    },
+    "language": {
+      "label": "Language",
+      "description": "Select application interface language",
+      "options": {
+        "zh-CN": "简体中文",
+        "en-US": "English",
+        "ru-RU": "Русский"
+      }
+    },
+    "theme": {
+      "label": "Theme",
+      "description": "Select application theme",
+      "options": {
+        "auto": "Follow System",
+        "light": "Light",
+        "dark": "Dark"
+      }
+    },
+    "pasteFormat": {
+      "label": "Paste Format",
+      "description": "Choose default paste format",
+      "keepFormat": "Keep Formatting",
+      "plainText": "Plain Text"
+    },
+    "pasteTarget": {
+      "label": "Paste To",
+      "description": "Choose the target for paste operations",
+      "options": {
+        "active_app": "Active App",
+        "clipboard": "Clipboard"
+      }
+    },
+    "checkUpdate": {
+      "label": "Check for Updates",
+      "button": "Check for Updates"
+    },
+    "pinnedWindowViewMode": {
+      "label": "Pinned Window Display Mode",
+      "description": "Display style for pinned windows",
+      "options": {
+        "full": "Full View",
+        "compact": "Compact View",
+        "compact_image_only": "Standard View"
+      },
+      "descriptionFull": "In compact view, images are displayed without a border."
+    },
+    "performanceMode": {
+      "label": "Performance Mode",
+      "description": "Select the performance configuration for the application",
+      "options": {
+        "balanced": "Balanced",
+        "performance": "High Performance",
+        "power_saving": "Power Saving"
+      }
+    },
+    "edgeAutoHideEnabled": {
+      "label": "Edge Auto-Hide",
+      "description": "Hide at the screen edge, reveal on hover"
+    },
+    "preserveCategoryItems": {
+      "label": "Preserve Grouped Items",
+      "description": "Keep grouped items in Recently Deleted",
+      "descriptionFull": "Items in custom groups can be restored from Recently Deleted and are preserved when clearing history or cleaning by type."
+    },
+    "pastePreserveOrder": {
+      "label": "Preserve Order After Paste",
+      "description": "Keep items in place after pasting"
+    },
+    "analyticsEnabled": {
+      "label": "Usage Analytics",
+      "description": "Disabled — no analytics are collected",
+      "descriptionFull": "The reporting service is offline: no local usage statistics are recorded and no requests are sent. Analytics never included clipboard content."
+    },
+    "reduceMotionEnabled": {
+      "label": "Reduce Motion",
+      "description": "Reduce panel animations and smooth scrolling",
+      "descriptionFull": "Disables fade-ins, hover glows and smooth scrolling in the panel. Recommended for users sensitive to motion."
+    },
+    "cardScrollSnap": {
+      "label": "Scroll Snap",
+      "description": "Snap to item edges when scrolling stops",
+      "descriptionFull": "Cards align horizontally and lists align vertically so items are never cut off at the panel edge."
+    },
+    "restoreLastScrollPosition": {
+      "label": "Remember Last Position",
+      "description": "Reopen the panel where you left off",
+      "descriptionFull": "When off, the panel always reopens at the top and selects the first item. When on, it returns to the position and selection you had when the panel was hidden."
+    },
+    "panelShowPosition": {
+      "label": "Panel Position",
+      "description": "Show the panel next to the mouse or text cursor",
+      "descriptionFull": "Applies to the floating list and compact modes only. With \"Text Cursor\", the panel appears next to the caret in the text field you are editing. If the app does not expose a caret or accessibility permission is not granted, DPaste falls back to the mouse cursor.",
+      "mouse": "Follow mouse cursor",
+      "caret": "Follow text cursor"
+    },
+    "scrollWheelStep": {
+      "label": "Wheel Step",
+      "description": "Distance moved per wheel notch",
+      "descriptionFull": "Choose \"One page\" to jump a whole screen per wheel notch (landing aligned to item edges) — best for scanning a long history quickly. Other values move a fixed pixel distance for item-by-item browsing.",
+      "page": "One page",
+      "slow": "Very slow",
+      "soft": "Slow",
+      "normal": "Normal",
+      "fast": "Fast",
+      "instant": "Very fast"
+    },
+    "scrollIndicatorEnabled": {
+      "label": "Scroll Position Indicator",
+      "description": "Show a scrollbar on the panel edge",
+      "descriptionFull": "Drag or click to jump to a position."
+    },
+    "hoverPreviewEnabled": {
+      "label": "Preview on hover",
+      "description": "Show a content preview after the pointer rests on an item for ~0.4s",
+      "descriptionFull": "Applies to list and compact views only; card view never pops up a preview. Hides automatically when the pointer leaves, and previews opened with Space are unaffected. Off by default."
+    },
+    "statusBorderPinned": {
+      "label": "Border for pinned items",
+      "description": "Draw a themed outline around pinned items",
+      "descriptionFull": "Applies to list and compact views only; card view never shows it. With this off, the panel looks identical to previous versions."
+    },
+    "statusBorderPasted": {
+      "label": "Border for pasted items",
+      "description": "Draw a muted outline around items you have pasted",
+      "descriptionFull": "Based on paste count (1 or more pastes counts as pasted). The pinned border takes precedence."
+    },
+    "statusBorderWidth": {
+      "label": "Status border width",
+      "description": "Shared thickness for both status borders",
+      "thin": "Thin",
+      "normal": "Normal",
+      "medium": "Medium",
+      "thick": "Thick"
+    },
+    "acrylicEffectEnabled": {
+      "label": "Translucent Background",
+      "description": "Translucent blur for panel windows"
+    },
+    "acrylicEffectClipboardPanel": {
+      "label": "Clipboard Panel",
+      "description": "Translucent background for the clipboard panel"
+    },
+    "acrylicEffectPinnedWindow": {
+      "label": "Pinned Window",
+      "description": "Translucent background for pinned windows"
+    },
+    "acrylicEffectGlassmorphism": {
+      "label": "Glass Texture",
+      "description": "Overlay glass texture and glow"
+    },
+    "acrylicBackdropAvailable": {
+      "label": "Acrylic backdrop availability",
+      "description": "Whether the desktop backdrop can be sampled (internal read-only value)"
+    },
+    "acrylicBackdropWarning": {
+      "title": "Transparency effects are off, translucent background is unavailable",
+      "reason": {
+        "transparency": "Windows \"Transparency effects\" is turned off, so the panel cannot sample the desktop backdrop and translucency would render as a dark grey block. Turn it on and DPaste recovers automatically — no restart needed.",
+        "high_contrast": "A high contrast theme is active; Windows does not draw any glass backdrop. It recovers automatically once high contrast is turned off.",
+        "composition": "Desktop composition (DWM) is unavailable in this session (common with remote desktop or disabled visual effects), so the translucent background is unavailable."
+      },
+      "action": "Open system settings",
+      "openFailed": "Could not open system settings. Go to Settings → Personalization → Colors → Transparency effects manually."
+    },
+    "enableHardwareAcceleration": {
+      "label": "Hardware-accelerated rendering",
+      "description": "On by default and much lighter on CPU; takes effect after a restart",
+      "descriptionFull": "Uses D3D12 hardware rendering. When turned off, DPaste falls back to the WARP software adapter (pure CPU rasterization, noticeably heavier with acrylic/glassmorphism). A rare GPU may crash on first use; DPaste then enters rendering safe mode and falls back on the next launch without affecting your clipboard data."
+    },
+    "renderSafeMode": {
+      "label": "Rendering safe mode",
+      "levelPrefix": "Level",
+      "description": "Fall back automatically on render failures",
+      "reasonPrefix": "Reason",
+      "sincePrefix": "Since",
+      "reset": "Restore & restart DPaste",
+      "resetDone": "Default rendering restored — restart DPaste to apply",
+      "resetFailed": "Failed to restore default rendering, please check the logs",
+      "descriptionFull": "Only native crashes, panics or incomplete first frames trigger a fallback (glass effects off, software rendering). Normal shutdowns never trigger it."
+    },
+    "edgeAutoHideThreshold": {
+      "label": "Trigger Distance",
+      "description": "Edge distance that triggers auto-hide"
+    },
+    "dragBehavior": {
+      "label": "Drag Behavior",
+      "description": "Behavior when dragging an item out of the panel",
+      "options": {
+        "pinned_window": "Create Pinned Window",
+        "system_paste": "Drag & Drop to Target App"
+      }
+    },
+    "resetPreset": {
+      "label": "Reset to Preset Configuration",
+      "description": "Reset categories and smart paste presets",
+      "button": "Select Preset",
+      "confirmTitle": "Confirm Reset Preset Configuration",
+      "confirmMessage": "After reset, categories and special paste settings will be adjusted according to the selected role. This operation cannot be undone. Continue?",
+      "success": "Preset configuration applied",
+      "failed": "Failed to apply preset configuration",
+      "roles": {
+        "developer": "Developer",
+        "designer": "Designer",
+        "general": "General User"
+      }
+    },
+    "clearAllData": {
+      "label": "Clear All Data",
+      "description": "Delete all clipboard history. Irreversible.",
+      "button": "Clear Data"
+    }
+  },
+  "privacy": {
+    "ignoreApps": {
+      "title": "Ignored Apps",
+      "description": "Content copied by these apps is not saved",
+      "listTitle": "Ignored Applications",
+      "add": "Add App…",
+      "remove": "Remove",
+      "empty": "No ignored applications",
+      "emptyDescription": "Content copied by these apps is not saved to clipboard history",
+      "selectTitle": "Choose an app (.app) to ignore",
+      "noBundleId": "No Bundle ID",
+      "filterApps": "Applications",
+      "modeFilterMonitoring": "Filter Only",
+      "modeCompletelyDisabled": "Fully Disabled",
+      "selectTitleWindows": "Choose an app (.exe) to ignore",
+      "filterAppsWindows": "Executable (.exe)"
+    },
+    "urlTitleFetch": {
+      "title": "Web Page Titles",
+      "label": "Fetch web page titles online",
+      "description": "Fetch page titles for copied links",
+      "descriptionFull": "When enabled, copied links trigger a request for the page title. When disabled, no network request is made and the raw link is shown."
+    },
+    "sensitiveFilter": {
+      "title": "Sensitive Content Filter",
+      "enabled": {
+        "label": "Enable sensitive content filter",
+        "description": "Discard content that matches the rules",
+        "descriptionFull": "Matched content is never saved to history, images and files are skipped, and no further processing runs. Only system markers are enabled by default."
+      },
+      "systemMarkers": {
+        "label": "Use system sensitivity markers",
+        "description": "Use privacy markers set by browsers",
+        "descriptionFull": "Reads clipboard markers written by browsers and password managers (e.g. when Chrome copies a password). No false positives, works for any content type."
+      },
+      "heuristics": {
+        "label": "Content detection",
+        "description": "Detect keys, tokens and high-entropy strings",
+        "descriptionFull": "Detects private key blocks, JWTs, common key prefixes (sk-, ghp_, AKIA…), password assignments and high-entropy strings. False positives are possible."
+      },
+      "rules": {
+        "title": "Custom rules",
+        "description": "One per line; prefix with re: for regex",
+        "placeholder": "confidential\nre:^AKIA[0-9A-Z]{16}$",
+        "save": "Save rules",
+        "saved": "Rules saved"
+      },
+      "note": "Filtering happens entirely on this device; logs only record the matched category and source app, never the content itself. When something is blocked and copy notifications are enabled, a brief \"privacy content skipped\" toast is shown."
+    }
+  },
+  "shortcuts": {
+    "title": "Shortcuts",
+    "description": "Configure global shortcuts",
+    "loading": "Failed to load shortcut configuration, please refresh the page and try again",
+    "platform": "Platform",
+    "shortcut": "Shortcut",
+    "action": "Action",
+    "status": "Status",
+    "edit": "Edit",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "reset": "Reset to Default",
+    "resetConfirm": "Are you sure you want to reset all shortcuts to default settings?",
+    "resetSuccess": "Shortcuts have been reset to default settings",
+    "resetFailed": "Failed to reset to default settings",
+    "active": "Active",
+    "inactive": "Inactive",
+    "global": "Global Shortcuts",
+    "window": "Window Shortcuts",
+    "panel": "Panel Shortcuts",
+    "tabs": {
+      "mouse": "Mouse",
+      "keys": "Shortcuts",
+      "health": "Diagnostics"
+    },
+    "middleClick": {
+      "title": "Middle Mouse Button",
+      "click": {
+        "label": "Middle click",
+        "description": "Action performed on a single middle-button click (default: toggle multi-select)"
+      },
+      "double": {
+        "label": "Middle double click",
+        "description": "Action performed when the middle button is clicked twice within 250ms (when unset, a single click fires immediately)"
+      },
+      "hold": {
+        "label": "Middle long press",
+        "description": "Action performed when the middle button is held longer than the threshold; moving cancels it"
+      },
+      "holdMs": {
+        "label": "Hold threshold",
+        "description": "Longer threshold means it is harder to trigger by accident",
+        "disabledReason": "Bind a hold action first; the threshold has no effect otherwise"
+      },
+      "holdModifier": {
+        "label": "Require modifier",
+        "description": "The hold action only fires while this modifier is also pressed",
+        "disabledReason": "Bind a hold action first; the modifier has no effect otherwise"
+      },
+      "actions": {
+        "none": "Nothing",
+        "paste": "Paste",
+        "pastePlain": "Paste as plain text",
+        "copy": "Copy to clipboard",
+        "selectToggle": "Toggle multi-select",
+        "pin": "Pin / unpin",
+        "favorite": "Favorite / unfavorite",
+        "splitWords": "Split words",
+        "pinToScreen": "Pin to screen",
+        "editNote": "Edit note",
+        "delete": "Delete",
+        "toggleFavorites": "Toggle history / favorites",
+        "toggleView": "Cycle view mode",
+        "toggleWindow": "Show / hide panel"
+      },
+      "modifiers": {
+        "none": "None",
+        "any": "Any modifier"
+      }
+    },
+    "panelInteraction": {
+      "title": "Mouse Interaction",
+      "description": "Configure mouse actions in the panel",
+      "singleClickPaste": {
+        "label": "Single Click Paste",
+        "description": "Paste with one click (turn off to use double click)"
+      },
+      "ctrlClickPastePlainText": {
+        "labelSingle": "Ctrl+Click Paste Plain Text",
+        "labelDouble": "Ctrl+Double-click Paste Plain Text",
+        "description": "Ctrl+click pastes as plain text",
+        "descriptionFull": "Images and files are output as base64."
+      },
+      "dragBehavior": {
+        "label": "Drag Behavior",
+        "description": "Configure behavior when dragging clipboard items",
+        "ctrlDragPin": "Ctrl+drag pins, direct drag pastes",
+        "ctrlDragPaste": "Ctrl+drag pastes, direct drag pins"
+      },
+      "shiftMultiSelect": {
+        "label": "Shift Multi-select",
+        "description": "Shift+click to select multiple items"
+      },
+      "altDragReorder": {
+        "label": "Alt+drag Reorder",
+        "description": "Hold Alt and drag an item to reorder it live"
+      }
+    },
+    "healthCheck": {
+      "title": "Health Check"
+    },
+    "items": {
+      "toggleWindow": {
+        "name": "Toggle Clipboard Window",
+        "description": "Press again to step the selection down",
+        "descriptionFull": "While the panel is open, pressing the main shortcut again moves the selection down one item; press Esc to close."
+      },
+      "togglePinnedWindows": {
+        "name": "Toggle All Pinned Cards",
+        "description": "Show or hide all pinned cards"
+      },
+      "closeAllPinnedWindows": {
+        "name": "Close All Pinned Cards",
+        "description": "Close all pinned cards"
+      },
+      "pinFirstItem": {
+        "name": "Pin First Item",
+        "description": "Pin the first clipboard item to desktop"
+      },
+      "pasteFirstPlainText": {
+        "name": "Paste First Item as Plain Text",
+        "description": "Paste the first item as plain text"
+      },
+      "screenshotOcr": {
+        "name": "Screenshot Toolbox",
+        "description": "Screenshot with annotation, OCR and save"
+      },
+      "settingsWindow": {
+        "name": "Open Settings Window",
+        "description": "Open the application settings window"
+      },
+      "closeWindow": {
+        "name": "Close Window",
+        "description": "Close the current clipboard window"
+      },
+      "navigateToTop": {
+        "name": "Navigate to Top",
+        "description": "Quickly jump to the top of the list/card"
+      },
+      "paste": {
+        "name": "Paste Current Item",
+        "description": "Paste the currently selected clipboard item"
+      },
+      "pastePlain": {
+        "name": "Paste as Plain Text",
+        "description": "Paste as plain text"
+      },
+      "delete": {
+        "name": "Delete Selected Item",
+        "description": "Delete the currently selected clipboard item"
+      },
+      "togglePin": {
+        "name": "Toggle Pin Status",
+        "description": "Toggle window pinning",
+        "descriptionFull": "Pinned windows no longer hide automatically."
+      },
+      "toggleCardPosition": {
+        "name": "Toggle Card Window Position",
+        "description": "Toggle card position (top/bottom)"
+      }
+    },
+    "quickPaste": {
+      "globalPasteTitle": "Global quick paste shortcuts",
+      "globalPasteDescMac": "When enabled, use ⌘1-9 to paste item N from the current list",
+      "globalPasteDescWin": "When enabled, use Ctrl+1-9 to paste item N from the current list",
+      "globalPlainTextTitle": "Global plain-text quick paste shortcuts",
+      "globalPlainTextDescMac": "When enabled, use ⌘⇧1-9 to paste item N from the current list as plain text",
+      "globalPlainTextDescWin": "When enabled, use Ctrl+Shift+1-9 to paste item N from the current list as plain text"
+    },
+    "toggleSteps": {
+      "label": "Move selection down on repeated hotkey press",
+      "description": "Press the main shortcut again to step through items",
+      "descriptionFull": "While the panel is open, pressing the main shortcut again moves the selection down one item instead of closing the panel, so you can browse one-handed."
+    },
+    "modifierDoubleTap": {
+      "presets": {
+        "ctrl": "Double-tap Ctrl",
+        "shift": "Double-tap Shift",
+        "winV": "Win + V",
+        "ctrlTooltip": "Press Ctrl twice within {{ms}}ms to toggle the clipboard window. It's recommended to enable only one activation method.",
+        "shiftTooltip": "Press Shift twice within {{ms}}ms to toggle the clipboard window. It's recommended to enable only one activation method.",
+        "winVTooltip": "Override system Win+V: press Win+V to open DPaste (may affect the system clipboard panel). It's recommended to enable only one activation method."
+      },
+      "intervalTitle": "Double-tap interval",
+      "intervalDesc": "Gap between the two presses, 300-500ms recommended",
+      "warnNotApplied": "Setting not applied, please click again",
+      "warnHookNotInstalled": "Keyboard hook failed to install, please restart the app",
+      "winVAdminHint": "Win+V is unavailable in windows running as administrator. To use it there, select \"Restart as Administrator\" from the tray menu."
+    },
+    "editing": {
+      "placeholder": "Press shortcut combination...",
+      "hint": "Release keys to confirm",
+      "placeholderRecording": "Press a key combination… (Esc to cancel)",
+      "placeholderIdle": "Click to record shortcut",
+      "ariaLabel": "Shortcut input"
+    },
+    "or": " or ",
+    "conflicts": {
+      "title": "{{count}} shortcut conflicts detected",
+      "fix": "Fix",
+      "types": {
+        "system_reserved": "System reserved",
+        "external_app": "Used by another app",
+        "internal": "Duplicate inside DPaste",
+        "menu_bar_risk": "Menu bar conflict",
+        "none": "No conflict"
+      }
+    },
+    "validation": {
+      "empty": "Please press a shortcut key",
+      "incomplete": "Please press a complete shortcut combination (modifier + main key) or use F1-F12 alone",
+      "noModifier": "Global shortcuts must include a modifier key (Cmd, Ctrl, Alt, or Shift)",
+      "noMainKey": "Please add a main key (letter, number, function key, or arrow key)",
+      "suggestModifier": "Global shortcuts are recommended to include Cmd/Ctrl or Alt key to avoid conflicts with normal operations",
+      "dangerousKey": "{{key}} is not recommended as the main key for global shortcuts",
+      "altMenuBarRisk": "\"Alt + single key\" is treated as a menu mnemonic by most applications: pressing it instantly activates the menu bar and steals focus, which may cause paste to fail. Consider a combination that includes Ctrl (e.g. Ctrl+Alt+V)",
+      "invalidFormat": "Shortcut format is incorrect: special characters (such as √) are not supported. Please use standard keys (letters, numbers, arrow keys, etc.).",
+      "invalidFormatGeneric": "Shortcut format is incorrect: the system cannot recognize this key. Please use standard key combinations.",
+      "parseError": "Shortcut format is incorrect: please use formats like \"Cmd+Shift+V\" or \"Ctrl+Alt+K\".",
+      "conflict": "Shortcut is already in use: this shortcut is already used by the system or another application. Please choose another combination.",
+      "registerFailed": "Shortcut registration failed: the shortcut format may be incorrect or already in use.",
+      "saveFailed": "Shortcut saved but registration failed: please check if the shortcut format is correct."
+    },
+    "saveSuccess": "Shortcut set successfully",
+    "saveFailed": "Shortcut setting failed, please try again."
+  },
+  "categories": {
+    "title": "Categories",
+    "description": "Manage clipboard content categories",
+    "add": "New Category",
+    "addManual": "Manual Category",
+    "edit": "Edit",
+    "delete": "Delete",
+    "reset": "Reset to Default",
+    "resetSingle": "Reset",
+    "resetSingleTitle": "Reset to default state",
+    "name": "Category Name",
+    "color": "Color",
+    "icon": "Icon (Optional)",
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "loading": "Loading...",
+    "empty": "No categories",
+    "emptyHint": "Click \"New Category\" to start creating",
+    "editTitle": "Edit Category",
+    "addTitle": "New Category",
+    "namePlaceholder": "Enter category name",
+    "descriptionPlaceholder": "Enter category description",
+    "iconPlaceholder": "Enter emoji or icon",
+    "saving": "Saving...",
+    "save": "Save",
+    "confirmDelete": "Are you sure you want to delete the category \"{{name}}\"? This operation cannot be undone.",
+    "confirmDeleteBuiltin": "Are you sure you want to delete the category \"{{name}}\"? You can restore it later by creating a new category.",
+    "confirmReset": "This will delete all custom categories and restore to default state. This operation cannot be undone. Are you sure you want to continue?",
+    "resetSuccess": "Reset to default state",
+    "saveFailed": "Save failed",
+    "deleteFailed": "Delete failed",
+    "resetFailed": "Reset failed",
+    "operationFailed": "Operation failed",
+    "nameRequired": "Please enter category name",
+    "idExists": "Category ID \"{{id}}\" already exists, please use a different name",
+    "colors": {
+      "blue": "Blue",
+      "green": "Green",
+      "orange": "Orange",
+      "red": "Red",
+      "purple": "Purple",
+      "cyan": "Cyan",
+      "gray": "Gray"
+    }
+  },
+  "featureCards": {
+    "title": "Feature Cards",
+    "description": "Configure feature card display rules",
+    "loading": "Loading...",
+    "empty": "No feature cards",
+    "reset": "Reset to Default",
+    "resetting": "Resetting...",
+    "resetConfirm": "Are you sure you want to reset all feature cards to default configuration? This operation cannot be undone.",
+    "resetSuccess": "Reset to default configuration",
+    "resetFailed": "Reset failed",
+    "operationFailed": "Operation failed",
+    "details": "Details",
+    "detailsName": "Name",
+    "detailsDescription": "Description",
+    "detailsPriority": "Priority",
+    "detailsStatus": "Status",
+    "statusEnabled": "Enabled",
+    "statusDisabled": "Disabled",
+    "examplePreview": "Example Preview"
+  },
+  "specialPaste": {
+    "title": "Smart Paste",
+    "description": "Configure special paste formats",
+    "loading": "Loading",
+    "loadingMessage": "Loading special paste configuration, please wait...",
+    "loadFailed": "Load Failed",
+    "loadFailedMessage": "Failed to load special paste configuration, please try again later",
+    "enableAll": "Enable All",
+    "disableAll": "Disable All",
+    "reset": "Reset to Default",
+    "resetConfirm": "Are you sure you want to reset to default configuration?",
+    "resetSuccess": "Reset to default configuration",
+    "resetFailed": "Failed to reset configuration, please try again later",
+    "updateFailed": "Failed to update special paste format, please try again later",
+    "groupUpdateFailed": "Failed to update group status, please try again later",
+    "enableAllFailed": "Failed to enable all, please try again later",
+    "disableAllFailed": "Failed to disable all, please try again later",
+    "partialEnabled": "Partially Enabled",
+    "allEnabled": "All formats enabled",
+    "allCleared": "All formats cleared",
+    "summary": {
+      "title": "Smart Paste Formats",
+      "description": "Manage available transform and paste formats",
+      "count": "{{enabled}}/{{total}} enabled"
+    },
+    "splitWords": {
+      "title": "Split Words",
+      "mode": {
+        "label": "Split granularity",
+        "description": "Split by word suits tags; by character suits per-character work",
+        "options": {
+          "word": "By word",
+          "char": "By character"
+        }
+      },
+      "joinMode": {
+        "label": "Default join mode",
+        "description": "Joining mode preselected when the split dialog opens",
+        "options": {
+          "space": "Space",
+          "none": "None",
+          "newline": "Newline",
+          "comma": "Comma",
+          "custom": "Custom"
+        }
+      },
+      "protect": {
+        "label": "Protect whole units",
+        "description": "Links, emails, paths, dates and versions are kept as single tokens"
+      }
+    },
+    "groups": {
+      "basic": "Basic Conversion",
+      "naming": "Naming Format",
+      "operation": "Text Operation",
+      "list": "List Operation",
+      "json": "JSON Operation",
+      "image": "Image Operation"
+    },
+    "formats": {
+      "upper-case": {
+        "label": "Uppercase",
+        "description": "Convert text to uppercase"
+      },
+      "lower-case": {
+        "label": "Lowercase",
+        "description": "Convert text to lowercase"
+      },
+      "camel-case": {
+        "label": "Camel Case (camelCase)",
+        "description": "Convert to camelCase format"
+      },
+      "pascal-case": {
+        "label": "Pascal Case (PascalCase)",
+        "description": "Convert to PascalCase format"
+      },
+      "snake-case": {
+        "label": "Snake Case (snake_case)",
+        "description": "Convert to snake_case format"
+      },
+      "kebab-case": {
+        "label": "Kebab Case (kebab-case)",
+        "description": "Convert to kebab-case format"
+      },
+      "constant-case": {
+        "label": "Constant Case (CONSTANT_CASE)",
+        "description": "Convert to CONSTANT_CASE format"
+      },
+      "remove-duplicates": {
+        "label": "Remove Duplicate Lines",
+        "description": "Remove duplicate text lines"
+      },
+      "sort-lines": {
+        "label": "Sort Lines",
+        "description": "Sort text lines alphabetically"
+      },
+      "trim-lines": {
+        "label": "Trim Line Whitespace",
+        "description": "Remove leading and trailing whitespace from each line"
+      },
+      "remove-blank-lines": {
+        "label": "Remove Blank Lines",
+        "description": "Remove blank or whitespace-only lines"
+      },
+      "strip-whitespace": {
+        "label": "Remove All Whitespace",
+        "description": "Remove all whitespace",
+        "descriptionFull": "Covers spaces, tabs, line breaks and full-width spaces; outputs a single line."
+      },
+      "to-txt-file": {
+        "label": "Convert to TXT File",
+        "description": "Save as a TXT file and copy its path"
+      },
+      "comma-separated": {
+        "label": "Join Lines with Comma",
+        "description": "Join each line with a comma separator"
+      },
+      "space-separated": {
+        "label": "Join Lines with Space",
+        "description": "Join each line with a space separator"
+      },
+      "wrap-double-quotes": {
+        "label": "Wrap Lines with Double Quotes",
+        "description": "Wrap each line with double quotes"
+      },
+      "to-json-array": {
+        "label": "Convert to JSON Array",
+        "description": "Convert to a JSON array"
+      },
+      "to-quoted-json-array": {
+        "label": "Convert to Quoted JSON Array",
+        "description": "Convert to a quoted JSON array"
+      },
+      "format-json": {
+        "label": "Format JSON",
+        "description": "Pretty-print JSON"
+      },
+      "minify-json": {
+        "label": "Minify JSON",
+        "description": "Minify JSON"
+      },
+      "minify-json-escape": {
+        "label": "Minify and Escape JSON",
+        "description": "Minify and escape as a string"
+      },
+      "unescape-json": {
+        "label": "Unescape JSON",
+        "description": "Remove JSON escape characters"
+      },
+      "image-to-qrcode": {
+        "label": "Image to QR Content",
+        "description": "Read QR codes from images",
+        "descriptionFull": "Supports multiple QR codes and extracts links or text."
+      },
+      "text-to-qrcode": {
+        "label": "Text to QR Code",
+        "description": "Convert text/link to QR code image"
+      }
+    }
+  },
+  "store": {
+    "loadFailed": "Failed to load settings, please retry"
+  },
+  "plugins": {
+    "title": "Plugins",
+    "description": "Manage plugin settings",
+    "intro": "The following plugins are optional enhancements. Click a plugin to configure its details.",
+    "thirdPartyIntro": "The following plugins are built and maintained by community authors. Click a plugin to configure its details.",
+    "author": "by {{name}}",
+    "toggleFailed": "Failed to toggle plugin",
+    "statusLoadFailed": "Failed to read plugin status, please retry",
+    "openFailed": "Failed to open plugin",
+    "tabs": {
+      "official": "Official",
+      "thirdParty": "Third-party"
+    },
+    "market": {
+      "title": "More third-party plugins",
+      "description": "Install community plugins from GitHub / Gitee",
+      "installed": "Installed",
+      "notInstalled": "Not installed",
+      "install": "Install",
+      "installing": "Installing...",
+      "open": "Open",
+      "update": "Update",
+      "updateAvailable": "Update available",
+      "uninstall": "Uninstall",
+      "enable": "Enable",
+      "disable": "Disable",
+      "autoUpdate": "Auto-update",
+      "version": "Version: {{version}}",
+      "empty": "No third-party plugins available",
+      "loadFailed": "Failed to load plugin marketplace: {{error}}",
+      "actionFailed": "Operation failed: {{error}}",
+      "uninstallConfirm": "Uninstall plugin \"{{name}}\"?",
+      "webNotSupported": "This plugin type (Web) is not yet supported. Please wait for a future release.",
+      "checking": "Checking for updates...",
+      "noUpdate": "All auto-update plugins are up to date",
+      "updated": "Plugin updated to v{{version}}",
+      "settings": "Settings",
+      "pages": "Pages",
+      "openPage": "Open \"{{name}}\" page",
+      "localInstall": "Install from disk (developers)",
+      "localInstallPrompt": "Enter the full path of a plugin directory or zip file (for development, no publishing required):",
+      "localInstalled": "Plugin \"{{name}}\" installed from local path. Re-install the same id to reload it.",
+      "unverified": "Unverified",
+      "archiveHint": "This plugin is distributed as a source archive (zero-packaging publishing) and cannot be SHA-256 verified; HTTPS transport is the only protection",
+      "openFailed": "Failed to open plugin: {{error}}",
+      "permissions": {
+        "intro": "Plugin \"{{name}}\" requests the following capabilities, which will be granted once enabled:",
+        "notify": "Send in-app notifications",
+        "open": "Open external links in the system browser"
+      },
+      "business": {
+        "title": "Are you a developer? Integrate with DPaste",
+        "description": "Submit your plugin to the marketplace",
+        "contact": "WeChat: ",
+        "contactQQ": "QQ: "
+      },
+      "descriptionFull": "Plugin packages are fetched securely from GitHub / Gitee repositories."
+    },
+    "items": {
+      "sync": {
+        "label": "Multi-Device Sync",
+        "description": "Real-time clipboard sync across devices",
+        "statusPaired": "Paired",
+        "statusPairedOnline": "Paired · {{count}} device(s) online",
+        "statusUnpaired": "Not paired",
+        "features": {
+          "lanDirect": "LAN direct connect",
+          "multiDevice": "Multi-device sync",
+          "pairing": "Numeric pairing code"
+        }
+      },
+      "specialPaste": {
+        "label": "Smart Paste",
+        "description": "50+ transforms and custom scripts",
+        "statusEnabled": "Enabled · {{enabled}}/{{total}} formats",
+        "statusDisabled": "Not enabled",
+        "features": {
+          "transformation": "50+ text transforms",
+          "formatting": "JSON/CSV/HTML formatting",
+          "scriptable": "Rhai script extension"
+        }
+      },
+      "game": {
+        "label": "Break Time",
+        "description": "Seven quick native games — 2048, Tetris, Snake and more",
+        "statusEnabled": "Enabled · Click to play",
+        "statusDisabled": "Not enabled",
+        "features": {
+          "games": "7 mini games",
+          "autosave": "Auto-saved progress",
+          "lightweight": "Zero idle footprint"
+        }
+      },
+      "search": {
+        "label": "Aggregate Search",
+        "description": "One hotkey to search clipboard, apps, settings, the web and local files — native rendering, millisecond response",
+        "statusEnabled": "Enabled · {{shortcut}}",
+        "statusNoShortcut": "Enabled · No hotkey bound",
+        "statusDisabled": "Not enabled",
+        "features": {
+          "native": "Native Slint rendering",
+          "keyboard": "Keyboard-first",
+          "files": "Built-in file search",
+          "clipboard": "Clipboard history (text, images, files)",
+          "apps": "Installed applications",
+          "settings": "DPaste settings",
+          "web": "Web search and direct URLs",
+          "emoji": "Emoji and symbols",
+          "calc": "Math and unit conversion"
+        },
+        "enabled": "Enable Aggregate Search",
+        "enabledDesc": "When off, the hotkey, app index and file index are not created at all",
+        "shortcutLabel": "Aggregate search hotkey",
+        "shortcutTitle": "Activation hotkey",
+        "shortcutDesc": "e.g. Alt+Space or Ctrl+Shift+P; leave empty to disable the hotkey",
+        "shortcutSaveBtn": "Save",
+        "shortcutSaved": "Hotkey saved",
+        "shortcutRestartNote": "If the hotkey is taken, it falls back to Ctrl+Alt+Space and a notification is shown",
+        "testTitle": "Try it",
+        "testButton": "Open search panel",
+        "testDesc": "Show the clipboard panel and focus the search box",
+        "launched": "Search panel opened",
+        "launchFailed": "Failed to open: {{error}}",
+        "prefixesTitle": "Search prefixes",
+        "prefixesHint": "Type a prefix before your keywords to search only that scope",
+        "prefixes": {
+          "apps": "Installed apps",
+          "settings": "Settings",
+          "files": "Local files",
+          "system": "System settings",
+          "emoji": "Emoji and symbols",
+          "calc": "Math and unit conversion",
+          "web": "Web search"
+        },
+        "featuresTitle": "What it covers",
+        "tipsTitle": "Tips",
+        "tips": {
+          "open": "Press the hotkey anywhere; results appear as you type",
+          "enter": "Enter runs the action, Ctrl+Enter copies the result text",
+          "prefix": "Use prefixes like \"@\", \">\" or \"f \" to narrow the scope",
+          "url": "Type a URL and press Enter to open it in the browser",
+          "order": "Results are ranked by relevance, clipboard items always first"
+        }
+      },
+      "advancedFilePreview": {
+        "label": "Advanced File Preview",
+        "description": "Preview PDF, Office and media in place",
+        "features": {
+          "document": "PDF/Word/Excel/PPT",
+          "media": "Video/audio playback",
+          "archive": "Archives/Email"
+        },
+        "enabled": "Enable Advanced File Preview",
+        "enabledDesc": "When enabled, supported file formats will preview in-place instead of thumbnails only",
+        "statusEnabled": "Enabled · {{count}} format(s)",
+        "statusDisabled": "Not enabled",
+        "formats": {
+          "title": "Supported File Formats",
+          "count": "{{count}} enabled",
+          "groupCount": "{{enabled}}/{{total}}",
+          "groupEmpty": "No formats enabled in this group",
+          "groups": {
+            "document": "Documents",
+            "video": "Video",
+            "audio": "Audio",
+            "archive": "Archives",
+            "other": "Other"
+          },
+          "pdf": "PDF Document",
+          "word": "Word Document",
+          "excel": "Excel Spreadsheet",
+          "ppt": "PowerPoint Presentation",
+          "mp4": "MP4 Video",
+          "webm": "WebM Video",
+          "avi": "AVI Video",
+          "mov": "QuickTime Video",
+          "mp3": "MP3 Audio",
+          "wav": "WAV Audio",
+          "flac": "FLAC Audio",
+          "ogg": "OGG Audio",
+          "video": "Video File",
+          "audio": "Audio File",
+          "archive": "Archive",
+          "zip": "ZIP Archive",
+          "7z": "7z Archive",
+          "rar": "RAR Archive",
+          "tar": "TAR Archive",
+          "email": "Email Message"
+        },
+        "loadFailed": "Failed to load configuration",
+        "saveFailed": "Failed to save configuration",
+        "saveSuccess": "Configuration saved"
+      },
+      "screenshot": {
+        "label": "Screenshot Tool",
+        "description": "Screenshot, annotate, mosaic and OCR",
+        "statusEnabled": "Enabled · {{shortcut}}",
+        "statusDisabled": "Not enabled",
+        "shortcutLabel": "Shortcut",
+        "title": "Screenshot Tool",
+        "subtitle": "Configure screenshot shortcut and behavior",
+        "shortcutTitle": "Screenshot Shortcut",
+        "shortcutDesc": "Click the button below to re-record the shortcut",
+        "residentTitle": "Background Resident",
+        "residentEnabled": "Enable Background Resident",
+        "residentDesc": "Keep running in background after closing for instant restart. Auto-releases memory after 5 min idle. Uses ~30-50 MB background memory.",
+        "delayTitle": "Capture Delay",
+        "delayEnabled": "Capture Delay",
+        "delayDesc": "Show a countdown near the cursor before capturing, giving you time to prepare the screen (open menus, hover tooltips, etc.).",
+        "delayOff": "Off",
+        "delaySeconds": "{{count}} s",
+        "shortcutDefault": "Ctrl+Alt+A",
+        "shortcutDefaultMac": "Cmd+Shift+A",
+        "featuresTitle": "Features",
+        "features": {
+          "region": "Region selection + auto window detection",
+          "drawing": "Pen/shapes/text/eraser",
+          "mosaic": "Mosaic/blur (stroke + rect mode)",
+          "ocr": "OCR text recognition (one-click copy)",
+          "qrcode": "QR Code Scan (auto-detect + one-click open)",
+          "magnifier": "Drag region magnifier (3x)",
+          "rounded": "Rounded screenshot output"
+        },
+        "tipsTitle": "Usage Tips",
+        "tips": {
+          "shortcut": "Press the shortcut to start screenshot",
+          "drag": "Drag to select region, or click to auto-detect window",
+          "annotate": "Use toolbar to annotate within the region",
+          "save": "Click save to write to clipboard and archive to history",
+          "ocr": "Click OCR button to recognize text in region"
+        },
+        "testTitle": "Test",
+        "testButton": "Launch Screenshot Now",
+        "testDesc": "Click to test screenshot feature (does not affect shortcut settings)",
+        "launched": "Screenshot launched",
+        "launchFailed": "Launch failed: {{error}}",
+        "enabled": "Enable Screenshot Tool",
+        "enabledDesc": "Quick-launch screenshot with shortcut when enabled",
+        "shortcutSaveBtn": "Save",
+        "shortcutSaved": "Shortcut saved",
+        "shortcutRestartNote": "Takes effect immediately after saving",
+        "scrollTitle": "Scrolling Capture",
+        "scrollModeTitle": "Default scroll mode",
+        "scrollModeDesc": "Auto: the app injects wheel events and stitches automatically. Manual: you scroll the page and the app follows. You can switch anytime from the control bar.",
+        "scrollModeAuto": "Auto scroll",
+        "scrollModeManual": "Manual scroll",
+        "scrollStepTitle": "Scroll amount per step",
+        "scrollStepDesc": "Wheel notches injected per step in auto mode (adapted automatically to the observed scroll distance).",
+        "scrollStepValue": "{{count}} notch",
+        "scrollMaxHeightTitle": "Max stitched height",
+        "scrollMaxHeightDesc": "Stitching stops automatically beyond this height to limit memory use (physical pixels).",
+        "scrollMaxHeightValue": "{{count}} px",
+        "scrollPreviewTitle": "Show live preview",
+        "scrollPreviewDesc": "Show a thumbnail preview of the stitched result on the scrolling control bar.",
+        "scrollAutoCopyTitle": "Copy when finished",
+        "scrollAutoCopyDesc": "Automatically copy the stitched image to the clipboard and archive it into DPaste history."
+      },
+      "annotation": {
+        "label": "Screen Annotation",
+        "description": "Annotate on top of any app",
+        "statusEnabled": "Enabled · {{shortcut}}",
+        "statusDisabled": "Not enabled",
+        "title": "Screen Annotation Tool",
+        "subtitle": "Annotate any screen instantly — without leaving your current app",
+        "enabled": "Enable Screen Annotation",
+        "enabledDesc": "When enabled, a floating ball stays at the bottom-left corner, ready to launch drawing mode and highlight anything in one click",
+        "shortcutTitle": "Annotation Shortcut",
+        "shortcutDesc": "Toggle the annotation mode on or off with one keystroke",
+        "shortcutSaveBtn": "Save",
+        "shortcutSaved": "Shortcut saved",
+        "shortcutRestartNote": "Takes effect immediately after saving",
+        "autostartTitle": "Autostart",
+        "autostartEnabled": "Show the floating ball on system startup",
+        "autostartDesc": "Display the floating ball automatically at boot so it's ready to use instantly. You can also summon it anytime via the shortcut or this page after turning it off.",
+        "featuresTitle": "Features",
+        "features": {
+          "floatingBall": "Semi-transparent floating ball that stays on-screen, always ready",
+          "penetration": "Click-through mode — annotations don't block you; clicks pass through to the app below",
+          "toolbar": "Expandable toolbar: pen / shapes / text / eraser",
+          "touchFriendly": "Full touch-screen support, smooth annotation even without a keyboard",
+          "multiMonitor": "Multi-monitor support, follows the cursor across displays"
+        },
+        "tipsTitle": "Tips",
+        "tips": {
+          "shortcut": "Press the shortcut anytime to summon screen annotation",
+          "ballClick": "Click the floating ball to enter drawing mode and start annotating",
+          "ballDrag": "Long-press and drag the ball anywhere to keep it out of the way",
+          "penetration": "Enable click-through in the toolbar to interact with the app below",
+          "touch": "On touch screens, long-press acts as right-click; every action is touch-friendly"
+        },
+        "testTitle": "Test",
+        "testButton": "Launch Screen Annotation",
+        "testDesc": "Click the button below to try screen annotation (does not affect shortcut settings)",
+        "launched": "Screen annotation launched",
+        "launchFailed": "Launch failed: {{error}}",
+        "stopButton": "Close Screen Annotation",
+        "stopDesc": "Close all annotation windows and exit (the floating ball will disappear too)"
+      },
+      "ai": {
+        "label": "DPastel · 贴灵",
+        "description": "Summaries, translation, code and writing",
+        "statusEnabled": "Enabled · {{provider}}",
+        "statusDisabled": "Disabled",
+        "statusNotConfigured": "Enabled · needs config",
+        "features": {
+          "localFirst": "Local-first",
+          "multiProvider": "Multi-Service",
+          "privacy": "Privacy-aware"
+        },
+        "tabs": {
+          "config": "Config",
+          "features": "Features",
+          "skills": "Skill",
+          "logs": "Logs & Stats"
+        },
+        "enableTitle": "Enable DPastel",
+        "enableDesc": "Use DPastel on clipboard items (requires AI service configuration)",
+        "disabledHint": "Please enable the AI plugin first to configure AI service, skills, and other deep-integration capabilities.",
+        "skillTitle": "Format Conversion Skill",
+        "disclaimer": {
+          "needsReaccept": "Needs re-acceptance",
+          "reviewTitle": "Review full disclaimer",
+          "reviewDesc": "Click the button below to review and accept the full disclaimer",
+          "reviewBtn": "Review & Accept",
+          "cancelMsg": "Disclaimer not accepted, AI service switch cancelled"
+        },
+        "smartTrigger": {
+          "title": "Smart Scene Auto-Trigger",
+          "enableTitle": "Enable Smart Trigger",
+          "enableDesc": "When one-time content, code snippets, or long articles are detected, a Toast notification appears for one-click handling (content is NOT auto-deleted).",
+          "scenesTitle": "Triggered scene types",
+          "scenesDesc": "Select which scene types you want to be detected and notified:",
+          "scenes": {
+            "one_time_content": "One-time content (verification code / order number / token)",
+            "code_snippet": "Code snippet",
+            "long_article": "Long article (>500 chars)",
+            "duplicate": "Duplicate content"
+          }
+        },
+        "providerTitle": "AI Service Provider",
+        "providers": {
+          "ollama": "Local Ollama",
+          "ollamaDesc": "Data never leaves your machine. Recommended for privacy. Requires Ollama.",
+          "openai_compat": "OpenAI-compatible Service",
+          "openai_compatDesc": "Supports DeepSeek / Zhipu / Moonshot and more",
+          "aliyun": "Aliyun Qwen",
+          "aliyunDesc": "Aliyun DashScope, OpenAI-compatible, stable in mainland China",
+          "custom_http": "Self-hosted AI Service",
+          "custom_httpDesc": "Connect to your own AI service",
+          "silicon_flow": "SiliconFlow",
+          "silicon_flowDesc": "Some models are free (with quota limits). Supports Qwen / GLM / DeepSeek open-source models",
+          "deep_seek": "DeepSeek Official",
+          "deep_seekDesc": "deepseek-flash — lowest price (1 CNY / 1M chars input), native multimodal. Requires top-up",
+          "zhipu": "Zhipu GLM",
+          "zhipuDesc": "GLM-4.7-Flash is free (with quota limits), supports long text, no top-up needed"
+        },
+        "localBadge": "Local",
+        "freeBadge": "Free tier",
+        "paidBadge": "Top-up",
+        "ollamaGuideTitle": "Ollama Install & Setup",
+        "ollamaInstall": "One-line Install Ollama",
+        "ollamaInstallDesc": "Click the 'Install Now' button to automatically download and install Ollama. Please wait patiently for the process to complete.",
+        "ollamaInstallBtn": "Install Now",
+        "ollamaInstalling": "Starting...",
+        "ollamaInstallSuccess": "Installation started. Please wait for the download and installation to complete in the window that opens.",
+        "ollamaInstallFailed": "Failed to start installation",
+        "copyCmd": "Copy Command",
+        "openWebsite": "Visit Website",
+        "ollamaPull": "Pull the recommended model",
+        "downloadBtn": "Go to Download",
+        "connectionTitle": "Connection",
+        "baseUrlLabel": "Service URL",
+        "baseUrlHint": "Official default: ",
+        "baseUrlRestore": "Reset",
+        "baseUrlRestoreTitle": "Reset to the official default address: {{url}}",
+        "baseUrlNormalized": "Service address normalized (trailing / removed or /v1 appended)",
+        "baseUrlEndpoint": "Request endpoint: ",
+        "modelLabel": "Model name",
+        "thinkingMode": {
+          "title": "Deep Thinking",
+          "desc": "Think longer before answering",
+          "auto": "Auto",
+          "on": "On",
+          "off": "Off",
+          "hint": {
+            "default": "Default \"On\": actively enables deep thinking. \"Auto\" respects model default.",
+            "deepseek": "DeepSeek V4 defaults to thinking on. Off actively disables it for simple tasks; On keeps default thinking.",
+            "zhipu": "Zhipu GLM-4.5+ defaults to dynamic thinking (model decides). Off actively disables; On keeps default.",
+            "siliconflow": "SiliconFlow hybrid thinking models (e.g. deepseek-v3.2) support On/Off; pure-thinking models (e.g. R1) are unaffected.",
+            "ollama": "Ollama Qwen3 etc. support deep thinking toggle. Auto respects model default; some models may not support it."
+          },
+          "unsupported": {
+            "default": "This service does not support deep thinking toggle",
+            "aliyun": "Aliyun Qwen does not support deep thinking toggle",
+            "openai_compat": "This service does not support deep thinking toggle",
+            "custom_http": "Whether deep thinking is available depends on your service implementation"
+          }
+        },
+        "apiKeyLabel": "API Key",
+        "apiKeyPlaceholder": "Enter API Key (stored securely on this system)",
+        "apiKeyStored": "Stored",
+        "toggleVisibility": "Show/Hide",
+        "saveBtn": "Save",
+        "clearBtn": "Clear",
+        "apiKeySaved": "API Key saved securely",
+        "apiKeyCleared": "API Key cleared",
+        "translateLangLabel": "Default translate target language",
+        "privacyTitle": "Privacy & Data",
+        "consentTitle": "I understand and consent to data transfer",
+        "consentDesc": "When using a cloud AI service, clipboard content will be sent to the service for processing. Please confirm you agree to this data flow. Local Ollama requires no such confirmation.",
+        "testTitle": "Connection Test",
+        "testBtn": "Test Connection",
+        "testDesc": "Verify the AI service is reachable",
+        "featuresTitle": "Feature Toggles",
+        "featureList": {
+          "summarize": "Smart Summary",
+          "summarizeDesc": "Compress long text into a concise summary",
+          "translate": "Smart Translate",
+          "translateDesc": "Translate between multiple languages",
+          "explain_code": "Code Explainer",
+          "explain_codeDesc": "Explain code purpose and potential issues",
+          "rewrite": "Writing",
+          "rewriteDesc": "Polish / Rewrite / Continue / Fix grammar",
+          "extract_data": "Data Extractor",
+          "extract_dataDesc": "Extract key information from text",
+          "classify": "Smart Classify",
+          "classifyDesc": "Suggest category tags",
+          "explain": "Explain Content",
+          "explainDesc": "Explain terms, concepts, jargon"
+        },
+        "banner": {
+          "title": "AI is enabled but not configured yet",
+          "desc": "Pick a free cloud AI or local Ollama to get started",
+          "useFreeCloud": "Use Free Cloud AI",
+          "useLocal": "Use Local Ollama"
+        },
+        "ollamaStatus": {
+          "ready": "Ollama is running",
+          "readyDesc": "Found {{count}} local model(s), ready to use",
+          "notInstalled": "Ollama not installed",
+          "notInstalledDesc": "Please download and install Ollama first, then restart this app",
+          "notRunning": "Ollama is not running",
+          "notRunningDesc": "Please start the Ollama service (it usually auto-starts after install)",
+          "noModels": "Ollama is running but has no models",
+          "noModelsDesc": "Click 'Pull Recommended Model' above to download a model"
+        },
+        "balance": {
+          "check": "Check Balance",
+          "checking": "Checking...",
+          "current": "Balance: {{amount}} {{currency}}",
+          "low": "Balance is low, please top up",
+          "recharge": "Top Up"
+        },
+        "guide": {
+          "title": "Beginner Guide ({{count}} steps)",
+          "siliconflow": {
+            "step1Title": "Register a SiliconFlow account",
+            "step1Desc": "Visit the SiliconFlow website, click 'Register/Login' in the top right. Phone number or GitHub login supported. New users get 14 CNY free credits.",
+            "step1Btn": "Go to Register",
+            "step2Title": "Understand API Key",
+            "step2Desc": "An API Key is a secret string starting with 'sk-' that lets this app call SiliconFlow's AI models. Keep it safe and never share it.",
+            "step2Tip": "You only need to create an API Key once. Small models (e.g. Qwen/Qwen3-8B) have a free quota (not unlimited).",
+            "step3Title": "Choose a free model",
+            "step3Desc": "The default model Qwen/Qwen3-8B-Instruct is already filled in — no change needed. This model has a free quota, suitable for Chinese summarization, translation, etc.",
+            "step4Title": "Create an API Key",
+            "step4Desc": "Go to the 'API Keys' page, click 'New API Key', and copy the generated key (starts with 'sk-').",
+            "step4Btn": "Go to API Keys",
+            "step5Title": "Paste the API Key above",
+            "step5Desc": "Paste the copied API Key into the 'API Key' input box above, click 'Save', then click 'Test Connection' to verify.",
+            "footnote": "SiliconFlow offers a free quota for some models (not unlimited). This app only sends clipboard content when you actively invoke an AI feature."
+          },
+          "deepseek": {
+            "step1Title": "Register a DeepSeek account",
+            "step1Desc": "Visit the DeepSeek platform, click 'Register', and log in with your phone number.",
+            "step1Btn": "Go to Register",
+            "step2Title": "Top up your balance",
+            "step2Desc": "DeepSeek has no free quota — you need to top up first. Recommended: 10 CNY (~$1.5).",
+            "step2Tip": "DeepSeek deepseek-flash is the cheapest high-capability model available, with native multimodal (image) support. 10 CNY is enough for months of personal use.",
+            "step3Title": "Create an API Key",
+            "step3Desc": "Go to the 'API Keys' page, click 'Create API Key', and copy the generated key (starts with 'sk-').",
+            "step3Btn": "Go to API Keys",
+            "step4Title": "Paste the API Key and test",
+            "step4Desc": "Paste the API Key into the input box above, save it, and click 'Test Connection'. If you get an insufficient-balance error, please top up.",
+            "step4Btn": "Go to Top Up",
+            "step4Tip": "When the balance is insufficient, you'll be automatically prompted to top up. You can click 'Check Balance' above at any time.",
+            "step5Title": "Choose a model version",
+            "step5Desc": "The default is deepseek-flash (native multimodal, cheapest and fastest).",
+            "footnote": "DeepSeek supports very long text (~1M chars). Peak hours (9-12, 14-18) double the price — consider off-peak usage."
+          },
+          "zhipu": {
+            "step1Title": "Register a Zhipu account",
+            "step1Desc": "Use the invite link below to sign up and receive bonus quota. Click 'Register/Login' in the top right. Phone number or GitHub login supported.",
+            "step1Btn": "Sign up via invite link",
+            "step2Title": "Understand GLM-4.7-Flash free policy",
+            "step2Desc": "GLM-4.7-Flash is a free model (with quota limits) that supports long text — no top-up needed.",
+            "step3Title": "Create an API Key",
+            "step3Desc": "After logging in, go to the 'API Keys' management page, click 'Create API Key', and copy the generated key.",
+            "step3Btn": "Go to API Keys",
+            "step4Title": "Paste the API Key and test",
+            "step4Desc": "Paste the API Key into the input box above, save it. The default model glm-4.7-flash needs no change. Click 'Test Connection' to verify.",
+            "footnote": "GLM-4.7-Flash is free (with quota limits). Zhipu also offers GLM-4.6V-Flash (vision) and other free models on their website."
+          }
+        },
+        "callLog": {
+          "title": "Call Log & Token Stats",
+          "titleDesc": "Inspect every AI call and its token cost",
+          "titleSubDesc": "All AI operations are logged so you can review usage and costs.",
+          "totalCalls": "Total Calls",
+          "totalTokens": "Total Tokens",
+          "todayTokens": "Today Tokens",
+          "successRate": "Success Rate",
+          "byType": "By Type",
+          "byFeature": "By Feature (Top 5)",
+          "refresh": "Refresh",
+          "clear": "Clear Log",
+          "clearConfirm": "Clear all AI call log entries? This cannot be undone.",
+          "empty": "No call records yet",
+          "failed": "Failed",
+          "inputPreview": "Input Preview",
+          "outputPreview": "Output Preview",
+          "errorDetail": "Error Detail",
+          "metadata": "Extra Info",
+          "countShown": "{{count}} record(s)",
+          "session": "Session",
+          "hasSession": "This entry is linked to an Agent session; click to open it",
+          "openSession": "Open Chat",
+          "filter": {
+            "all": "All",
+            "feature": "Feature",
+            "protocol": "Direct Call",
+            "transform": "Transform",
+            "knowledge": "Knowledge",
+            "failedOnly": "Failed only"
+          }
+        }
+      }
+    }
+  },
+  "subscription": {
+    "title": "Subscription",
+    "subtitle": "Manage your subscription status and App Store subscriptions",
+    "loading": "Loading subscription status...",
+    "freeMode": {
+      "title": "App is Now Completely Free",
+      "description": "All features are now free",
+      "existingSubscriptionNotice": "If you have an active subscription, it will not renew after the current billing period ends. You can manage your subscription in App Store settings.",
+      "thankYou": "Thank you for your support!",
+      "rateApp": {
+        "title": "Enjoying DPaste?",
+        "description": "Rate us on the App Store",
+        "button": "⭐ Rate Us"
+      },
+      "featuresAvailable": "All features are now available for free",
+      "featuresList": [
+        "50+ paste transformations (OCR, JSON processing, text conversion, naming style conversion, etc.)",
+        "Pin to screen - Keep text, images, and important information always visible on your desktop",
+        "Remember source webpages - One-click return to the original page",
+        "Advanced search - Image OCR search, filter by app source, time, content size, and more",
+        "And more advanced features"
+      ]
+    },
+    "noSubscriptions": "No Subscriptions",
+    "noSubscriptionsDesc": "You currently have no active subscriptions.",
+    "currentVersion": {
+      "free": "Free Version",
+      "trial": "Trial Version",
+      "pro": "PRO Version",
+      "license": "PRO (Permanent License)",
+      "title": "You are using the {{version}} of DPaste",
+      "description": {
+        "free": "Access to core clipboard features",
+        "trial": "Full access to all PRO features",
+        "pro": "Professional-grade complete feature suite"
+      },
+      "licenseDescription": "Permanent license activated on {{date}}"
+    },
+    "features": {
+      "title": "PRO Features",
+      "list": [
+        "50+ paste transformations (OCR, JSON processing, text conversion, naming style conversion, etc.)",
+        "Pin to screen - Keep text, images, and important information always visible on your desktop",
+        "Remember source webpages - One-click return to the original page",
+        "Advanced search - Image OCR search, filter by app source, time, content size, and more",
+        {
+          "text": "And more advanced features",
+          "link": {
+            "text": "view help documentation",
+            "url": "https://lvshu.cc.cd/docs"
+          }
+        }
+      ]
+    },
+    "products": {
+      "title": "Choose a Subscription Plan",
+      "loading": "Loading products...",
+      "loadFailed": "Failed to load products",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "subscribe": "Subscribe",
+      "subscribing": "Subscribing...",
+      "currentPlan": "Current Plan",
+      "premiumAnnual": "Premium (Annual)"
+    },
+    "status": {
+      "label": "Status",
+      "active": "Active",
+      "inactive": "Inactive",
+      "trial": "Trial",
+      "expiring": "Expiring",
+      "expiresOn": "expires on {{date}}"
+    },
+    "expiresDate": "Expiration Date",
+    "autoRenew": "Auto Renew",
+    "trial": "Trial Period",
+    "trialActive": "In Trial",
+    "trialRemainingDays": "{{days}} days left",
+    "yes": "Yes",
+    "no": "No",
+    "license": {
+      "title": "Permanent License",
+      "status": {
+        "active": "Activated (Permanent)"
+      },
+      "activationCode": "Activation Code",
+      "activatedAt": "Activated At"
+    },
+    "mixedLicenseNotice": "You have both a permanent license and an App Store subscription. The permanent license is active. App Store subscription details:",
+    "actions": {
+      "redeem": "Redeem",
+      "restore": "Restore Purchases",
+      "restoring": "Restoring...",
+      "refresh": "Refresh",
+      "refreshing": "Refreshing...",
+      "subscribe": "Subscribe",
+      "subscribing": "Subscribing...",
+      "manage": "Manage"
+    },
+    "loadingPrice": "Loading...",
+    "messages": {
+      "storekitUnavailable": "Subscription Service Unavailable",
+      "storekitUnavailableDesc": "This system does not support subscription features.",
+      "loadFailed": "Failed to load subscription status",
+      "restoreFailed": "Failed to restore purchases",
+      "restoreTimeout": "Restore purchases timed out, please try again later",
+      "restoreNoTransactions": "No purchases found to restore",
+      "openAppStoreFailed": "Failed to open App Store",
+      "purchaseFailed": "Purchase failed",
+      "purchaseCancelled": "Purchase cancelled",
+      "purchaseSuccess": "Subscription successful!",
+      "noProductsAvailable": "No subscription products available. Please try again later.",
+      "openLinkFailed": "Failed to open link"
+    },
+    "legal": {
+      "termsOfUse": "Terms of Use",
+      "privacyPolicy": "Privacy Policy",
+      "agreementText": "By subscribing, you agree to the",
+      "and": "and"
+    },
+    "restoreDialog": {
+      "title": "Please choose the method to restore purchase",
+      "restoreFromAppStore": "Restore from App Store",
+      "restoreWithLicenseKey": "Restore with License Key",
+      "licenseInputLabel": "Enter activation code",
+      "licenseInputPlaceholder": "Enter license key",
+      "licenseInputRequired": "Please enter license key",
+      "licenseInputInvalid": "Invalid activation code format. Expected: XXXX-XXXX-XXXX-XXXX",
+      "cancel": "Cancel",
+      "activating": "Activating...",
+      "activateSuccess": "Activation successful",
+      "activateFailed": "Activation failed",
+      "errors": {
+        "codeNotFound": "Activation code not found. Please check if the code is correct",
+        "codeAlreadyUsed": "Activation code has been used by another device",
+        "codeRevoked": "Activation code has been revoked",
+        "deviceAlreadyBound": "This device has been bound to another activation code",
+        "networkError": "Network request failed. Please check your network connection and try again",
+        "unknownError": "Activation failed. Please try again later"
+      }
+    }
+  },
+  "about": {
+    "title": "About",
+    "version": "Version",
+    "description": "Smart clipboard manager",
+    "subtitle": "Application information, version updates and technical support",
+    "viewChangelog": "View changelog",
+    "devPassword": {
+      "placeholder": "Enter password",
+      "wrong": "Incorrect password"
+    },
+    "website": {
+      "title": "Website",
+      "hint": "Click to visit"
+    },
+    "feedback": {
+      "title": "Feedback",
+      "description": "Questions? Let us know",
+      "wechat": "WeChat",
+      "wechatCopyHint": "Click to copy WeChat ID",
+      "wechatCopied": "Copied",
+      "qqGroup": "QQ Group",
+      "qqGroupJoinHint": "Click to join the official QQ group"
+    },
+    "repositories": {
+      "title": "GitHub & Gitee Repositories",
+      "description": "Star the repo or file an issue"
+    }
+  },
+  "dev": {
+    "title": "Development Tools",
+    "trial": {
+      "title": "Trial Management",
+      "loading": "Loading...",
+      "status": "Current Status",
+      "isActive": "Is Active",
+      "remainingDays": "Remaining Days",
+      "startTime": "Start Time",
+      "error": "Error",
+      "yes": "Yes",
+      "no": "No",
+      "days": "days",
+      "actions": {
+        "end": "End Trial",
+        "reset": "Reset Trial"
+      },
+      "refresh": "Refresh Status",
+      "operating": "Operating...",
+      "confirmEnd": "Are you sure you want to end the trial? This will delete trial data.",
+      "confirmReset": "Are you sure you want to reset the trial? This will delete existing trial data and start a new trial.",
+      "endSuccess": "Trial ended successfully",
+      "endFailed": "Failed to end trial",
+      "resetSuccess": "Trial reset successfully",
+      "resetFailed": "Failed to reset trial",
+      "loadFailed": "Failed to load trial status"
+    },
+    "subscription": {
+      "title": "Subscription Mock Management",
+      "loading": "Loading...",
+      "status": "Current Subscription Status",
+      "noSubscriptions": "No Subscriptions",
+      "productId": "Product ID",
+      "isActive": "Is Active",
+      "expiresDate": "Expiration Date",
+      "isInTrial": "Is In Trial",
+      "willAutoRenew": "Will Auto Renew",
+      "yes": "Yes",
+      "no": "No",
+      "actions": {
+        "purchase": "Mock Purchase Subscription",
+        "cancel": "Cancel Subscription",
+        "expire": "Mock Expire",
+        "clearAll": "Clear All Subscriptions"
+      },
+      "refresh": "Refresh Status",
+      "operating": "Operating...",
+      "purchaseDurationPrompt": "Enter subscription duration (months, default 12):",
+      "invalidDuration": "Invalid subscription duration",
+      "confirmCancel": "Are you sure you want to cancel this subscription?",
+      "confirmExpire": "Are you sure you want to expire this subscription?",
+      "confirmClearAll": "Are you sure you want to clear all mock subscriptions? This operation cannot be undone.",
+      "purchaseSuccess": "Mock purchase subscription successful",
+      "purchaseFailed": "Mock purchase subscription failed",
+      "cancelSuccess": "Subscription cancelled",
+      "cancelFailed": "Failed to cancel subscription",
+      "expireSuccess": "Subscription set to expired",
+      "expireFailed": "Failed to set subscription to expired",
+      "clearAllSuccess": "All mock subscriptions cleared",
+      "clearAllFailed": "Failed to clear all subscriptions",
+      "loadFailed": "Failed to load subscription status"
+    },
+    "license": {
+      "title": "License Management",
+      "loading": "Loading...",
+      "status": "Current License Status",
+      "noLicense": "No License",
+      "activationCode": "Activation Code",
+      "activatedAt": "Activated At",
+      "hardwareFingerprint": "Hardware Fingerprint",
+      "actions": {
+        "clear": "Clear License"
+      },
+      "refresh": "Refresh Status",
+      "operating": "Operating...",
+      "confirmClear": "Are you sure you want to clear the license? This will delete the currently activated license. This operation cannot be undone.",
+      "clearSuccess": "License cleared successfully",
+      "clearFailed": "Failed to clear license",
+      "loadFailed": "Failed to load license information"
+    },
+    "config": {
+      "title": "Development Configuration",
+      "useRealSubscriptions": "Use Real Subscriptions",
+      "useRealSubscriptionsDesc": "When enabled, the app will use real StoreKit API to fetch subscription information instead of mock data. You need to refresh subscription status after switching to see the effect.",
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    },
+    "database": {
+      "title": "Database Query"
+    }
+  },
+  "updateCheck": {
+    "title": "Check for Updates",
+    "currentVersion": "Current Version",
+    "checkButton": "Check for Updates",
+    "checking": "Checking...",
+    "upToDate": "You are up to date",
+    "updateAvailable": "New version v{{version}} available",
+    "updateButton": "Update Now",
+    "updating": "Updating...",
+    "downloading": "Downloading update",
+    "downloadingShort": "Downloading",
+    "error": "Check failed, please try again later",
+    "retryButton": "Retry",
+    "lastCheckTime": "Last check time",
+    "installerDownloaded": "Downloaded",
+    "installNowButton": "Install Now",
+    "redownloadButton": "Redownload and Install",
+    "checksumError": "File verification failed, the file may be corrupted",
+    "installAnywayButton": "Install Anyway",
+    "goToDownloadPage": "Go to Download Page",
+    "changelogTitle": "What's New in v{{version}}",
+    "loadingChangelog": "Loading changelog...",
+    "noChangelog": "No changelog available",
+    "changelogLoadError": "Failed to load changelog. Please check your network connection",
+    "viewMoreChangelog": "View More",
+    "collapseChangelog": "Collapse"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "system": {
+    "all": "All",
+    "favorite": "Favorite"
+  },
+  "builtin": {
+    "pinned": "Important",
+    "text": "Text",
+    "number": "Number",
+    "image": "Image",
+    "link": "Link",
+    "file": "File",
+    "json": "JSON",
+    "email": "Email",
+    "code": "Code",
+    "color": "Color",
+    "sql": "SQL",
+    "identifier": "ID",
+    "command": "Command"
+  },
+  "builtinDescriptions": {
+    "pinned": "Important",
+    "text": "Plain text content",
+    "number": "Numeric content",
+    "image": "Images and screenshots",
+    "link": "URL links and web addresses",
+    "file": "Files and folders",
+    "json": "JSON data",
+    "email": "Email addresses",
+    "code": "Code snippets",
+    "color": "Color codes (HEX/RGB/RGBA/HSL/HSLA/CSS gradients)",
+    "sql": "SQL query statements",
+    "identifier": "Identifiers and IDs",
+    "command": "Development commands (npm, mvn, git, docker, etc.)"
+  },
+  "menu": {
+    "rename": "Rename",
+    "createCategory": "Create Group",
+    "delete": "Delete…",
+    "colors": {
+      "red": "Red",
+      "orange": "Orange",
+      "yellow": "Yellow",
+      "green": "Green",
+      "blue": "Blue",
+      "purple": "Purple",
+      "pink": "Pink",
+      "gray": "Gray"
+    }
+  },
+  "unnamed": "Unnamed"
+}

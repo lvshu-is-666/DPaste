@@ -1,0 +1,24 @@
+{
+  "menu": {
+    "subscription": "订阅",
+    "settings": "设置...",
+    "shortcuts": "快捷键",
+    "clipboard": "打开剪贴板",
+    "toggleMonitor": {
+      "enable": "开启记录",
+      "pause": "暂停记录"
+    },
+    "togglePinnedCards": {
+      "show": "显示全部钉住卡片",
+      "hide": "隐藏全部钉住卡片"
+    },
+    "closeAllPinnedCards": "关闭全部钉住卡片",
+    "help": "帮助",
+    "checkUpdate": "检查更新",
+    "about": "关于 DPaste",
+    "quit": "退出 DPaste",
+    "renderSafeModeRecover": "⚠️ 恢复默认渲染并重启",
+    "restartAsAdmin": "以管理员身份重启"
+  },
+  "tooltip": "{activation}；左键：唤起/隐藏；右键：打开菜单"
+}

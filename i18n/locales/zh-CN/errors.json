@@ -1,0 +1,45 @@
+{
+  "network": {
+    "title": "网络错误",
+    "message": "网络连接失败，请检查您的网络设置",
+    "timeout": "请求超时，请稍后重试",
+    "offline": "您当前处于离线状态"
+  },
+  "validation": {
+    "title": "验证错误",
+    "required": "此字段为必填项",
+    "invalid": "输入格式不正确",
+    "tooLong": "输入内容过长",
+    "tooShort": "输入内容过短"
+  },
+  "permission": {
+    "title": "权限错误",
+    "denied": "权限被拒绝",
+    "required": "需要相应权限才能执行此操作"
+  },
+  "generic": {
+    "title": "错误",
+    "message": "操作失败，请稍后重试",
+    "unknown": "发生未知错误"
+  },
+  "image": {
+    "urlEmpty": "图片 URL 为空",
+    "convertFailed": "转换 file:// URL 失败",
+    "asyncRequired": "file:// URL 必须使用异步版本 convertImageUrl"
+  },
+  "preview": {
+    "dataNotFound": "未找到预览数据参数",
+    "itemIdNotFound": "未找到 itemId",
+    "containerNotFound": "无法找到预览内容容器",
+    "loadFailed": "加载失败: {{message}}",
+    "imageLoadFailed": "图片加载失败"
+  },
+  "clipboard": {
+    "loadFailed": "加载失败"
+  },
+  "subscription": {
+    "required": {
+      "imagePasteAsText": "图片粘贴为纯文本功能需要订阅后使用，请订阅后重试"
+    }
+  }
+}

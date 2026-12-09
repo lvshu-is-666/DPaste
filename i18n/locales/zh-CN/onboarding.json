@@ -1,0 +1,177 @@
+{
+  "language": {
+    "title": "选择语言",
+    "description": "选择界面语言",
+    "welcome": "欢迎使用 DPaste",
+    "welcomeSubtitle": "花 1 分钟做个简单设置，马上就好用",
+    "featuresTitle": "它能帮你做这些",
+    "features": {
+      "screenshot": {
+        "title": "截图工具箱",
+        "desc": "截图 / 标注 / OCR / 扫码，一站式搞定"
+      },
+      "ai": {
+        "title": "DPastel · 贴灵 AI",
+        "desc": "摘要 / 翻译 / 代码解释 / 写作，本地优先"
+      },
+      "sync": {
+        "title": "局域网多端同步",
+        "desc": "电脑手机通过局域网配对，内容随身同步"
+      }
+    },
+    "basicTitle": "还有这些基础能力",
+    "basic": {
+      "record": {
+        "title": "自动记录剪贴板",
+        "desc": "复制即保存，内容不再丢失"
+      },
+      "search": {
+        "title": "极速搜索",
+        "desc": "历史片段一键找回"
+      }
+    },
+    "options": {
+      "zh-CN": "中文简体",
+      "en-US": "English"
+    }
+  },
+  "theme": {
+    "title": "外观主题",
+    "description": "选择主题、面板形式与视觉特效",
+    "themeLabel": "主题",
+    "windowTypeLabel": "面板形式",
+    "acrylicLabel": "亚克力效果",
+    "acrylicDescription": "为面板窗口启用半透明模糊背景（Windows）",
+    "options": {
+      "light": "浅色",
+      "dark": "深色",
+      "system": "跟随系统",
+      "card": "卡片视图",
+      "list": "列表视图"
+    }
+  },
+  "plugins": {
+    "title": "启用插件",
+    "description": "挑选你需要的增强功能，之后也能在设置里随时开关",
+    "recommended": "推荐",
+    "experimental": "实验",
+    "items": {
+      "screenshot": {
+        "label": "截图工具箱",
+        "description": "截图 / 标注 / 马赛克 / OCR / 扫码"
+      },
+      "ai": {
+        "label": "DPastel · 贴灵",
+        "description": "智能摘要 / 翻译 / 代码解释 / 写作"
+      },
+      "specialPaste": {
+        "label": "智能粘贴",
+        "description": "50+ 种文本转换 / 一键转码 / 脚本扩展"
+      },
+      "advancedFilePreview": {
+        "label": "高级文件预览",
+        "description": "PDF / Office / 音视频 / 压缩包 直接预览"
+      }
+    }
+  },
+  "clipboard": {
+    "title": "剪贴板设置",
+    "description": "配置剪贴板监听和内容管理",
+    "monitorLabel": "启用剪贴板监听",
+    "monitorDescription": "自动捕获剪贴板内容",
+    "maxContentSizeLabel": "最大内容大小",
+    "maxContentSizeDescription": "超过此大小的内容将被忽略",
+    "retentionLabel": "数据保留时间",
+    "retentionDescription": "自动删除超过指定天数的数据",
+    "retentionPermanent": "永久保留",
+    "retentionDays": "保留 {{days}} 天",
+    "retentionDaysUnit": "天",
+    "autoStartLabel": "登录时打开",
+    "autoStartLabelWindows": "开机自动启动",
+    "autoStartDescription": "系统启动时自动运行"
+  },
+  "shortcuts": {
+    "title": "快捷键配置",
+    "description": "配置全局快捷键",
+    "recommendedLabel": "推荐快捷键",
+    "toggleWindow": "切换剪贴板窗口",
+    "useDefaults": "使用默认",
+    "skip": "稍后配置",
+    "tryShortcut": "试试使用快捷键 {{shortcut}} 唤起剪贴板窗口",
+    "tryShortcutHint": "配置完成后，您可以立即使用快捷键来测试"
+  },
+  "profile": {
+    "title": "你主要用剪贴板做什么？",
+    "description": "选一个最贴近你的场景，我们会为你准备好合适的分类和功能",
+    "hint": "之后随时可以在设置里更改或重置",
+    "recommended": "推荐",
+    "roles": {
+      "developer": {
+        "name": "写代码 / 办公",
+        "description": "适合程序员、工程师，包含代码、JSON、SQL 等高级功能"
+      },
+      "designer": {
+        "name": "做设计",
+        "description": "适合设计师，包含颜色、图片等设计相关功能"
+      },
+      "general": {
+        "name": "日常使用",
+        "description": "网购、记待办、存地址链接等，包含文本、图片、链接等常用功能"
+      }
+    }
+  },
+  "accessibility": {
+    "title": "辅助功能权限",
+    "description": "开启辅助功能权限以体验完整功能",
+    "notRequired": "当前平台不需要辅助功能权限",
+    "granted": "权限已授予",
+    "grantedDescription": "您已成功授予辅助功能权限，可以正常使用所有功能了！",
+    "required": "需要授予辅助功能权限",
+    "requiredDescription": "为了您更好的体验自动粘贴功能，需要授予辅助功能权限",
+    "checking": "正在检查权限状态",
+    "checkingDescription": "请稍候...",
+    "completing": "完成中...",
+    "openSettings": "打开系统设置",
+    "opening": "正在打开...",
+    "recheck": "重新检查",
+    "guideTitle": "操作步骤：",
+    "guideStep1": "点击上方按钮打开系统设置",
+    "guideStep2": "在左侧选择「隐私与安全性」→「辅助功能」",
+    "guideStep3": "点击锁图标并输入密码解锁",
+    "guideStep4": "勾选「DPaste」或「Electron」应用",
+    "skip": "跳过"
+  },
+  "accessibilityPermissionWindow": {
+    "successTitle": "授权成功！",
+    "successDescription": "辅助功能权限已授予，现在可以正常使用粘贴功能了。",
+    "complete": "完成",
+    "questionTitle": "是否直接粘贴到 {{targetApp}}？",
+    "description": "DPaste 需要访问辅助功能权限才能直接粘贴到其他应用。",
+    "enableButton": "开启辅助功能权限",
+    "copyOnlyButton": "不是现在，复制到剪贴板",
+    "dontAskAgain": "不再提示",
+    "otherApp": "其他应用"
+  },
+  "steps": {
+    "language": "欢迎",
+    "migration": "迁移",
+    "appearance": "外观",
+    "plugins": "插件",
+    "profile": "身份"
+  },
+  "migration": {
+    "title": "迁移剪贴板数据",
+    "description": "检测到本机使用过其他剪贴板软件，可把历史记录、图片、收藏与分组一键导入 DPaste，原数据不会被修改",
+    "skipHint": "暂时不想迁移？点击「下一步」继续即可，之后也可以在设置 → 数据管理里导入。"
+  },
+  "navigation": {
+    "skip": "跳过，直接开始使用",
+    "previous": "上一步",
+    "next": "下一步",
+    "finish": "完成",
+    "completing": "完成中...",
+    "savingSettings": "保存设置...",
+    "initializingSampleData": "准备示例数据...",
+    "finishing": "即将完成..."
+  }
+}

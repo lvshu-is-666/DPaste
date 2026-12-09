@@ -1,0 +1,45 @@
+{
+  "network": {
+    "title": "Network Error",
+    "message": "Network connection failed. Please check your network settings",
+    "timeout": "Request timeout. Please try again later",
+    "offline": "You are currently offline"
+  },
+  "validation": {
+    "title": "Validation Error",
+    "required": "This field is required",
+    "invalid": "Invalid input format",
+    "tooLong": "Input is too long",
+    "tooShort": "Input is too short"
+  },
+  "permission": {
+    "title": "Permission Error",
+    "denied": "Permission denied",
+    "required": "Permission required to perform this operation"
+  },
+  "generic": {
+    "title": "Error",
+    "message": "Operation failed. Please try again later",
+    "unknown": "An unknown error occurred"
+  },
+  "image": {
+    "urlEmpty": "Image URL is empty",
+    "convertFailed": "Failed to convert file:// URL",
+    "asyncRequired": "file:// URL must use async version convertImageUrl"
+  },
+  "preview": {
+    "dataNotFound": "Preview data parameter not found",
+    "itemIdNotFound": "Item ID not found",
+    "containerNotFound": "Preview content container not found",
+    "loadFailed": "Load failed: {{message}}",
+    "imageLoadFailed": "Image load failed"
+  },
+  "clipboard": {
+    "loadFailed": "Load Failed"
+  },
+  "subscription": {
+    "required": {
+      "imagePasteAsText": "Image paste as text feature requires subscription. Please subscribe to use this feature"
+    }
+  }
+}

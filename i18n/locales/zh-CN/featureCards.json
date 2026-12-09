@@ -1,0 +1,70 @@
+{
+  "cards": {
+    "color-feature": {
+      "name": "颜色识别",
+      "description": "识别并渲染颜色代码（HEX/RGB/HSL）",
+      "userFriendlyDescription": "帮助您直观查看和复制颜色代码",
+      "typeLabel": "颜色",
+      "variants": {
+        "color-full": {
+          "name": "完整",
+          "description": "显示色板、相近色、互补色、类比色"
+        },
+        "color-minimal": {
+          "name": "极简",
+          "description": "仅显示色块和颜色代码，适合快速查看"
+        }
+      },
+      "actions": {
+        "copy-hex": {
+          "label": "复制 HEX"
+        },
+        "copy-rgb": {
+          "label": "复制 RGB"
+        },
+        "copy-hsl": {
+          "label": "复制 HSL"
+        }
+      }
+    },
+    "timestamp-feature": {
+      "name": "时间戳识别",
+      "description": "识别并格式化时间戳（仅 13 位毫秒级，时间范围：过去 10 年至未来 2 年）",
+      "userFriendlyDescription": "帮助您快速识别和转换时间戳",
+      "typeLabel": "时间戳",
+      "actions": {
+        "copy-formatted": {
+          "label": "复制格式化时间"
+        },
+        "copy-date": {
+          "label": "复制日期"
+        }
+      }
+    },
+    "url-feature": {
+      "name": "URL 识别",
+      "description": "识别并渲染 URL 链接",
+      "userFriendlyDescription": "帮助您快速访问和预览网址",
+      "typeLabel": "链接",
+      "actions": {
+        "open-url": {
+          "label": "打开链接"
+        },
+        "copy-url": {
+          "label": "复制"
+        }
+      }
+    },
+    "identifier-feature": {
+      "name": "短文本",
+      "description": "识别并居中展示短文本内容，用于突出显示短语、单词等短文本",
+      "userFriendlyDescription": "让标识符清晰可见",
+      "typeLabel": "短文本",
+      "actions": {
+        "copy-identifier": {
+          "label": "复制"
+        }
+      }
+    }
+  }
+}

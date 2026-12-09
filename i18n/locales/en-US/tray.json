@@ -1,0 +1,24 @@
+{
+  "menu": {
+    "subscription": "Subscription",
+    "settings": "Settings...",
+    "shortcuts": "Shortcuts",
+    "clipboard": "Clipboard",
+    "toggleMonitor": {
+      "enable": "Enable Monitor",
+      "pause": "Pause Monitor"
+    },
+    "togglePinnedCards": {
+      "show": "Show All Pinned Cards",
+      "hide": "Hide All Pinned Cards"
+    },
+    "closeAllPinnedCards": "Close All Pinned Cards",
+    "help": "Help",
+    "checkUpdate": "Check for Updates",
+    "about": "About DPaste",
+    "quit": "Quit DPaste",
+    "renderSafeModeRecover": "⚠️ Reset to Default Rendering & Restart",
+    "restartAsAdmin": "Restart as Administrator"
+  },
+  "tooltip": "{activation}; left click: toggle; right click: open menu"
+}

@@ -1,0 +1,177 @@
+{
+  "language": {
+    "title": "Select Language",
+    "description": "Choose your interface language",
+    "welcome": "Welcome to DPaste",
+    "welcomeSubtitle": "Take a minute to set up, and you're ready to go",
+    "featuresTitle": "Here's what it can do for you",
+    "features": {
+      "screenshot": {
+        "title": "Screenshot Toolkit",
+        "desc": "Capture, annotate, OCR and scan — all in one"
+      },
+      "ai": {
+        "title": "DPastel · AI",
+        "desc": "Summarize, translate, explain code, write — local-first"
+      },
+      "sync": {
+        "title": "LAN Sync",
+        "desc": "Pair phone and desktop over LAN, content follows you"
+      }
+    },
+    "basicTitle": "Plus these essentials",
+    "basic": {
+      "record": {
+        "title": "Auto-save clipboard",
+        "desc": "Everything you copy is kept safe"
+      },
+      "search": {
+        "title": "Instant search",
+        "desc": "Find any past snippet in one tap"
+      }
+    },
+    "options": {
+      "zh-CN": "简体中文",
+      "en-US": "English"
+    }
+  },
+  "theme": {
+    "title": "Appearance",
+    "description": "Choose theme, panel style and visual effects",
+    "themeLabel": "Theme",
+    "windowTypeLabel": "Panel Style",
+    "acrylicLabel": "Acrylic Effect",
+    "acrylicDescription": "Enable translucent blurred background for panels (Windows)",
+    "options": {
+      "light": "Light",
+      "dark": "Dark",
+      "system": "Follow System",
+      "card": "Card View",
+      "list": "List View"
+    }
+  },
+  "plugins": {
+    "title": "Enable Plugins",
+    "description": "Pick the enhancements you want — toggle them anytime in Settings",
+    "recommended": "Recommended",
+    "experimental": "Beta",
+    "items": {
+      "screenshot": {
+        "label": "Screenshot Toolkit",
+        "description": "Capture / annotate / mosaic / OCR / scan"
+      },
+      "ai": {
+        "label": "DPastel · AI",
+        "description": "Smart summarize / translate / explain code / write"
+      },
+      "specialPaste": {
+        "label": "Smart Paste",
+        "description": "50+ text transforms / transcode / scripting"
+      },
+      "advancedFilePreview": {
+        "label": "Advanced File Preview",
+        "description": "Preview PDF / Office / media / archives directly"
+      }
+    }
+  },
+  "clipboard": {
+    "title": "Clipboard Settings",
+    "description": "Configure clipboard monitoring and content management",
+    "monitorLabel": "Enable Clipboard Monitoring",
+    "monitorDescription": "Automatically capture clipboard content",
+    "maxContentSizeLabel": "Max Content Size",
+    "maxContentSizeDescription": "Content exceeding this size will be ignored",
+    "retentionLabel": "Data Retention",
+    "retentionDescription": "Automatically delete data older than specified days",
+    "retentionPermanent": "Keep Forever",
+    "retentionDays": "Keep for {{days}} days",
+    "retentionDaysUnit": "days",
+    "autoStartLabel": "Open at Login",
+    "autoStartLabelWindows": "Start at Boot",
+    "autoStartDescription": "Automatically run DPaste when system starts"
+  },
+  "shortcuts": {
+    "title": "Shortcuts Configuration",
+    "description": "Configure global shortcuts",
+    "recommendedLabel": "Recommended Shortcuts",
+    "toggleWindow": "Toggle Clipboard Window",
+    "useDefaults": "Use Defaults",
+    "skip": "Configure Later",
+    "tryShortcut": "Try using the shortcut {{shortcut}} to open the clipboard window",
+    "tryShortcutHint": "After configuration, you can immediately test the shortcut"
+  },
+  "profile": {
+    "title": "What do you mostly use the clipboard for?",
+    "description": "Pick the option closest to you, and we'll prepare the right categories and features",
+    "hint": "You can change or reset this anytime in Settings",
+    "recommended": "Recommended",
+    "roles": {
+      "developer": {
+        "name": "Coding / Office",
+        "description": "For programmers and engineers, includes code, JSON, SQL and other advanced features"
+      },
+      "designer": {
+        "name": "Designing",
+        "description": "For designers, includes color, image and other design-related features"
+      },
+      "general": {
+        "name": "Daily Use",
+        "description": "Shopping, to-dos, addresses and links, includes text, image, link and other common features"
+      }
+    }
+  },
+  "accessibility": {
+    "title": "Accessibility Permission",
+    "description": "Grant accessibility permission to experience full features",
+    "notRequired": "Accessibility permission is not required on this platform",
+    "granted": "Permission Granted",
+    "grantedDescription": "You have successfully granted accessibility permission. All features are now available!",
+    "required": "Accessibility Permission Required",
+    "requiredDescription": "To better experience the auto-paste feature, accessibility permission is required",
+    "checking": "Checking Permission Status",
+    "checkingDescription": "Please wait...",
+    "completing": "Completing...",
+    "openSettings": "Open System Settings",
+    "opening": "Opening...",
+    "recheck": "Recheck",
+    "guideTitle": "Steps:",
+    "guideStep1": "Click the button above to open System Settings",
+    "guideStep2": "Select \"Privacy & Security\" → \"Accessibility\" on the left",
+    "guideStep3": "Click the lock icon and enter your password to unlock",
+    "guideStep4": "Check \"DPaste\" or \"Electron\" application",
+    "skip": "Skip"
+  },
+  "accessibilityPermissionWindow": {
+    "successTitle": "Permission Granted!",
+    "successDescription": "Accessibility permission has been granted. You can now use the paste feature normally.",
+    "complete": "Complete",
+    "questionTitle": "Paste directly to {{targetApp}}?",
+    "description": "DPaste needs accessibility permission to paste directly to other applications.",
+    "enableButton": "Enable Accessibility Permission",
+    "copyOnlyButton": "Not now, copy to clipboard",
+    "dontAskAgain": "Don't ask again",
+    "otherApp": "Other Application"
+  },
+  "steps": {
+    "language": "Welcome",
+    "migration": "Migrate",
+    "appearance": "Appearance",
+    "plugins": "Plugins",
+    "profile": "Profile"
+  },
+  "migration": {
+    "title": "Migrate clipboard data",
+    "description": "Another clipboard app was detected on this device. Import its history, images, favorites and groups into DPaste — the original data is left untouched",
+    "skipHint": "Not now? Just hit Next — you can always import later from Settings → Data."
+  },
+  "navigation": {
+    "skip": "Skip & start using",
+    "previous": "Previous",
+    "next": "Next",
+    "finish": "Finish",
+    "completing": "Completing...",
+    "savingSettings": "Saving settings...",
+    "initializingSampleData": "Preparing samples...",
+    "finishing": "Almost done..."
+  }
+}
