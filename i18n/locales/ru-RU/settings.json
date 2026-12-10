@@ -1714,6 +1714,8 @@
       "activationCode": "Код активации",
       "activatedAt": "Активирована",
       "hardwareFingerprint": "Отпечаток оборудования",
+      "localVerification": "Локальная проверка",
+      "verificationStatus": "Статус проверки",
       "actions": {
         "clear": "Удалить лицензию"
       },

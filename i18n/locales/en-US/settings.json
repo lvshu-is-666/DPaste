@@ -1714,6 +1714,8 @@
       "activationCode": "Activation Code",
       "activatedAt": "Activated At",
       "hardwareFingerprint": "Hardware Fingerprint",
+      "localVerification": "Local Verification",
+      "verificationStatus": "Verification Status",
       "actions": {
         "clear": "Clear License"
       },

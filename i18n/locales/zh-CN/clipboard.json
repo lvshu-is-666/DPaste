@@ -6,6 +6,7 @@
     "emptyHint": "复制内容后会自动出现在这里",
     "tips": {
       "title": "💡 小贴士：",
+      "search": "按 Ctrl+F 搜索",
       "filter": "使用分类筛选快速查找",
       "paste": "双击项目可快速粘贴",
       "menu": "右键查看更多操作"

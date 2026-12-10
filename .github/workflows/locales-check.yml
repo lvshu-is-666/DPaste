@@ -1,0 +1,20 @@
+name: locales
+
+on:
+  pull_request:
+    branches: [locales]
+  push:
+    branches: [locales]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validate locale files
+        run: node scripts/check-locales.mjs --dir i18n/locales
