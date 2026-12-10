@@ -1,0 +1,122 @@
+{
+  "emptyState": {
+    "noResults": "Ничего не найдено",
+    "empty": "Буфер обмена пуст",
+    "noResultsHint": "Попробуйте другие слова",
+    "emptyHint": "Скопированное появится здесь автоматически",
+    "tips": {
+      "title": "💡 Подсказки:",
+      "search": "Поиск — Ctrl+F",
+      "filter": "Фильтры по группам помогают найти быстрее",
+      "paste": "Двойной щелчок — быстрая вставка",
+      "menu": "Правый клик — больше действий"
+    }
+  },
+  "search": {
+    "placeholder": "Поиск по буферу обмена…",
+    "expand": "Развернуть поиск",
+    "clear": "Очистить"
+  },
+  "limitReached": {
+    "list": "Используйте поиск или фильтры, чтобы увидеть больше",
+    "card": "Используйте поиск или фильтры, чтобы увидеть больше"
+  },
+  "menu": {
+    "favorite": "В избранное",
+    "unfavorite": "Убрать из избранного",
+    "share": "Поделиться"
+  },
+  "share": {
+    "title": "Поделиться содержимым буфера",
+    "copyImage": "Копировать изображение",
+    "copied": "Скопировано",
+    "downloadImage": "Скачать изображение",
+    "shareText": "Поделиться текстом",
+    "errorNoContent": "Нечем поделиться",
+    "errorGenerateImage": "Не удалось создать изображение",
+    "errorCopyImage": "Не удалось скопировать изображение",
+    "errorNoText": "Нет текста для отправки",
+    "errorShareText": "Не удалось поделиться текстом"
+  },
+  "login": {
+    "required": "Войдите, чтобы пользоваться вставкой из буфера обмена",
+    "hint": "Нажмите на аватар слева на панели инструментов, чтобы войти",
+    "title": "Требуется вход",
+    "loginNow": "Войти"
+  },
+  "toolbar": {
+    "advancedFilter": "Расширенный фильтр",
+    "moreActions": "Ещё действия",
+    "dragWindow": "Перетащить окно",
+    "pinWindow": "Закрепить окно (не будет скрываться автоматически)",
+    "unpinWindow": "Открепить окно (снова будет скрываться автоматически)",
+    "switchToListWindow": "Переключить на список",
+    "switchToCardWindow": "Переключить на карточки (альбомная ориентация)",
+    "clearFilters": "Сбросить фильтры",
+    "clearFiltersTooltip": "Сбросить все фильтры (Esc)"
+  },
+  "filePreview": {
+    "noFiles": "📁 Нет файлов",
+    "singleFileTitle": "📄 Сведения о файле",
+    "multipleFilesTitle": "📁 Список файлов ({{count}})",
+    "totalSize": "Общий размер: {{size}}",
+    "folder": "📁 Папка",
+    "fileItem": "Файл {{index}}",
+    "moreFiles": "… ещё {{count}} файлов не показано",
+    "moreItems": "Ещё {{count}}…",
+    "moreFilesShort": "Ещё {{count}} файлов…"
+  },
+  "timestamp": {
+    "weekdayPrefix": "Неделя",
+    "milliseconds": "мс",
+    "seconds": "с",
+    "weekdays": [
+      "Пн",
+      "Вт",
+      "Ср",
+      "Чт",
+      "Пт",
+      "Сб",
+      "Вс"
+    ]
+  },
+  "color": {
+    "loadFailed": "Не удалось загрузить данные о цвете",
+    "palette": {
+      "similar": "Пох.",
+      "complementary": "Доп.",
+      "analogous": "Анал.",
+      "primary": "Осн."
+    },
+    "copyHint": "Нажмите, чтобы скопировать",
+    "formats": {
+      "hex": "HEX",
+      "rgb": "RGB",
+      "hsl": "HSL"
+    }
+  },
+  "url": {
+    "openInBrowser": "Открыть в браузере",
+    "faviconFallback": "Значок сайта"
+  },
+  "image": {
+    "sourceFileMissing": "Исходный файл отсутствует",
+    "showingThumbnail": "Показана миниатюра: исходный файл отсутствует"
+  },
+  "unknownFormat": {
+    "defaultDescription": "Содержимое особого формата",
+    "defaultMessage": "Это содержимое нельзя посмотреть",
+    "powerpoint": "Документ Microsoft PowerPoint (просмотр недоступен)",
+    "word": "Документ Microsoft Word (просмотр недоступен)",
+    "excel": "Документ Microsoft Excel (просмотр недоступен)",
+    "keynote": "Документ Keynote (просмотр недоступен)",
+    "pages": "Документ Pages (просмотр недоступен)",
+    "numbers": "Документ Numbers (просмотр недоступен)",
+    "generic": "Содержимое особого формата (просмотр недоступен, форматов: {{count}})"
+  },
+  "autoPinNotification": {
+    "title": "Режим последовательной вставки",
+    "toggleWindowSuffix": "Открыть или скрыть буфер",
+    "dontAskAgain": "Больше не спрашивать"
+  }
+}
