@@ -8,6 +8,8 @@
 
 [Official site](https://lvshu.cc.cd) ｜ [English site](https://lvshu.cc.cd/en/) ｜ [Changelog](https://lvshu.cc.cd/en/changelog/)
 
+![DPaste](https://lvshu.cc.cd/og-image.jpg)
+
 > **This repository is the official release mirror**: it ships installers and release notes only, **no source code**.
 > For downloads, updates and documentation, please use the official website; please file feedback in Issues.
 
@@ -83,8 +85,6 @@ Installers are published on the official release pages. The links below **always
 > 自动保存复制历史 · 20 个内置转换 + 30 余项格式工具 · 一个热键搜遍全机 · 贴灵 AI · 钉在屏幕 · 局域网直连
 
 [官网](https://lvshu.cc.cd) ｜ [中文站](https://lvshu.cc.cd/cn/) · [English](https://lvshu.cc.cd/en/) ｜ [更新日志](https://lvshu.cc.cd/cn/changelog/)
-
-![DPaste](https://lvshu.cc.cd/og-image.jpg)
 
 > **本仓库是官方安装包发布仓库**：只提供安装包与更新说明，**不包含源代码**。
 > 下载、更新与文档请以官网为准；反馈请走 Issues。
